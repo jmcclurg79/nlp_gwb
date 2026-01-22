@@ -1,0 +1,5322 @@
+Token,POS,NER_Label,Year,Verb_Polarity_Score,Verb_Sentiment
+PRESIDENT,PROPN,,2006,,
+GEORGE,PROPN,PERSON,2006,,
+W.,PROPN,PERSON,2006,,
+BUSH,PROPN,PERSON,2006,,
+ADDRESS,PROPN,,2006,,
+JOINT,ADJ,,2006,,
+SESSION,NOUN,,2006,,
+CONGRESS,PROPN,ORG,2006,,
+STATE,NOUN,ORG,2006,,
+UNION,PROPN,ORG,2006,,
+January,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+PRESIDENT,PROPN,,2006,,
+Thank,VERB,,2006,0.3612,Positive Verb
+Mr.,PROPN,,2006,,
+Speaker,PROPN,PERSON,2006,,
+Vice,PROPN,,2006,,
+President,PROPN,,2006,,
+Cheney,PROPN,PERSON,2006,,
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+members,NOUN,,2006,,
+Supreme,PROPN,ORG,2006,,
+Court,PROPN,ORG,2006,,
+diplomatic,ADJ,,2006,,
+corps,NOUN,,2006,,
+distinguished,ADJ,,2006,,
+guests,NOUN,,2006,,
+fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+Today,NOUN,DATE,2006,,
+nation,NOUN,,2006,,
+lost,VERB,,2006,-0.3182,Negative Verb
+beloved,ADJ,,2006,,
+graceful,ADJ,,2006,,
+courageous,ADJ,,2006,,
+woman,NOUN,,2006,,
+called,VERB,,2006,0.0,Neutral Verb
+America,PROPN,GPE,2006,,
+founding,VERB,,2006,0.0,Neutral Verb
+ideals,NOUN,,2006,,
+carried,VERB,,2006,0.0,Neutral Verb
+noble,ADJ,,2006,,
+dream,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+comforted,VERB,,2006,0.4215,Positive Verb
+hope,NOUN,,2006,,
+glad,ADJ,,2006,,
+reunion,NOUN,,2006,,
+husband,NOUN,,2006,,
+taken,VERB,,2006,0.0,Neutral Verb
+long,ADV,DATE,2006,,
+ago,ADV,DATE,2006,,
+grateful,ADJ,,2006,,
+good,ADJ,,2006,,
+life,NOUN,,2006,,
+Coretta,PROPN,PERSON,2006,,
+Scott,PROPN,PERSON,2006,,
+King,PROPN,PERSON,2006,,
+Applause,NOUN,,2006,,
+President,PROPN,,2006,,
+George,PROPN,PERSON,2006,,
+W.,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+reacts,VERB,,2006,0.0,Neutral Verb
+applause,VERB,,2006,0.4215,Positive Verb
+State,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+Address,PROPN,ORG,2006,,
+Capitol,PROPN,FAC,2006,,
+Tuesday,PROPN,DATE,2006,,
+Jan.,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+White,PROPN,ORG,2006,,
+House,PROPN,ORG,2006,,
+photo,NOUN,,2006,,
+Eric,PROPN,PERSON,2006,,
+DraperEvery,PROPN,PERSON,2006,,
+time,NOUN,,2006,,
+invited,VERB,,2006,0.0,Neutral Verb
+rostrum,NOUN,,2006,,
+humbled,VERB,,2006,0.0,Neutral Verb
+privilege,NOUN,,2006,,
+mindful,NOUN,,2006,,
+history,NOUN,,2006,,
+seen,VERB,,2006,0.0,Neutral Verb
+gathered,VERB,,2006,0.0,Neutral Verb
+Capitol,PROPN,FAC,2006,,
+dome,NOUN,,2006,,
+moments,NOUN,,2006,,
+national,ADJ,,2006,,
+mourning,NOUN,,2006,,
+national,ADJ,,2006,,
+achievement,NOUN,,2006,,
+served,VERB,,2006,0.0,Neutral Verb
+America,PROPN,GPE,2006,,
+consequential,ADJ,,2006,,
+periods,NOUN,,2006,,
+history,NOUN,,2006,,
+honor,NOUN,,2006,,
+serve,VERB,,2006,0.0,Neutral Verb
+system,NOUN,,2006,,
+parties,NOUN,,2006,,
+chambers,NOUN,,2006,,
+elected,VERB,,2006,0.0,Neutral Verb
+branches,NOUN,,2006,,
+differences,NOUN,,2006,,
+debate,NOUN,,2006,,
+tough,ADJ,,2006,,
+debates,NOUN,,2006,,
+conducted,VERB,,2006,0.0,Neutral Verb
+civil,ADJ,,2006,,
+tone,NOUN,,2006,,
+differences,NOUN,,2006,,
+allowed,VERB,,2006,0.0,Neutral Verb
+harden,VERB,,2006,0.0,Neutral Verb
+anger,NOUN,,2006,,
+confront,VERB,,2006,-0.1779,Negative Verb
+great,ADJ,,2006,,
+issues,NOUN,,2006,,
+act,VERB,,2006,0.0,Neutral Verb
+spirit,NOUN,,2006,,
+goodwill,NOUN,,2006,,
+respect,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+state,NOUN,,2006,,
+Union,PROPN,,2006,,
+strong,ADJ,,2006,,
+stronger,ADJ,,2006,,
+Applause,NOUN,,2006,,
+decisive,ADJ,DATE,2006,,
+year,NOUN,DATE,2006,,
+choices,NOUN,,2006,,
+determine,VERB,,2006,0.0,Neutral Verb
+future,NOUN,,2006,,
+character,NOUN,,2006,,
+country,NOUN,,2006,,
+choose,VERB,,2006,0.0,Neutral Verb
+act,VERB,,2006,0.0,Neutral Verb
+confidently,ADV,,2006,,
+pursuing,VERB,,2006,0.0,Neutral Verb
+enemies,NOUN,,2006,,
+freedom,NOUN,,2006,,
+retreat,VERB,,2006,0.2023,Positive Verb
+duties,NOUN,,2006,,
+hope,NOUN,,2006,,
+easier,ADJ,,2006,,
+life,NOUN,,2006,,
+choose,VERB,,2006,0.0,Neutral Verb
+build,VERB,,2006,0.0,Neutral Verb
+prosperity,NOUN,,2006,,
+leading,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+economy,NOUN,,2006,,
+shut,VERB,,2006,0.0,Neutral Verb
+trade,NOUN,,2006,,
+opportunity,NOUN,,2006,,
+complex,ADJ,,2006,,
+challenging,ADJ,,2006,,
+time,NOUN,,2006,,
+road,NOUN,,2006,,
+isolationism,NOUN,,2006,,
+protectionism,NOUN,,2006,,
+broad,ADJ,,2006,,
+inviting,VERB,,2006,0.3182,Positive Verb
+ends,VERB,,2006,0.0,Neutral Verb
+danger,NOUN,,2006,,
+decline,NOUN,,2006,,
+way,NOUN,,2006,,
+protect,VERB,,2006,0.3818,Positive Verb
+people,NOUN,,2006,,
+way,NOUN,,2006,,
+secure,VERB,,2006,0.34,Positive Verb
+peace,NOUN,,2006,,
+way,NOUN,,2006,,
+control,VERB,,2006,0.0,Neutral Verb
+destiny,NOUN,,2006,,
+leadership,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+America,PROPN,GPE,2006,,
+continue,VERB,,2006,0.0,Neutral Verb
+lead,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+Abroad,ADV,,2006,,
+nation,NOUN,,2006,,
+committed,VERB,,2006,0.2732,Positive Verb
+historic,ADJ,,2006,,
+long,ADJ,,2006,,
+term,NOUN,,2006,,
+goal,NOUN,,2006,,
+seek,VERB,,2006,0.0,Neutral Verb
+end,NOUN,,2006,,
+tyranny,NOUN,,2006,,
+world,NOUN,,2006,,
+dismiss,VERB,,2006,0.0,Neutral Verb
+goal,NOUN,,2006,,
+misguided,ADJ,,2006,,
+idealism,NOUN,,2006,,
+reality,NOUN,,2006,,
+future,ADJ,,2006,,
+security,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+depends,VERB,,2006,0.0,Neutral Verb
+September,PROPN,DATE,2006,,
+11th,NOUN,DATE,2006,,
+2001,NUM,DATE,2006,,
+found,VERB,,2006,0.0,Neutral Verb
+problems,NOUN,,2006,,
+originating,VERB,,2006,0.0,Neutral Verb
+failed,ADJ,,2006,,
+oppressive,ADJ,,2006,,
+state,NOUN,,2006,,
+"7,000",NUM,QUANTITY,2006,,
+miles,NOUN,QUANTITY,2006,,
+away,ADV,,2006,,
+bring,VERB,,2006,0.0,Neutral Verb
+murder,NOUN,,2006,,
+destruction,NOUN,,2006,,
+country,NOUN,,2006,,
+Dictatorships,NOUN,,2006,,
+shelter,VERB,,2006,0.0,Neutral Verb
+terrorists,NOUN,,2006,,
+feed,VERB,,2006,0.0,Neutral Verb
+resentment,NOUN,,2006,,
+radicalism,NOUN,,2006,,
+seek,VERB,,2006,0.0,Neutral Verb
+weapons,NOUN,,2006,,
+mass,ADJ,,2006,,
+destruction,NOUN,,2006,,
+Democracies,NOUN,,2006,,
+replace,VERB,,2006,0.0,Neutral Verb
+resentment,NOUN,,2006,,
+hope,NOUN,,2006,,
+respect,VERB,,2006,0.4767,Positive Verb
+rights,NOUN,,2006,,
+citizens,NOUN,,2006,,
+neighbors,NOUN,,2006,,
+join,VERB,,2006,0.296,Positive Verb
+fight,NOUN,,2006,,
+terror,NOUN,,2006,,
+step,NOUN,,2006,,
+freedom,NOUN,,2006,,
+world,NOUN,,2006,,
+makes,VERB,,2006,0.0,Neutral Verb
+country,NOUN,,2006,,
+safer,ADJ,,2006,,
+act,VERB,,2006,0.0,Neutral Verb
+boldly,ADV,,2006,,
+freedom,NOUN,,2006,,
+cause,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Far,ADV,,2006,,
+hopeless,ADJ,,2006,,
+dream,NOUN,,2006,,
+advance,NOUN,,2006,,
+freedom,NOUN,,2006,,
+great,ADJ,,2006,,
+story,NOUN,,2006,,
+time,NOUN,,2006,,
+1945,NUM,DATE,2006,,
+dozen,NOUN,CARDINAL,2006,,
+lonely,ADJ,,2006,,
+democracies,NOUN,,2006,,
+world,NOUN,,2006,,
+Today,NOUN,DATE,2006,,
+122,NUM,CARDINAL,2006,,
+writing,VERB,,2006,0.0,Neutral Verb
+new,ADJ,,2006,,
+chapter,NOUN,,2006,,
+story,NOUN,,2006,,
+self,NOUN,,2006,,
+government,NOUN,,2006,,
+women,NOUN,,2006,,
+lining,VERB,,2006,0.0,Neutral Verb
+vote,VERB,,2006,0.0,Neutral Verb
+Afghanistan,PROPN,GPE,2006,,
+millions,NOUN,CARDINAL,2006,,
+Iraqis,PROPN,NORP,2006,,
+marking,VERB,,2006,0.0,Neutral Verb
+liberty,NOUN,,2006,,
+purple,ADJ,,2006,,
+ink,NOUN,,2006,,
+men,NOUN,,2006,,
+women,NOUN,,2006,,
+Lebanon,PROPN,GPE,2006,,
+Egypt,PROPN,GPE,2006,,
+debating,VERB,,2006,0.0,Neutral Verb
+rights,NOUN,,2006,,
+individuals,NOUN,,2006,,
+necessity,NOUN,,2006,,
+freedom,NOUN,,2006,,
+start,NOUN,DATE,2006,,
+2006,NUM,DATE,2006,,
+half,DET,CARDINAL,2006,,
+people,NOUN,,2006,,
+world,NOUN,,2006,,
+live,VERB,,2006,0.0,Neutral Verb
+democratic,ADJ,,2006,,
+nations,NOUN,,2006,,
+forget,VERB,,2006,-0.2263,Negative Verb
+half,NOUN,,2006,,
+places,NOUN,,2006,,
+like,ADP,,2006,,
+Syria,PROPN,GPE,2006,,
+Burma,PROPN,GPE,2006,,
+Zimbabwe,PROPN,GPE,2006,,
+North,PROPN,GPE,2006,,
+Korea,PROPN,GPE,2006,,
+Iran,PROPN,GPE,2006,,
+demands,NOUN,,2006,,
+justice,NOUN,,2006,,
+peace,NOUN,,2006,,
+world,NOUN,,2006,,
+require,VERB,,2006,0.0,Neutral Verb
+freedom,NOUN,,2006,,
+Applause,NOUN,,2006,,
+President,PROPN,,2006,,
+George,PROPN,PERSON,2006,,
+W.,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+delivers,VERB,,2006,0.0,Neutral Verb
+State,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+Address,PROPN,ORG,2006,,
+Capitol,PROPN,FAC,2006,,
+Tuesday,PROPN,DATE,2006,,
+Jan.,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+White,PROPN,ORG,2006,,
+House,PROPN,ORG,2006,,
+photo,NOUN,,2006,,
+Eric,PROPN,PERSON,2006,,
+Draper,PROPN,PERSON,2006,,
+deny,VERB,,2006,-0.34,Negative Verb
+success,NOUN,,2006,,
+freedom,NOUN,,2006,,
+men,NOUN,,2006,,
+rage,VERB,,2006,-0.5574,Negative Verb
+fight,VERB,,2006,-0.3818,Negative Verb
+main,ADJ,,2006,,
+sources,NOUN,,2006,,
+reaction,NOUN,,2006,,
+opposition,NOUN,,2006,,
+radical,ADJ,,2006,,
+Islam,PROPN,NORP,2006,,
+perversion,NOUN,,2006,,
+noble,ADJ,,2006,,
+faith,NOUN,,2006,,
+ideology,NOUN,,2006,,
+terror,NOUN,,2006,,
+death,NOUN,,2006,,
+Terrorists,NOUN,,2006,,
+like,ADP,,2006,,
+bin,PROPN,PERSON,2006,,
+Laden,PROPN,PERSON,2006,,
+mass,ADJ,,2006,,
+murder,NOUN,,2006,,
+declared,VERB,,2006,0.0,Neutral Verb
+intentions,NOUN,,2006,,
+seriously,ADV,,2006,,
+seek,VERB,,2006,0.0,Neutral Verb
+impose,VERB,,2006,-0.296,Negative Verb
+heartless,ADJ,,2006,,
+system,NOUN,,2006,,
+totalitarian,ADJ,NORP,2006,,
+control,NOUN,,2006,,
+Middle,PROPN,LOC,2006,,
+East,PROPN,LOC,2006,,
+arm,VERB,,2006,0.0,Neutral Verb
+weapons,NOUN,,2006,,
+mass,ADJ,,2006,,
+murder,NOUN,,2006,,
+aim,NOUN,,2006,,
+seize,VERB,,2006,0.0,Neutral Verb
+power,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+use,VERB,,2006,0.0,Neutral Verb
+safe,ADJ,,2006,,
+haven,NOUN,,2006,,
+launch,VERB,,2006,0.0,Neutral Verb
+attacks,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+world,NOUN,,2006,,
+Lacking,VERB,,2006,0.0,Neutral Verb
+military,ADJ,,2006,,
+strength,NOUN,,2006,,
+challenge,VERB,,2006,0.0772,Positive Verb
+directly,ADV,,2006,,
+terrorists,NOUN,,2006,,
+chosen,VERB,,2006,0.0,Neutral Verb
+weapon,NOUN,,2006,,
+fear,NOUN,,2006,,
+murder,VERB,,2006,-0.6908,Negative Verb
+children,NOUN,,2006,,
+school,NOUN,,2006,,
+Beslan,PROPN,GPE,2006,,
+blow,VERB,,2006,0.0,Neutral Verb
+commuters,NOUN,,2006,,
+London,PROPN,GPE,2006,,
+behead,VERB,,2006,0.0,Neutral Verb
+bound,VERB,,2006,0.0,Neutral Verb
+captive,NOUN,,2006,,
+terrorists,NOUN,,2006,,
+hope,VERB,,2006,0.4404,Positive Verb
+horrors,NOUN,,2006,,
+break,VERB,,2006,0.0,Neutral Verb
+allowing,VERB,,2006,0.0,Neutral Verb
+violent,ADJ,,2006,,
+inherit,VERB,,2006,0.0,Neutral Verb
+Earth,PROPN,LOC,2006,,
+miscalculated,VERB,,2006,0.0,Neutral Verb
+love,VERB,,2006,0.6369,Positive Verb
+freedom,NOUN,,2006,,
+fight,VERB,,2006,-0.3818,Negative Verb
+Applause,NOUN,,2006,,
+time,NOUN,,2006,,
+testing,NOUN,,2006,,
+find,VERB,,2006,0.0,Neutral Verb
+security,NOUN,,2006,,
+abandoning,VERB,,2006,-0.3818,Negative Verb
+commitments,NOUN,,2006,,
+retreating,VERB,,2006,0.0,Neutral Verb
+borders,NOUN,,2006,,
+leave,VERB,,2006,-0.0516,Negative Verb
+vicious,ADJ,,2006,,
+attackers,NOUN,,2006,,
+leave,VERB,,2006,-0.0516,Negative Verb
+simply,ADV,,2006,,
+battlefield,NOUN,,2006,,
+shores,NOUN,,2006,,
+peace,NOUN,,2006,,
+retreat,NOUN,,2006,,
+honor,NOUN,,2006,,
+retreat,NOUN,,2006,,
+allowing,VERB,,2006,0.0,Neutral Verb
+radical,ADJ,,2006,,
+Islam,PROPN,NORP,2006,,
+work,VERB,,2006,0.0,Neutral Verb
+leaving,VERB,,2006,0.0,Neutral Verb
+assaulted,ADJ,,2006,,
+world,NOUN,,2006,,
+fend,VERB,,2006,0.0,Neutral Verb
+signal,VERB,,2006,0.0,Neutral Verb
+longer,ADV,,2006,,
+believe,VERB,,2006,0.0,Neutral Verb
+ideals,NOUN,,2006,,
+courage,NOUN,,2006,,
+enemies,NOUN,,2006,,
+friends,NOUN,,2006,,
+certain,ADJ,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+retreat,VERB,,2006,0.2023,Positive Verb
+world,NOUN,,2006,,
+surrender,VERB,,2006,0.0,Neutral Verb
+evil,NOUN,,2006,,
+Applause,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+rejects,VERB,,2006,-0.4939,Negative Verb
+false,ADJ,,2006,,
+comfort,NOUN,,2006,,
+isolationism,NOUN,,2006,,
+nation,NOUN,,2006,,
+saved,VERB,,2006,0.4215,Positive Verb
+liberty,NOUN,,2006,,
+Europe,PROPN,LOC,2006,,
+liberated,VERB,,2006,0.0,Neutral Verb
+death,NOUN,,2006,,
+camps,NOUN,,2006,,
+helped,VERB,,2006,0.0,Neutral Verb
+raise,VERB,,2006,0.0,Neutral Verb
+democracies,NOUN,,2006,,
+faced,VERB,,2006,0.0,Neutral Verb
+evil,ADJ,,2006,,
+empire,NOUN,,2006,,
+accept,VERB,,2006,0.3818,Positive Verb
+history,NOUN,,2006,,
+deliver,VERB,,2006,0.0,Neutral Verb
+oppressed,ADJ,,2006,,
+world,NOUN,,2006,,
+peace,NOUN,,2006,,
+remain,VERB,,2006,0.0,Neutral Verb
+offensive,NOUN,,2006,,
+terror,NOUN,,2006,,
+networks,NOUN,,2006,,
+killed,VERB,,2006,-0.6705,Negative Verb
+captured,VERB,,2006,0.0,Neutral Verb
+leaders,NOUN,,2006,,
+day,NOUN,DATE,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+President,PROPN,,2006,,
+George,PROPN,PERSON,2006,,
+W.,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+greets,VERB,,2006,0.1531,Positive Verb
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+State,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+Address,PROPN,ORG,2006,,
+Capitol,PROPN,FAC,2006,,
+Tuesday,PROPN,DATE,2006,,
+Jan.,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+White,PROPN,ORG,2006,,
+House,PROPN,ORG,2006,,
+photo,NOUN,,2006,,
+Eric,PROPN,PERSON,2006,,
+Draper,PROPN,PERSON,2006,,
+remain,VERB,,2006,0.0,Neutral Verb
+offensive,NOUN,,2006,,
+Afghanistan,PROPN,GPE,2006,,
+fine,ADJ,,2006,,
+President,PROPN,,2006,,
+National,PROPN,ORG,2006,,
+Assembly,PROPN,ORG,2006,,
+fighting,VERB,,2006,-0.3612,Negative Verb
+terror,NOUN,,2006,,
+building,VERB,,2006,0.0,Neutral Verb
+institutions,NOUN,,2006,,
+new,ADJ,,2006,,
+democracy,NOUN,,2006,,
+offensive,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+clear,ADJ,,2006,,
+plan,NOUN,,2006,,
+victory,NOUN,,2006,,
+helping,VERB,,2006,0.296,Positive Verb
+Iraqis,PROPN,NORP,2006,,
+build,VERB,,2006,0.0,Neutral Verb
+inclusive,ADJ,,2006,,
+government,NOUN,,2006,,
+old,ADJ,,2006,,
+resentments,NOUN,,2006,,
+eased,VERB,,2006,0.296,Positive Verb
+insurgency,NOUN,,2006,,
+marginalized,VERB,,2006,0.0,Neutral Verb
+Second,ADV,ORDINAL,2006,,
+continuing,VERB,,2006,0.0,Neutral Verb
+reconstruction,NOUN,,2006,,
+efforts,NOUN,,2006,,
+helping,VERB,,2006,0.296,Positive Verb
+Iraqi,ADJ,NORP,2006,,
+government,NOUN,,2006,,
+fight,VERB,,2006,-0.3818,Negative Verb
+corruption,NOUN,,2006,,
+build,VERB,,2006,0.0,Neutral Verb
+modern,ADJ,,2006,,
+economy,NOUN,,2006,,
+Iraqis,PROPN,NORP,2006,,
+experience,VERB,,2006,0.0,Neutral Verb
+benefits,NOUN,,2006,,
+freedom,NOUN,,2006,,
+striking,VERB,,2006,0.0,Neutral Verb
+terrorist,ADJ,,2006,,
+targets,NOUN,,2006,,
+train,VERB,,2006,0.0,Neutral Verb
+Iraqi,ADJ,NORP,2006,,
+forces,NOUN,,2006,,
+increasingly,ADV,,2006,,
+capable,ADJ,,2006,,
+defeating,VERB,,2006,-0.3818,Negative Verb
+enemy,NOUN,,2006,,
+Iraqis,PROPN,NORP,2006,,
+showing,VERB,,2006,0.0,Neutral Verb
+courage,NOUN,,2006,,
+day,NOUN,DATE,2006,,
+proud,ADJ,,2006,,
+allies,NOUN,,2006,,
+cause,NOUN,,2006,,
+freedom,NOUN,,2006,,
+Applause,NOUN,,2006,,
+work,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+difficult,ADJ,,2006,,
+enemy,NOUN,,2006,,
+brutal,ADJ,,2006,,
+brutality,NOUN,,2006,,
+stopped,VERB,,2006,-0.2263,Negative Verb
+dramatic,ADJ,,2006,,
+progress,NOUN,,2006,,
+new,ADJ,,2006,,
+democracy,NOUN,,2006,,
+years,NOUN,DATE,2006,,
+nation,NOUN,,2006,,
+gone,VERB,,2006,0.0,Neutral Verb
+dictatorship,NOUN,,2006,,
+liberation,NOUN,,2006,,
+sovereignty,NOUN,,2006,,
+constitution,NOUN,,2006,,
+national,ADJ,,2006,,
+elections,NOUN,,2006,,
+time,NOUN,,2006,,
+coalition,NOUN,,2006,,
+relentless,ADJ,,2006,,
+shutting,VERB,,2006,0.0,Neutral Verb
+terrorist,ADJ,,2006,,
+infiltration,NOUN,,2006,,
+clearing,VERB,,2006,0.0,Neutral Verb
+insurgent,NOUN,,2006,,
+strongholds,NOUN,,2006,,
+turning,VERB,,2006,0.0,Neutral Verb
+territory,NOUN,,2006,,
+Iraqi,ADJ,NORP,2006,,
+security,NOUN,,2006,,
+forces,NOUN,,2006,,
+confident,ADJ,,2006,,
+plan,NOUN,,2006,,
+victory,NOUN,,2006,,
+confident,ADJ,,2006,,
+Iraqi,ADJ,NORP,2006,,
+people,NOUN,,2006,,
+confident,ADJ,,2006,,
+skill,NOUN,,2006,,
+spirit,NOUN,,2006,,
+military,NOUN,,2006,,
+Fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+fight,NOUN,,2006,,
+win,VERB,,2006,0.5859,Positive Verb
+winning,VERB,,2006,0.5267,Positive Verb
+Applause,NOUN,,2006,,
+road,NOUN,,2006,,
+victory,NOUN,,2006,,
+road,NOUN,,2006,,
+troops,NOUN,,2006,,
+home,ADV,,2006,,
+progress,NOUN,,2006,,
+ground,NOUN,,2006,,
+Iraqi,ADJ,NORP,2006,,
+forces,NOUN,,2006,,
+increasingly,ADV,,2006,,
+lead,NOUN,,2006,,
+able,ADJ,,2006,,
+decrease,VERB,,2006,0.0,Neutral Verb
+troop,NOUN,,2006,,
+levels,NOUN,,2006,,
+decisions,NOUN,,2006,,
+military,ADJ,,2006,,
+commanders,NOUN,,2006,,
+politicians,NOUN,,2006,,
+Washington,PROPN,GPE,2006,,
+D.C.,PROPN,GPE,2006,,
+Applause,PROPN,,2006,,
+coalition,NOUN,,2006,,
+learned,VERB,,2006,0.0,Neutral Verb
+experience,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+adjusted,VERB,,2006,0.0,Neutral Verb
+military,ADJ,,2006,,
+tactics,NOUN,,2006,,
+changed,VERB,,2006,0.0,Neutral Verb
+approach,NOUN,,2006,,
+reconstruction,NOUN,,2006,,
+way,NOUN,,2006,,
+benefitted,VERB,,2006,0.4019,Positive Verb
+responsible,ADJ,,2006,,
+criticism,NOUN,,2006,,
+counsel,NOUN,,2006,,
+offered,VERB,,2006,0.0,Neutral Verb
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+parties,NOUN,,2006,,
+coming,VERB,DATE,2006,0.0,Neutral Verb
+year,NOUN,DATE,2006,,
+continue,VERB,,2006,0.0,Neutral Verb
+reach,VERB,,2006,0.0258,Neutral Verb
+seek,VERB,,2006,0.0,Neutral Verb
+good,ADJ,,2006,,
+advice,NOUN,,2006,,
+difference,NOUN,,2006,,
+responsible,ADJ,,2006,,
+criticism,NOUN,,2006,,
+aims,VERB,,2006,0.0,Neutral Verb
+success,NOUN,,2006,,
+defeatism,NOUN,,2006,,
+refuses,VERB,,2006,0.0,Neutral Verb
+acknowledge,VERB,,2006,0.0,Neutral Verb
+failure,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Hindsight,PROPN,,2006,,
+wisdom,NOUN,,2006,,
+second,ADV,ORDINAL,2006,,
+guessing,NOUN,,2006,,
+strategy,NOUN,,2006,,
+Applause,NOUN,,2006,,
+balance,NOUN,,2006,,
+public,ADJ,,2006,,
+office,NOUN,,2006,,
+duty,NOUN,,2006,,
+speak,VERB,,2006,0.0,Neutral Verb
+candor,NOUN,,2006,,
+sudden,ADJ,,2006,,
+withdrawal,NOUN,,2006,,
+forces,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+abandon,VERB,,2006,-0.4404,Negative Verb
+Iraqi,ADJ,NORP,2006,,
+allies,NOUN,,2006,,
+death,NOUN,,2006,,
+prison,NOUN,,2006,,
+men,NOUN,,2006,,
+like,ADP,,2006,,
+bin,PROPN,PERSON,2006,,
+Laden,PROPN,PERSON,2006,,
+Zarqawi,PROPN,PERSON,2006,,
+charge,NOUN,,2006,,
+strategic,ADJ,,2006,,
+country,NOUN,,2006,,
+pledge,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+means,VERB,,2006,0.0,Neutral Verb
+little,ADJ,,2006,,
+Members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+feel,VERB,,2006,0.0,Neutral Verb
+decisions,NOUN,,2006,,
+debates,NOUN,,2006,,
+past,NOUN,,2006,,
+nation,NOUN,,2006,,
+option,NOUN,,2006,,
+word,NOUN,,2006,,
+defeat,VERB,,2006,-0.4588,Negative Verb
+enemies,NOUN,,2006,,
+stand,VERB,,2006,0.0,Neutral Verb
+American,ADJ,NORP,2006,,
+military,NOUN,,2006,,
+vital,ADJ,,2006,,
+mission,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Laura,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+applauded,VERB,,2006,0.3612,Positive Verb
+introduced,VERB,,2006,0.0,Neutral Verb
+Tuesday,PROPN,DATE,2006,,
+evening,NOUN,TIME,2006,,
+Jan.,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+State,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+Address,PROPN,ORG,2006,,
+United,PROPN,,2006,,
+States,PROPN,,2006,,
+Capitol,PROPN,,2006,,
+Washington,PROPN,GPE,2006,,
+White,PROPN,ORG,2006,,
+House,PROPN,ORG,2006,,
+photo,NOUN,,2006,,
+Eric,PROPN,PERSON,2006,,
+Draper,PROPN,PERSON,2006,,
+men,NOUN,,2006,,
+women,NOUN,,2006,,
+uniform,NOUN,,2006,,
+making,VERB,,2006,0.0,Neutral Verb
+sacrifices,NOUN,,2006,,
+showing,VERB,,2006,0.0,Neutral Verb
+sense,NOUN,,2006,,
+duty,NOUN,,2006,,
+stronger,ADJ,,2006,,
+fear,NOUN,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+like,ADP,,2006,,
+fight,VERB,,2006,-0.3818,Negative Verb
+house,NOUN,,2006,,
+house,NOUN,,2006,,
+maze,NOUN,,2006,,
+streets,NOUN,,2006,,
+wear,VERB,,2006,0.0,Neutral Verb
+heavy,ADJ,,2006,,
+gear,NOUN,,2006,,
+desert,NOUN,,2006,,
+heat,NOUN,,2006,,
+comrade,NOUN,,2006,,
+killed,VERB,,2006,-0.6705,Negative Verb
+roadside,NOUN,,2006,,
+bomb,NOUN,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+costs,NOUN,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+stakes,NOUN,,2006,,
+Marine,PROPN,ORG,2006,,
+Staff,PROPN,,2006,,
+Sergeant,PROPN,PERSON,2006,,
+Dan,PROPN,PERSON,2006,,
+Clay,PROPN,PERSON,2006,,
+killed,VERB,,2006,-0.6705,Negative Verb
+month,NOUN,DATE,2006,,
+fighting,VERB,,2006,-0.3612,Negative Verb
+Fallujah,PROPN,GPE,2006,,
+left,VERB,,2006,0.0,Neutral Verb
+letter,NOUN,,2006,,
+family,NOUN,,2006,,
+words,NOUN,,2006,,
+addressed,VERB,,2006,0.0,Neutral Verb
+American,PROPN,NORP,2006,,
+Dan,PROPN,PERSON,2006,,
+wrote,VERB,,2006,0.0,Neutral Verb
+know,VERB,,2006,0.0,Neutral Verb
+honor,NOUN,,2006,,
+honor,NOUN,,2006,,
+protect,VERB,,2006,0.3818,Positive Verb
+serve,VERB,,2006,0.0,Neutral Verb
+faced,VERB,,2006,0.0,Neutral Verb
+death,NOUN,,2006,,
+secure,ADJ,,2006,,
+knowledge,NOUN,,2006,,
+falter,VERB,,2006,0.0,Neutral Verb
+hesitate,VERB,,2006,-0.2732,Negative Verb
+honor,VERB,,2006,0.4939,Positive Verb
+support,VERB,,2006,0.4019,Positive Verb
+honor,NOUN,,2006,,
+protecting,VERB,,2006,0.0,Neutral Verb
+worth,ADJ,,2006,,
+protecting,VERB,,2006,0.0,Neutral Verb
+Staff,PROPN,,2006,,
+Sergeant,PROPN,PERSON,2006,,
+Dan,PROPN,PERSON,2006,,
+Clay,PROPN,PERSON,2006,,
+wife,NOUN,,2006,,
+Lisa,PROPN,PERSON,2006,,
+mom,NOUN,,2006,,
+dad,NOUN,,2006,,
+Sara,PROPN,PERSON,2006,,
+Jo,PROPN,PERSON,2006,,
+Bud,PROPN,,2006,,
+evening,NOUN,TIME,2006,,
+Welcome,INTJ,,2006,,
+Applause,NOUN,,2006,,
+nation,NOUN,,2006,,
+grateful,ADJ,,2006,,
+fallen,VERB,,2006,-0.3612,Negative Verb
+live,VERB,,2006,0.0,Neutral Verb
+memory,NOUN,,2006,,
+country,NOUN,,2006,,
+grateful,ADJ,,2006,,
+volunteer,VERB,,2006,0.0,Neutral Verb
+wear,VERB,,2006,0.0,Neutral Verb
+nation,NOUN,,2006,,
+uniform,NOUN,,2006,,
+honor,VERB,,2006,0.4939,Positive Verb
+brave,ADJ,,2006,,
+troops,NOUN,,2006,,
+let,VERB,,2006,0.0,Neutral Verb
+forget,VERB,,2006,-0.2263,Negative Verb
+sacrifices,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+military,ADJ,,2006,,
+families,NOUN,,2006,,
+Applause,NOUN,,2006,,
+offensive,NOUN,,2006,,
+terror,NOUN,,2006,,
+involves,VERB,,2006,0.0,Neutral Verb
+military,ADJ,,2006,,
+action,NOUN,,2006,,
+Ultimately,ADV,,2006,,
+way,NOUN,,2006,,
+defeat,VERB,,2006,-0.4588,Negative Verb
+terrorists,NOUN,,2006,,
+defeat,VERB,,2006,-0.4588,Negative Verb
+dark,ADJ,,2006,,
+vision,NOUN,,2006,,
+hatred,NOUN,,2006,,
+fear,NOUN,,2006,,
+offering,VERB,,2006,0.0,Neutral Verb
+hopeful,ADJ,,2006,,
+alternative,NOUN,,2006,,
+political,ADJ,,2006,,
+freedom,NOUN,,2006,,
+peaceful,ADJ,,2006,,
+change,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+America,PROPN,GPE,2006,,
+supports,VERB,,2006,0.3612,Positive Verb
+democratic,ADJ,,2006,,
+reform,NOUN,,2006,,
+broader,ADJ,,2006,,
+Middle,PROPN,LOC,2006,,
+East,PROPN,LOC,2006,,
+Elections,NOUN,,2006,,
+vital,ADJ,,2006,,
+beginning,NOUN,,2006,,
+Raising,VERB,,2006,0.0,Neutral Verb
+democracy,NOUN,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+rule,NOUN,,2006,,
+law,NOUN,,2006,,
+protection,NOUN,,2006,,
+minorities,NOUN,,2006,,
+strong,ADJ,,2006,,
+accountable,ADJ,,2006,,
+institutions,NOUN,,2006,,
+longer,ADV,,2006,,
+single,ADJ,,2006,,
+vote,NOUN,,2006,,
+great,ADJ,,2006,,
+people,NOUN,,2006,,
+Egypt,PROPN,GPE,2006,,
+voted,VERB,,2006,0.0,Neutral Verb
+multi,ADJ,,2006,,
+party,ADJ,,2006,,
+presidential,ADJ,,2006,,
+election,NOUN,,2006,,
+government,NOUN,,2006,,
+open,VERB,,2006,0.0,Neutral Verb
+paths,NOUN,,2006,,
+peaceful,ADJ,,2006,,
+opposition,NOUN,,2006,,
+reduce,VERB,,2006,0.0,Neutral Verb
+appeal,NOUN,,2006,,
+radicalism,NOUN,,2006,,
+Palestinian,ADJ,NORP,2006,,
+people,NOUN,,2006,,
+voted,VERB,,2006,0.0,Neutral Verb
+elections,NOUN,,2006,,
+leaders,NOUN,,2006,,
+Hamas,PROPN,ORG,2006,,
+recognize,VERB,,2006,0.0,Neutral Verb
+Israel,PROPN,GPE,2006,,
+disarm,NOUN,,2006,,
+reject,VERB,,2006,-0.4019,Negative Verb
+terrorism,NOUN,,2006,,
+work,VERB,,2006,0.0,Neutral Verb
+lasting,VERB,,2006,0.0,Neutral Verb
+peace,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Saudi,PROPN,GPE,2006,,
+Arabia,PROPN,GPE,2006,,
+taken,VERB,,2006,0.0,Neutral Verb
+steps,NOUN,,2006,,
+reform,NOUN,,2006,,
+offer,VERB,,2006,0.0,Neutral Verb
+people,NOUN,,2006,,
+better,ADJ,,2006,,
+future,NOUN,,2006,,
+pressing,VERB,,2006,0.0,Neutral Verb
+forward,ADV,,2006,,
+efforts,NOUN,,2006,,
+Democracies,NOUN,,2006,,
+Middle,PROPN,LOC,2006,,
+East,PROPN,LOC,2006,,
+look,VERB,,2006,0.0,Neutral Verb
+like,ADP,,2006,,
+reflect,VERB,,2006,0.0,Neutral Verb
+traditions,NOUN,,2006,,
+citizens,NOUN,,2006,,
+liberty,NOUN,,2006,,
+future,NOUN,,2006,,
+nation,NOUN,,2006,,
+Middle,PROPN,LOC,2006,,
+East,PROPN,LOC,2006,,
+liberty,NOUN,,2006,,
+right,NOUN,,2006,,
+hope,NOUN,,2006,,
+humanity,NOUN,,2006,,
+Applause,NOUN,,2006,,
+President,PROPN,,2006,,
+George,PROPN,PERSON,2006,,
+W.,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+waves,VERB,,2006,0.0,Neutral Verb
+upper,ADJ,,2006,,
+visitors,NOUN,,2006,,
+gallery,NOUN,,2006,,
+House,PROPN,ORG,2006,,
+Chamber,PROPN,,2006,,
+following,VERB,,2006,0.0,Neutral Verb
+State,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+remarks,VERB,,2006,0.0,Neutral Verb
+Tuesday,PROPN,DATE,2006,,
+Jan.,PROPN,DATE,2006,,
+31,NUM,DATE,2006,,
+2006,NUM,DATE,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+Capitol,PROPN,FAC,2006,,
+White,PROPN,ORG,2006,,
+House,PROPN,ORG,2006,,
+photo,NOUN,,2006,,
+Eric,PROPN,PERSON,2006,,
+Draper,PROPN,PERSON,2006,,
+true,ADJ,,2006,,
+Iran,PROPN,GPE,2006,,
+nation,NOUN,,2006,,
+held,VERB,,2006,0.0,Neutral Verb
+hostage,NOUN,,2006,,
+small,ADJ,,2006,,
+clerical,ADJ,,2006,,
+elite,NOUN,,2006,,
+isolating,VERB,,2006,0.0,Neutral Verb
+repressing,VERB,,2006,-0.4215,Negative Verb
+people,NOUN,,2006,,
+regime,NOUN,,2006,,
+country,NOUN,,2006,,
+sponsors,VERB,,2006,0.0,Neutral Verb
+terrorists,NOUN,,2006,,
+Palestinian,ADJ,NORP,2006,,
+territories,NOUN,,2006,,
+Lebanon,PROPN,GPE,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+end,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Iranian,ADJ,NORP,2006,,
+government,NOUN,,2006,,
+defying,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+nuclear,ADJ,,2006,,
+ambitions,NOUN,,2006,,
+nations,NOUN,,2006,,
+world,NOUN,,2006,,
+permit,VERB,,2006,0.0,Neutral Verb
+Iranian,ADJ,NORP,2006,,
+regime,NOUN,,2006,,
+gain,VERB,,2006,0.5267,Positive Verb
+nuclear,ADJ,,2006,,
+weapons,NOUN,,2006,,
+Applause,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+continue,VERB,,2006,0.0,Neutral Verb
+rally,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+confront,VERB,,2006,-0.1779,Negative Verb
+threats,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+let,VERB,,2006,0.0,Neutral Verb
+speak,VERB,,2006,0.0,Neutral Verb
+directly,ADV,,2006,,
+citizens,NOUN,,2006,,
+Iran,PROPN,GPE,2006,,
+America,PROPN,GPE,2006,,
+respects,VERB,,2006,0.3182,Positive Verb
+respect,VERB,,2006,0.4767,Positive Verb
+country,NOUN,,2006,,
+respect,VERB,,2006,0.4767,Positive Verb
+right,NOUN,,2006,,
+choose,VERB,,2006,0.0,Neutral Verb
+future,NOUN,,2006,,
+win,VERB,,2006,0.5859,Positive Verb
+freedom,NOUN,,2006,,
+nation,NOUN,,2006,,
+hopes,VERB,,2006,0.4215,Positive Verb
+day,NOUN,DATE,2006,,
+closest,ADJ,,2006,,
+friends,NOUN,,2006,,
+free,ADJ,,2006,,
+democratic,ADJ,,2006,,
+Iran,PROPN,GPE,2006,,
+Applause,NOUN,,2006,,
+overcome,VERB,,2006,0.0,Neutral Verb
+dangers,NOUN,,2006,,
+world,NOUN,,2006,,
+offensive,NOUN,,2006,,
+encouraging,VERB,,2006,0.5267,Positive Verb
+economic,ADJ,,2006,,
+progress,NOUN,,2006,,
+fighting,NOUN,,2006,,
+disease,NOUN,,2006,,
+spreading,VERB,,2006,0.0,Neutral Verb
+hope,NOUN,,2006,,
+hopeless,ADJ,,2006,,
+lands,NOUN,,2006,,
+Isolationism,NOUN,,2006,,
+tie,VERB,,2006,0.0,Neutral Verb
+hands,NOUN,,2006,,
+fighting,VERB,,2006,-0.3612,Negative Verb
+enemies,NOUN,,2006,,
+helping,VERB,,2006,0.296,Positive Verb
+friends,NOUN,,2006,,
+desperate,ADJ,,2006,,
+need,NOUN,,2006,,
+compassion,NOUN,,2006,,
+abroad,ADV,,2006,,
+Americans,PROPN,NORP,2006,,
+believe,VERB,,2006,0.0,Neutral Verb
+God,PROPN,,2006,,
+given,VERB,,2006,0.0,Neutral Verb
+dignity,NOUN,,2006,,
+worth,NOUN,,2006,,
+villager,NOUN,,2006,,
+HIV,PROPN,,2006,,
+AIDS,PROPN,,2006,,
+infant,NOUN,,2006,,
+malaria,NOUN,,2006,,
+refugee,NOUN,,2006,,
+fleeing,VERB,,2006,0.0,Neutral Verb
+genocide,NOUN,,2006,,
+young,ADJ,,2006,,
+girl,NOUN,,2006,,
+sold,VERB,,2006,0.0,Neutral Verb
+slavery,NOUN,,2006,,
+compassion,NOUN,,2006,,
+abroad,ADV,,2006,,
+regions,NOUN,,2006,,
+overwhelmed,VERB,,2006,0.0516,Positive Verb
+poverty,NOUN,,2006,,
+corruption,NOUN,,2006,,
+despair,NOUN,,2006,,
+sources,NOUN,,2006,,
+terrorism,NOUN,,2006,,
+organized,ADJ,,2006,,
+crime,NOUN,,2006,,
+human,ADJ,,2006,,
+trafficking,NOUN,,2006,,
+drug,NOUN,,2006,,
+trade,NOUN,,2006,,
+recent,ADJ,DATE,2006,,
+years,NOUN,DATE,2006,,
+taken,VERB,,2006,0.0,Neutral Verb
+unprecedented,ADJ,,2006,,
+action,NOUN,,2006,,
+fight,VERB,,2006,-0.3818,Negative Verb
+AIDS,PROPN,,2006,,
+malaria,NOUN,,2006,,
+expand,VERB,,2006,0.3182,Positive Verb
+education,NOUN,,2006,,
+girls,NOUN,,2006,,
+reward,VERB,,2006,0.5719,Positive Verb
+developing,VERB,,2006,0.0,Neutral Verb
+nations,NOUN,,2006,,
+moving,VERB,,2006,0.0,Neutral Verb
+forward,ADV,,2006,,
+economic,ADJ,,2006,,
+political,ADJ,,2006,,
+reform,NOUN,,2006,,
+people,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+partner,NOUN,,2006,,
+better,ADJ,,2006,,
+life,NOUN,,2006,,
+Short,ADV,,2006,,
+changing,VERB,,2006,0.0,Neutral Verb
+efforts,NOUN,,2006,,
+increase,VERB,,2006,0.3182,Positive Verb
+suffering,NOUN,,2006,,
+chaos,NOUN,,2006,,
+world,NOUN,,2006,,
+undercut,VERB,,2006,0.0,Neutral Verb
+long,ADJ,,2006,,
+term,NOUN,,2006,,
+security,NOUN,,2006,,
+dull,VERB,,2006,-0.4019,Negative Verb
+conscience,NOUN,,2006,,
+country,NOUN,,2006,,
+urge,VERB,,2006,0.0,Neutral Verb
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+serve,VERB,,2006,0.0,Neutral Verb
+interests,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+showing,VERB,,2006,0.0,Neutral Verb
+compassion,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+country,NOUN,,2006,,
+remain,VERB,,2006,0.0,Neutral Verb
+offensive,NOUN,,2006,,
+terrorism,NOUN,,2006,,
+home,NOUN,,2006,,
+enemy,NOUN,,2006,,
+lost,VERB,,2006,-0.3182,Negative Verb
+desire,NOUN,,2006,,
+capability,NOUN,,2006,,
+attack,VERB,,2006,-0.4767,Negative Verb
+Fortunately,ADV,,2006,,
+nation,NOUN,,2006,,
+superb,ADJ,,2006,,
+professionals,NOUN,,2006,,
+law,NOUN,,2006,,
+enforcement,NOUN,,2006,,
+intelligence,NOUN,,2006,,
+military,NOUN,,2006,,
+homeland,NOUN,,2006,,
+security,NOUN,,2006,,
+men,NOUN,,2006,,
+women,NOUN,,2006,,
+dedicating,VERB,,2006,0.0,Neutral Verb
+lives,NOUN,,2006,,
+protecting,VERB,,2006,0.0,Neutral Verb
+deserve,VERB,,2006,0.0,Neutral Verb
+support,NOUN,,2006,,
+thanks,NOUN,,2006,,
+Applause,NOUN,,2006,,
+deserve,VERB,,2006,0.0,Neutral Verb
+tools,NOUN,,2006,,
+use,VERB,,2006,0.0,Neutral Verb
+fight,VERB,,2006,-0.3818,Negative Verb
+drug,NOUN,,2006,,
+trafficking,NOUN,,2006,,
+organized,ADJ,,2006,,
+crime,NOUN,,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+reauthorize,VERB,,2006,0.0,Neutral Verb
+Patriot,PROPN,LAW,2006,,
+Act,PROPN,LAW,2006,,
+Applause,NOUN,,2006,,
+said,VERB,,2006,0.0,Neutral Verb
+prior,ADV,,2006,,
+attacks,NOUN,,2006,,
+September,PROPN,DATE,2006,,
+11th,NOUN,DATE,2006,,
+government,NOUN,,2006,,
+failed,VERB,,2006,-0.5106,Negative Verb
+connect,VERB,,2006,0.0,Neutral Verb
+dots,NOUN,,2006,,
+conspiracy,NOUN,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+hijackers,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+placed,VERB,,2006,0.0,Neutral Verb
+telephone,NOUN,,2006,,
+calls,NOUN,,2006,,
+al,PROPN,ORG,2006,,
+Qaeda,PROPN,ORG,2006,,
+operatives,VERB,,2006,0.0,Neutral Verb
+overseas,ADV,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+plans,NOUN,,2006,,
+late,ADJ,,2006,,
+prevent,VERB,,2006,0.0258,Neutral Verb
+attack,NOUN,,2006,,
+based,VERB,,2006,0.0,Neutral Verb
+authority,NOUN,,2006,,
+given,VERB,,2006,0.0,Neutral Verb
+Constitution,PROPN,LAW,2006,,
+statute,NOUN,,2006,,
+authorized,VERB,,2006,0.0,Neutral Verb
+terrorist,ADJ,,2006,,
+surveillance,NOUN,,2006,,
+program,NOUN,,2006,,
+aggressively,ADV,,2006,,
+pursue,VERB,,2006,0.0,Neutral Verb
+international,ADJ,,2006,,
+communications,NOUN,,2006,,
+suspected,VERB,,2006,-0.2263,Negative Verb
+al,PROPN,ORG,2006,,
+Qaeda,PROPN,ORG,2006,,
+operatives,NOUN,,2006,,
+affiliates,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+Previous,ADJ,,2006,,
+Presidents,NOUN,,2006,,
+constitutional,ADJ,,2006,,
+authority,NOUN,,2006,,
+federal,ADJ,,2006,,
+courts,NOUN,,2006,,
+approved,VERB,,2006,0.4215,Positive Verb
+use,NOUN,,2006,,
+authority,NOUN,,2006,,
+Appropriate,ADJ,,2006,,
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+kept,VERB,,2006,0.0,Neutral Verb
+informed,VERB,,2006,0.0,Neutral Verb
+terrorist,ADJ,,2006,,
+surveillance,NOUN,,2006,,
+program,NOUN,,2006,,
+helped,VERB,,2006,0.0,Neutral Verb
+prevent,VERB,,2006,0.0258,Neutral Verb
+terrorist,ADJ,,2006,,
+attacks,NOUN,,2006,,
+remains,VERB,,2006,0.0,Neutral Verb
+essential,ADJ,,2006,,
+security,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+people,NOUN,,2006,,
+inside,ADP,,2006,,
+country,NOUN,,2006,,
+talking,VERB,,2006,0.0,Neutral Verb
+al,PROPN,ORG,2006,,
+Qaeda,PROPN,ORG,2006,,
+want,VERB,,2006,0.0772,Positive Verb
+know,VERB,,2006,0.0,Neutral Verb
+sit,VERB,,2006,0.0,Neutral Verb
+wait,VERB,,2006,0.0,Neutral Verb
+hit,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+areas,NOUN,,2006,,
+disruption,NOUN,,2006,,
+terror,NOUN,,2006,,
+networks,NOUN,,2006,,
+victory,NOUN,,2006,,
+Iraq,PROPN,GPE,2006,,
+spread,NOUN,,2006,,
+freedom,NOUN,,2006,,
+hope,NOUN,,2006,,
+troubled,ADJ,,2006,,
+regions,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+support,NOUN,,2006,,
+friends,NOUN,,2006,,
+allies,NOUN,,2006,,
+draw,VERB,,2006,0.0,Neutral Verb
+support,NOUN,,2006,,
+clear,ADJ,,2006,,
+principles,NOUN,,2006,,
+willing,ADJ,,2006,,
+act,VERB,,2006,0.0,Neutral Verb
+alternative,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+leadership,NOUN,,2006,,
+dramatically,ADV,,2006,,
+dangerous,ADJ,,2006,,
+anxious,ADJ,,2006,,
+world,NOUN,,2006,,
+choose,VERB,,2006,0.0,Neutral Verb
+lead,VERB,,2006,0.0,Neutral Verb
+privilege,NOUN,,2006,,
+serve,VERB,,2006,0.0,Neutral Verb
+values,NOUN,,2006,,
+gave,VERB,,2006,0.0,Neutral Verb
+birth,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+leaders,NOUN,,2006,,
+Roosevelt,PROPN,GPE,2006,,
+Truman,PROPN,PERSON,2006,,
+Kennedy,PROPN,PERSON,2006,,
+Reagan,PROPN,PERSON,2006,,
+rejected,VERB,,2006,-0.5106,Negative Verb
+isolation,NOUN,,2006,,
+retreat,NOUN,,2006,,
+knew,VERB,,2006,0.0,Neutral Verb
+America,PROPN,GPE,2006,,
+secure,ADJ,,2006,,
+freedom,NOUN,,2006,,
+march,NOUN,,2006,,
+generation,NOUN,,2006,,
+long,ADJ,,2006,,
+war,NOUN,,2006,,
+determined,ADJ,,2006,,
+enemy,NOUN,,2006,,
+war,NOUN,,2006,,
+fought,VERB,,2006,-0.3182,Negative Verb
+Presidents,NOUN,,2006,,
+parties,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+steady,ADJ,,2006,,
+bipartisan,ADJ,,2006,,
+support,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+tonight,NOUN,TIME,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+let,VERB,,2006,0.0,Neutral Verb
+protect,VERB,,2006,0.3818,Positive Verb
+country,NOUN,,2006,,
+support,VERB,,2006,0.4019,Positive Verb
+men,NOUN,,2006,,
+women,NOUN,,2006,,
+defend,VERB,,2006,0.0,Neutral Verb
+lead,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+freedom,NOUN,,2006,,
+Applause,NOUN,,2006,,
+home,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+great,ADJ,,2006,,
+opportunity,NOUN,,2006,,
+build,VERB,,2006,0.0,Neutral Verb
+prosperity,NOUN,,2006,,
+country,NOUN,,2006,,
+strengthening,VERB,,2006,0.4939,Positive Verb
+economic,ADJ,,2006,,
+leadership,NOUN,,2006,,
+world,NOUN,,2006,,
+economy,NOUN,,2006,,
+healthy,ADJ,,2006,,
+vigorous,ADJ,,2006,,
+growing,VERB,,2006,0.1779,Positive Verb
+faster,ADV,,2006,,
+major,ADJ,,2006,,
+industrialized,VERB,,2006,0.0,Neutral Verb
+nations,NOUN,,2006,,
+half,NOUN,,2006,,
+years,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+created,VERB,,2006,0.25,Positive Verb
+4.6,NUM,CARDINAL,2006,,
+million,NUM,CARDINAL,2006,,
+new,ADJ,,2006,,
+jobs,NOUN,,2006,,
+Japan,PROPN,GPE,2006,,
+European,PROPN,ORG,2006,,
+Union,PROPN,ORG,2006,,
+combined,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+face,NOUN,,2006,,
+higher,ADJ,,2006,,
+energy,NOUN,,2006,,
+prices,NOUN,,2006,,
+natural,ADJ,,2006,,
+disasters,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+people,NOUN,,2006,,
+turned,VERB,,2006,0.0,Neutral Verb
+economic,ADJ,,2006,,
+performance,NOUN,,2006,,
+envy,NOUN,,2006,,
+world,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+economy,NOUN,,2006,,
+preeminent,ADJ,,2006,,
+afford,VERB,,2006,0.0,Neutral Verb
+complacent,ADJ,,2006,,
+dynamic,ADJ,,2006,,
+world,NOUN,,2006,,
+economy,NOUN,,2006,,
+seeing,VERB,,2006,0.0,Neutral Verb
+new,ADJ,,2006,,
+competitors,NOUN,,2006,,
+like,ADP,,2006,,
+China,PROPN,GPE,2006,,
+India,PROPN,GPE,2006,,
+creates,VERB,,2006,0.2732,Positive Verb
+uncertainty,NOUN,,2006,,
+makes,VERB,,2006,0.0,Neutral Verb
+easier,ADJ,,2006,,
+feed,VERB,,2006,0.0,Neutral Verb
+people,NOUN,,2006,,
+fears,NOUN,,2006,,
+seeing,VERB,,2006,0.0,Neutral Verb
+old,ADJ,,2006,,
+temptations,NOUN,,2006,,
+return,NOUN,,2006,,
+Protectionists,NOUN,,2006,,
+want,VERB,,2006,0.0772,Positive Verb
+escape,VERB,,2006,0.1779,Positive Verb
+competition,NOUN,,2006,,
+pretending,VERB,,2006,0.1027,Positive Verb
+high,ADJ,,2006,,
+standard,NOUN,,2006,,
+living,NOUN,,2006,,
+walling,VERB,,2006,0.0,Neutral Verb
+economy,NOUN,,2006,,
+government,NOUN,,2006,,
+needs,VERB,,2006,0.0,Neutral Verb
+larger,ADJ,,2006,,
+role,NOUN,,2006,,
+directing,VERB,,2006,0.0,Neutral Verb
+economy,NOUN,,2006,,
+centralizing,VERB,,2006,0.0,Neutral Verb
+power,NOUN,,2006,,
+Washington,PROPN,GPE,2006,,
+increasing,VERB,,2006,0.0,Neutral Verb
+taxes,NOUN,,2006,,
+hear,VERB,,2006,0.0,Neutral Verb
+claims,NOUN,,2006,,
+immigrants,NOUN,,2006,,
+bad,ADJ,,2006,,
+economy,NOUN,,2006,,
+economy,NOUN,,2006,,
+function,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+forms,NOUN,,2006,,
+economic,ADJ,,2006,,
+retreat,NOUN,,2006,,
+lead,VERB,,2006,0.0,Neutral Verb
+direction,NOUN,,2006,,
+stagnant,ADJ,,2006,,
+second,ADJ,ORDINAL,2006,,
+rate,NOUN,,2006,,
+economy,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+set,VERB,,2006,0.0,Neutral Verb
+better,ADJ,,2006,,
+path,NOUN,,2006,,
+agenda,NOUN,,2006,,
+nation,NOUN,,2006,,
+competes,VERB,,2006,0.0,Neutral Verb
+confidence,NOUN,,2006,,
+agenda,NOUN,,2006,,
+raise,VERB,,2006,0.0,Neutral Verb
+standards,NOUN,,2006,,
+living,NOUN,,2006,,
+generate,VERB,,2006,0.0,Neutral Verb
+new,ADJ,,2006,,
+jobs,NOUN,,2006,,
+Americans,PROPN,NORP,2006,,
+fear,VERB,,2006,-0.4939,Negative Verb
+economic,ADJ,,2006,,
+future,NOUN,,2006,,
+intend,VERB,,2006,0.0,Neutral Verb
+shape,VERB,,2006,0.0,Neutral Verb
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+begins,VERB,,2006,0.0,Neutral Verb
+keeping,VERB,,2006,0.0,Neutral Verb
+economy,NOUN,,2006,,
+growing,VERB,,2006,0.1779,Positive Verb
+economy,NOUN,,2006,,
+grows,VERB,,2006,0.0,Neutral Verb
+Americans,PROPN,NORP,2006,,
+money,NOUN,,2006,,
+spend,VERB,,2006,0.0,Neutral Verb
+save,VERB,,2006,0.4939,Positive Verb
+invest,VERB,,2006,0.0,Neutral Verb
+years,NOUN,DATE,2006,,
+tax,NOUN,,2006,,
+relief,NOUN,,2006,,
+passed,VERB,,2006,0.0,Neutral Verb
+left,VERB,,2006,0.0,Neutral Verb
+$,SYM,MONEY,2006,,
+880,NUM,MONEY,2006,,
+billion,NUM,MONEY,2006,,
+hands,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+workers,NOUN,,2006,,
+investors,NOUN,,2006,,
+small,ADJ,,2006,,
+businesses,NOUN,,2006,,
+families,NOUN,,2006,,
+help,VERB,,2006,0.4019,Positive Verb
+produce,VERB,,2006,0.0,Neutral Verb
+years,NOUN,DATE,2006,,
+uninterrupted,ADJ,,2006,,
+economic,ADJ,,2006,,
+growth,NOUN,,2006,,
+Applause,NOUN,,2006,,
+tax,NOUN,,2006,,
+relief,NOUN,,2006,,
+set,VERB,,2006,0.0,Neutral Verb
+expire,VERB,,2006,0.0,Neutral Verb
+years,NOUN,DATE,2006,,
+American,ADJ,NORP,2006,,
+families,NOUN,,2006,,
+face,VERB,,2006,0.0,Neutral Verb
+massive,ADJ,,2006,,
+tax,NOUN,,2006,,
+increase,NOUN,,2006,,
+expect,VERB,,2006,0.0,Neutral Verb
+welcome,VERB,,2006,0.4588,Positive Verb
+America,PROPN,GPE,2006,,
+needs,VERB,,2006,0.0,Neutral Verb
+temporary,ADJ,,2006,,
+expansion,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+temporary,ADJ,,2006,,
+tax,NOUN,,2006,,
+relief,NOUN,,2006,,
+urge,VERB,,2006,0.0,Neutral Verb
+Congress,PROPN,ORG,2006,,
+act,VERB,,2006,0.0,Neutral Verb
+responsibly,ADV,,2006,,
+tax,NOUN,,2006,,
+cuts,NOUN,,2006,,
+permanent,ADJ,,2006,,
+Applause,NOUN,,2006,,
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+good,ADJ,,2006,,
+stewards,NOUN,,2006,,
+tax,NOUN,,2006,,
+dollars,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+presidency,NOUN,,2006,,
+reduced,VERB,,2006,0.0,Neutral Verb
+growth,NOUN,,2006,,
+non,ADJ,,2006,,
+security,ADJ,,2006,,
+discretionary,ADJ,,2006,,
+spending,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+passed,VERB,,2006,0.0,Neutral Verb
+bills,NOUN,,2006,,
+cut,VERB,,2006,-0.2732,Negative Verb
+spending,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+budget,NOUN,,2006,,
+cut,VERB,,2006,-0.2732,Negative Verb
+reduce,VERB,,2006,0.0,Neutral Verb
+eliminate,VERB,,2006,0.0,Neutral Verb
+140,NUM,CARDINAL,2006,,
+programs,NOUN,,2006,,
+performing,VERB,,2006,0.0,Neutral Verb
+poorly,ADV,,2006,,
+fulfilling,VERB,,2006,0.0,Neutral Verb
+essential,ADJ,,2006,,
+priorities,NOUN,,2006,,
+passing,VERB,,2006,0.0,Neutral Verb
+reforms,NOUN,,2006,,
+save,VERB,,2006,0.4939,Positive Verb
+American,ADJ,NORP,2006,,
+taxpayer,NOUN,,2006,,
+$,SYM,MONEY,2006,,
+14,NUM,MONEY,2006,,
+billion,NUM,MONEY,2006,,
+year,NOUN,DATE,2006,,
+stay,VERB,,2006,0.0,Neutral Verb
+track,NOUN,,2006,,
+cut,VERB,,2006,-0.2732,Negative Verb
+deficit,NOUN,,2006,,
+half,NOUN,CARDINAL,2006,,
+2009,NUM,DATE,2006,,
+Applause,NOUN,,2006,,
+pleased,ADJ,,2006,,
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+working,VERB,,2006,0.0,Neutral Verb
+earmark,NOUN,,2006,,
+reform,NOUN,,2006,,
+federal,ADJ,,2006,,
+budget,NOUN,,2006,,
+special,ADJ,,2006,,
+interest,NOUN,,2006,,
+projects,NOUN,,2006,,
+Applause,NOUN,,2006,,
+tackle,VERB,,2006,0.0,Neutral Verb
+problem,NOUN,,2006,,
+pass,VERB,,2006,0.0,Neutral Verb
+line,NOUN,,2006,,
+item,NOUN,,2006,,
+veto,NOUN,,2006,,
+Applause,NOUN,,2006,,
+confront,VERB,,2006,-0.1779,Negative Verb
+larger,ADJ,,2006,,
+challenge,NOUN,,2006,,
+mandatory,ADJ,,2006,,
+spending,NOUN,,2006,,
+entitlements,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+78,NUM,CARDINAL,2006,,
+million,NUM,CARDINAL,2006,,
+baby,NOUN,,2006,,
+boomers,NOUN,,2006,,
+turn,VERB,,2006,0.0,Neutral Verb
+60,NUM,CARDINAL,2006,,
+including,VERB,,2006,0.0,Neutral Verb
+Dad,PROPN,PERSON,2006,,
+favorite,ADJ,,2006,,
+people,NOUN,,2006,,
+President,PROPN,,2006,,
+Clinton,PROPN,PERSON,2006,,
+Laughter,PROPN,PERSON,2006,,
+milestone,NOUN,,2006,,
+personal,ADJ,,2006,,
+crisis,NOUN,,2006,,
+laughter,NOUN,,2006,,
+national,ADJ,,2006,,
+challenge,NOUN,,2006,,
+retirement,NOUN,,2006,,
+baby,NOUN,,2006,,
+boom,NOUN,,2006,,
+generation,NOUN,,2006,,
+unprecedented,ADJ,,2006,,
+strains,NOUN,,2006,,
+federal,ADJ,,2006,,
+government,NOUN,,2006,,
+2030,NUM,DATE,2006,,
+spending,VERB,,2006,0.0,Neutral Verb
+Social,PROPN,ORG,2006,,
+Security,PROPN,ORG,2006,,
+Medicare,PROPN,ORG,2006,,
+Medicaid,PROPN,ORG,2006,,
+60,NUM,PERCENT,2006,,
+percent,NOUN,PERCENT,2006,,
+entire,ADJ,,2006,,
+federal,ADJ,,2006,,
+budget,NOUN,,2006,,
+present,VERB,,2006,0.0,Neutral Verb
+future,ADJ,,2006,,
+Congresses,PROPN,,2006,,
+impossible,ADJ,,2006,,
+choices,NOUN,,2006,,
+staggering,VERB,,2006,0.0,Neutral Verb
+tax,NOUN,,2006,,
+increases,NOUN,,2006,,
+immense,ADJ,,2006,,
+deficits,NOUN,,2006,,
+deep,ADJ,,2006,,
+cuts,NOUN,,2006,,
+category,NOUN,,2006,,
+spending,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+act,VERB,,2006,0.0,Neutral Verb
+year,NOUN,DATE,2006,,
+proposal,NOUN,,2006,,
+save,VERB,,2006,0.4939,Positive Verb
+Social,PROPN,ORG,2006,,
+Security,PROPN,ORG,2006,,
+applause,NOUN,,2006,,
+rising,VERB,,2006,0.0,Neutral Verb
+cost,NOUN,,2006,,
+entitlements,NOUN,,2006,,
+problem,NOUN,,2006,,
+going,VERB,,2006,0.0,Neutral Verb
+away,ADV,,2006,,
+Applause,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+fail,VERB,,2006,-0.5423,Negative Verb
+act,VERB,,2006,0.0,Neutral Verb
+situation,NOUN,,2006,,
+gets,VERB,,2006,0.0,Neutral Verb
+worse,ADJ,,2006,,
+tonight,NOUN,TIME,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+join,VERB,,2006,0.296,Positive Verb
+creating,VERB,,2006,0.296,Positive Verb
+commission,NOUN,,2006,,
+examine,VERB,,2006,0.0,Neutral Verb
+impact,NOUN,,2006,,
+baby,NOUN,,2006,,
+boom,NOUN,,2006,,
+retirements,NOUN,,2006,,
+Social,PROPN,ORG,2006,,
+Security,PROPN,ORG,2006,,
+Medicare,PROPN,ORG,2006,,
+Medicaid,PROPN,ORG,2006,,
+commission,NOUN,,2006,,
+include,VERB,,2006,0.0,Neutral Verb
+members,NOUN,,2006,,
+Congress,PROPN,ORG,2006,,
+parties,NOUN,,2006,,
+offer,VERB,,2006,0.0,Neutral Verb
+bipartisan,ADJ,,2006,,
+solutions,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+aside,ADV,,2006,,
+partisan,ADJ,,2006,,
+politics,NOUN,,2006,,
+work,VERB,,2006,0.0,Neutral Verb
+problem,NOUN,,2006,,
+solved,VERB,,2006,0.2732,Positive Verb
+Applause,NOUN,,2006,,
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+open,VERB,,2006,0.0,Neutral Verb
+markets,NOUN,,2006,,
+Americans,PROPN,NORP,2006,,
+grow,VERB,,2006,0.0,Neutral Verb
+factory,NOUN,,2006,,
+jobs,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+related,VERB,,2006,0.0,Neutral Verb
+global,ADJ,,2006,,
+trade,NOUN,,2006,,
+want,VERB,,2006,0.0772,Positive Verb
+people,NOUN,,2006,,
+buy,VERB,,2006,0.0,Neutral Verb
+American,PROPN,NORP,2006,,
+open,ADJ,,2006,,
+markets,NOUN,,2006,,
+level,NOUN,,2006,,
+playing,NOUN,,2006,,
+field,NOUN,,2006,,
+produce,VERB,,2006,0.0,Neutral Verb
+compete,VERB,,2006,0.0,Neutral Verb
+American,ADJ,NORP,2006,,
+worker,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+immigration,NOUN,,2006,,
+system,NOUN,,2006,,
+upholds,VERB,,2006,0.0,Neutral Verb
+laws,NOUN,,2006,,
+reflects,VERB,,2006,0.0,Neutral Verb
+values,NOUN,,2006,,
+serves,VERB,,2006,0.0,Neutral Verb
+interests,NOUN,,2006,,
+economy,NOUN,,2006,,
+nation,NOUN,,2006,,
+needs,VERB,,2006,0.0,Neutral Verb
+orderly,ADJ,,2006,,
+secure,ADJ,,2006,,
+borders,NOUN,,2006,,
+Applause,NOUN,,2006,,
+meet,VERB,,2006,0.0,Neutral Verb
+goal,NOUN,,2006,,
+stronger,ADJ,,2006,,
+immigration,NOUN,,2006,,
+enforcement,NOUN,,2006,,
+border,NOUN,,2006,,
+protection,NOUN,,2006,,
+Applause,NOUN,,2006,,
+rational,ADJ,,2006,,
+humane,ADJ,,2006,,
+guest,NOUN,,2006,,
+worker,NOUN,,2006,,
+program,NOUN,,2006,,
+rejects,VERB,,2006,-0.4939,Negative Verb
+amnesty,VERB,,2006,0.0,Neutral Verb
+allows,VERB,,2006,0.0,Neutral Verb
+temporary,ADJ,,2006,,
+jobs,NOUN,,2006,,
+people,NOUN,,2006,,
+seek,VERB,,2006,0.0,Neutral Verb
+legally,ADV,,2006,,
+reduces,VERB,,2006,0.0,Neutral Verb
+smuggling,NOUN,,2006,,
+crime,NOUN,,2006,,
+border,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+affordable,ADJ,,2006,,
+health,NOUN,,2006,,
+care,NOUN,,2006,,
+Applause,NOUN,,2006,,
+government,NOUN,,2006,,
+responsibility,NOUN,,2006,,
+provide,VERB,,2006,0.0,Neutral Verb
+health,NOUN,,2006,,
+care,NOUN,,2006,,
+poor,ADJ,,2006,,
+elderly,ADJ,,2006,,
+meeting,VERB,,2006,0.0,Neutral Verb
+responsibility,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Americans,PROPN,NORP,2006,,
+Americans,PROPN,NORP,2006,,
+confront,VERB,,2006,-0.1779,Negative Verb
+rising,VERB,,2006,0.0,Neutral Verb
+cost,NOUN,,2006,,
+care,NOUN,,2006,,
+strengthen,VERB,,2006,0.3182,Positive Verb
+doctor,NOUN,,2006,,
+patient,NOUN,,2006,,
+relationship,NOUN,,2006,,
+help,VERB,,2006,0.4019,Positive Verb
+people,NOUN,,2006,,
+afford,VERB,,2006,0.0,Neutral Verb
+insurance,NOUN,,2006,,
+coverage,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+wider,ADJ,,2006,,
+use,NOUN,,2006,,
+electronic,ADJ,,2006,,
+records,NOUN,,2006,,
+health,NOUN,,2006,,
+information,NOUN,,2006,,
+technology,NOUN,,2006,,
+help,VERB,,2006,0.4019,Positive Verb
+control,VERB,,2006,0.0,Neutral Verb
+costs,NOUN,,2006,,
+reduce,VERB,,2006,0.0,Neutral Verb
+dangerous,ADJ,,2006,,
+medical,ADJ,,2006,,
+errors,NOUN,,2006,,
+strengthen,VERB,,2006,0.3182,Positive Verb
+health,NOUN,,2006,,
+savings,NOUN,,2006,,
+accounts,NOUN,,2006,,
+making,VERB,,2006,0.0,Neutral Verb
+sure,ADJ,,2006,,
+individuals,NOUN,,2006,,
+small,ADJ,,2006,,
+business,NOUN,,2006,,
+employees,NOUN,,2006,,
+buy,VERB,,2006,0.0,Neutral Verb
+insurance,NOUN,,2006,,
+advantages,NOUN,,2006,,
+people,NOUN,,2006,,
+working,VERB,,2006,0.0,Neutral Verb
+big,ADJ,,2006,,
+businesses,NOUN,,2006,,
+Applause,NOUN,,2006,,
+coverage,NOUN,,2006,,
+portable,ADJ,,2006,,
+workers,NOUN,,2006,,
+switch,VERB,,2006,0.0,Neutral Verb
+jobs,NOUN,,2006,,
+having,VERB,,2006,0.0,Neutral Verb
+worry,VERB,,2006,-0.4404,Negative Verb
+losing,VERB,,2006,-0.3818,Negative Verb
+health,NOUN,,2006,,
+insurance,NOUN,,2006,,
+Applause,NOUN,,2006,,
+lawsuits,NOUN,,2006,,
+driving,VERB,,2006,0.0,Neutral Verb
+good,ADJ,,2006,,
+doctors,NOUN,,2006,,
+practice,NOUN,,2006,,
+leaving,VERB,,2006,0.0,Neutral Verb
+women,NOUN,,2006,,
+nearly,ADV,CARDINAL,2006,,
+"1,500",NUM,CARDINAL,2006,,
+American,ADJ,NORP,2006,,
+counties,NOUN,,2006,,
+single,ADJ,,2006,,
+OB,PROPN,,2006,,
+GYN,PROPN,,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+Congress,PROPN,ORG,2006,,
+pass,VERB,,2006,0.0,Neutral Verb
+medical,ADJ,,2006,,
+liability,NOUN,,2006,,
+reform,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+Applause,NOUN,,2006,,
+Keeping,VERB,ORG,2006,0.0,Neutral Verb
+America,PROPN,ORG,2006,,
+competitive,ADJ,,2006,,
+requires,VERB,,2006,0.0,Neutral Verb
+affordable,ADJ,,2006,,
+energy,NOUN,,2006,,
+problem,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+addicted,VERB,,2006,0.0,Neutral Verb
+oil,NOUN,,2006,,
+imported,VERB,,2006,0.0,Neutral Verb
+unstable,ADJ,,2006,,
+parts,NOUN,,2006,,
+world,NOUN,,2006,,
+best,ADJ,,2006,,
+way,NOUN,,2006,,
+break,VERB,,2006,0.0,Neutral Verb
+addiction,NOUN,,2006,,
+technology,NOUN,,2006,,
+2001,NUM,DATE,2006,,
+spent,VERB,,2006,0.0,Neutral Verb
+nearly,ADV,MONEY,2006,,
+$,SYM,MONEY,2006,,
+10,NUM,MONEY,2006,,
+billion,NUM,MONEY,2006,,
+develop,VERB,,2006,0.0,Neutral Verb
+cleaner,ADJ,,2006,,
+cheaper,ADJ,,2006,,
+reliable,ADJ,,2006,,
+alternative,ADJ,,2006,,
+energy,NOUN,,2006,,
+sources,NOUN,,2006,,
+threshold,NOUN,,2006,,
+incredible,ADJ,,2006,,
+advances,NOUN,,2006,,
+tonight,NOUN,TIME,2006,,
+announce,VERB,,2006,0.0,Neutral Verb
+Advanced,PROPN,ORG,2006,,
+Energy,PROPN,ORG,2006,,
+Initiative,PROPN,ORG,2006,,
+22,NUM,PERCENT,2006,,
+percent,NOUN,PERCENT,2006,,
+increase,NOUN,,2006,,
+clean,ADJ,,2006,,
+energy,NOUN,,2006,,
+research,NOUN,,2006,,
+Department,PROPN,ORG,2006,,
+Energy,PROPN,ORG,2006,,
+push,VERB,,2006,0.0,Neutral Verb
+breakthroughs,NOUN,,2006,,
+vital,ADJ,,2006,,
+areas,NOUN,,2006,,
+change,VERB,,2006,0.0,Neutral Verb
+power,VERB,,2006,0.0,Neutral Verb
+homes,NOUN,,2006,,
+offices,NOUN,,2006,,
+invest,VERB,,2006,0.0,Neutral Verb
+zero,NUM,CARDINAL,2006,,
+emission,NOUN,,2006,,
+coal,NOUN,,2006,,
+fired,VERB,,2006,-0.5574,Negative Verb
+plants,NOUN,,2006,,
+revolutionary,ADJ,,2006,,
+solar,ADJ,,2006,,
+wind,NOUN,,2006,,
+technologies,NOUN,,2006,,
+clean,ADJ,,2006,,
+safe,ADJ,,2006,,
+nuclear,ADJ,,2006,,
+energy,NOUN,,2006,,
+Applause,NOUN,,2006,,
+change,VERB,,2006,0.0,Neutral Verb
+power,VERB,,2006,0.0,Neutral Verb
+automobiles,NOUN,,2006,,
+increase,VERB,,2006,0.3182,Positive Verb
+research,NOUN,,2006,,
+better,ADJ,,2006,,
+batteries,NOUN,,2006,,
+hybrid,ADJ,,2006,,
+electric,ADJ,,2006,,
+cars,NOUN,,2006,,
+pollution,NOUN,,2006,,
+free,ADJ,,2006,,
+cars,NOUN,,2006,,
+run,VERB,,2006,0.0,Neutral Verb
+hydrogen,NOUN,,2006,,
+fund,VERB,,2006,0.0,Neutral Verb
+additional,ADJ,,2006,,
+research,NOUN,,2006,,
+cutting,VERB,,2006,-0.128,Negative Verb
+edge,NOUN,,2006,,
+methods,NOUN,,2006,,
+producing,VERB,,2006,0.0,Neutral Verb
+ethanol,NOUN,,2006,,
+corn,NOUN,,2006,,
+wood,NOUN,,2006,,
+chips,NOUN,,2006,,
+stalks,NOUN,,2006,,
+switch,VERB,,2006,0.0,Neutral Verb
+grass,NOUN,,2006,,
+goal,NOUN,,2006,,
+new,ADJ,,2006,,
+kind,NOUN,,2006,,
+ethanol,NOUN,,2006,,
+practical,ADJ,,2006,,
+competitive,ADJ,,2006,,
+years,NOUN,DATE,2006,,
+Applause,NOUN,,2006,,
+Breakthroughs,NOUN,,2006,,
+new,ADJ,,2006,,
+technologies,NOUN,,2006,,
+help,VERB,,2006,0.4019,Positive Verb
+reach,VERB,,2006,0.0258,Neutral Verb
+great,ADJ,,2006,,
+goal,NOUN,,2006,,
+replace,VERB,,2006,0.0,Neutral Verb
+75,NUM,PERCENT,2006,,
+percent,NOUN,PERCENT,2006,,
+oil,NOUN,,2006,,
+imports,NOUN,,2006,,
+Middle,PROPN,LOC,2006,,
+East,PROPN,LOC,2006,,
+2025,NUM,DATE,2006,,
+Applause,NOUN,,2006,,
+applying,VERB,,2006,0.0,Neutral Verb
+talent,NOUN,,2006,,
+technology,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+country,NOUN,,2006,,
+dramatically,ADV,,2006,,
+improve,VERB,,2006,0.4404,Positive Verb
+environment,NOUN,,2006,,
+petroleum,NOUN,,2006,,
+based,VERB,,2006,0.0,Neutral Verb
+economy,NOUN,,2006,,
+dependence,NOUN,,2006,,
+Middle,ADJ,LOC,2006,,
+Eastern,ADJ,LOC,2006,,
+oil,NOUN,,2006,,
+thing,NOUN,,2006,,
+past,NOUN,,2006,,
+Applause,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+competitive,ADJ,,2006,,
+commitment,NOUN,,2006,,
+necessary,ADJ,,2006,,
+continue,VERB,,2006,0.0,Neutral Verb
+lead,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+human,ADJ,,2006,,
+talent,NOUN,,2006,,
+creativity,NOUN,,2006,,
+greatest,ADJ,,2006,,
+advantage,NOUN,,2006,,
+world,NOUN,,2006,,
+educated,ADJ,,2006,,
+hardworking,ADJ,,2006,,
+ambitious,ADJ,,2006,,
+people,NOUN,,2006,,
+going,VERB,,2006,0.0,Neutral Verb
+edge,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+announce,VERB,,2006,0.0,Neutral Verb
+American,PROPN,ORG,2006,,
+Competitiveness,PROPN,ORG,2006,,
+Initiative,PROPN,ORG,2006,,
+encourage,VERB,,2006,0.5106,Positive Verb
+innovation,NOUN,,2006,,
+economy,NOUN,,2006,,
+nation,NOUN,,2006,,
+children,NOUN,,2006,,
+firm,ADJ,,2006,,
+grounding,NOUN,,2006,,
+math,NOUN,,2006,,
+science,NOUN,,2006,,
+Applause,NOUN,,2006,,
+propose,VERB,,2006,0.0,Neutral Verb
+double,VERB,,2006,0.0,Neutral Verb
+federal,ADJ,,2006,,
+commitment,NOUN,,2006,,
+critical,ADJ,,2006,,
+basic,ADJ,,2006,,
+research,NOUN,,2006,,
+programs,NOUN,,2006,,
+physical,ADJ,,2006,,
+sciences,NOUN,,2006,,
+10,NUM,DATE,2006,,
+years,NOUN,DATE,2006,,
+funding,NOUN,,2006,,
+support,VERB,,2006,0.4019,Positive Verb
+work,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+creative,ADJ,,2006,,
+minds,NOUN,,2006,,
+explore,VERB,,2006,0.0,Neutral Verb
+promising,VERB,,2006,0.4019,Positive Verb
+areas,NOUN,,2006,,
+nanotechnology,NOUN,,2006,,
+supercomputing,NOUN,,2006,,
+alternative,ADJ,,2006,,
+energy,NOUN,,2006,,
+sources,NOUN,,2006,,
+Second,ADV,ORDINAL,2006,,
+propose,VERB,,2006,0.0,Neutral Verb
+permanent,ADJ,,2006,,
+research,NOUN,,2006,,
+development,NOUN,,2006,,
+tax,NOUN,,2006,,
+credit,NOUN,,2006,,
+applause,NOUN,,2006,,
+encourage,VERB,,2006,0.5106,Positive Verb
+bolder,ADJ,,2006,,
+private,ADJ,,2006,,
+sector,NOUN,,2006,,
+initiatives,NOUN,,2006,,
+technology,NOUN,,2006,,
+research,NOUN,,2006,,
+public,ADJ,,2006,,
+private,ADJ,,2006,,
+sectors,NOUN,,2006,,
+improve,VERB,,2006,0.4404,Positive Verb
+quality,NOUN,,2006,,
+life,NOUN,,2006,,
+ensure,VERB,,2006,0.3818,Positive Verb
+America,PROPN,GPE,2006,,
+lead,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+opportunity,NOUN,,2006,,
+innovation,NOUN,,2006,,
+decades,NOUN,DATE,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+Applause,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+encourage,VERB,,2006,0.5106,Positive Verb
+children,NOUN,,2006,,
+math,NOUN,,2006,,
+science,NOUN,,2006,,
+sure,ADJ,,2006,,
+courses,NOUN,,2006,,
+rigorous,ADJ,,2006,,
+compete,VERB,,2006,0.0,Neutral Verb
+nations,NOUN,,2006,,
+good,ADJ,,2006,,
+start,NOUN,,2006,,
+early,ADJ,,2006,,
+grades,NOUN,,2006,,
+Child,NOUN,,2006,,
+Left,VERB,,2006,0.0,Neutral Verb
+Act,PROPN,,2006,,
+raising,VERB,,2006,0.0,Neutral Verb
+standards,NOUN,,2006,,
+lifting,VERB,,2006,0.0,Neutral Verb
+test,NOUN,,2006,,
+scores,NOUN,,2006,,
+country,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+propose,VERB,,2006,0.0,Neutral Verb
+train,VERB,,2006,0.0,Neutral Verb
+"70,000",NUM,CARDINAL,2006,,
+high,ADJ,,2006,,
+school,NOUN,,2006,,
+teachers,NOUN,,2006,,
+lead,VERB,,2006,0.0,Neutral Verb
+advanced,ADJ,,2006,,
+placement,NOUN,,2006,,
+courses,NOUN,,2006,,
+math,NOUN,,2006,,
+science,NOUN,,2006,,
+bring,VERB,,2006,0.0,Neutral Verb
+"30,000",NUM,CARDINAL,2006,,
+math,NOUN,,2006,,
+science,NOUN,,2006,,
+professionals,NOUN,,2006,,
+teach,VERB,,2006,0.0,Neutral Verb
+classrooms,NOUN,,2006,,
+early,ADJ,,2006,,
+help,NOUN,,2006,,
+students,NOUN,,2006,,
+struggle,VERB,,2006,-0.3182,Negative Verb
+math,NOUN,,2006,,
+better,ADJ,,2006,,
+chance,NOUN,,2006,,
+good,ADJ,,2006,,
+high,ADJ,,2006,,
+wage,NOUN,,2006,,
+jobs,NOUN,,2006,,
+ensure,VERB,,2006,0.3818,Positive Verb
+America,PROPN,GPE,2006,,
+children,NOUN,,2006,,
+succeed,VERB,,2006,0.4939,Positive Verb
+life,NOUN,,2006,,
+ensure,VERB,,2006,0.3818,Positive Verb
+America,PROPN,GPE,2006,,
+succeeds,VERB,,2006,0.4939,Positive Verb
+world,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Preparing,VERB,,2006,0.0,Neutral Verb
+nation,NOUN,,2006,,
+compete,VERB,,2006,0.0,Neutral Verb
+world,NOUN,,2006,,
+goal,NOUN,,2006,,
+share,VERB,,2006,0.296,Positive Verb
+urge,VERB,,2006,0.0,Neutral Verb
+support,VERB,,2006,0.4019,Positive Verb
+American,PROPN,ORG,2006,,
+Competitiveness,PROPN,ORG,2006,,
+Initiative,PROPN,ORG,2006,,
+world,NOUN,,2006,,
+American,ADJ,NORP,2006,,
+people,NOUN,,2006,,
+achieve,VERB,,2006,0.0,Neutral Verb
+America,PROPN,GPE,2006,,
+great,ADJ,,2006,,
+force,NOUN,,2006,,
+freedom,NOUN,,2006,,
+prosperity,NOUN,,2006,,
+greatness,NOUN,,2006,,
+measured,VERB,,2006,0.0,Neutral Verb
+power,NOUN,,2006,,
+luxuries,NOUN,,2006,,
+treat,VERB,,2006,0.4019,Positive Verb
+strive,VERB,,2006,0.0,Neutral Verb
+compassionate,ADJ,,2006,,
+decent,ADJ,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+recent,ADJ,DATE,2006,,
+years,NOUN,DATE,2006,,
+America,PROPN,GPE,2006,,
+hopeful,ADJ,,2006,,
+nation,NOUN,,2006,,
+Violent,ADJ,,2006,,
+crime,NOUN,,2006,,
+rates,NOUN,,2006,,
+fallen,VERB,,2006,-0.3612,Negative Verb
+lowest,ADJ,,2006,,
+levels,NOUN,,2006,,
+1970s,NOUN,DATE,2006,,
+Welfare,NOUN,,2006,,
+cases,NOUN,,2006,,
+dropped,VERB,,2006,0.0,Neutral Verb
+half,NOUN,CARDINAL,2006,,
+past,ADJ,DATE,2006,,
+decade,NOUN,DATE,2006,,
+Drug,NOUN,,2006,,
+use,NOUN,,2006,,
+youth,NOUN,,2006,,
+19,NUM,PERCENT,2006,,
+percent,NOUN,PERCENT,2006,,
+2001,NUM,DATE,2006,,
+fewer,ADJ,,2006,,
+abortions,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+point,NOUN,,2006,,
+decades,NOUN,DATE,2006,,
+number,NOUN,,2006,,
+children,NOUN,,2006,,
+born,VERB,,2006,0.0,Neutral Verb
+teenage,ADJ,,2006,,
+mothers,NOUN,,2006,,
+falling,VERB,,2006,-0.1531,Negative Verb
+dozen,NOUN,DATE,2006,,
+years,NOUN,DATE,2006,,
+row,NOUN,DATE,2006,,
+Applause,NOUN,,2006,,
+gains,NOUN,,2006,,
+evidence,NOUN,,2006,,
+quiet,ADJ,,2006,,
+transformation,NOUN,,2006,,
+revolution,NOUN,,2006,,
+conscience,NOUN,,2006,,
+rising,VERB,,2006,0.0,Neutral Verb
+generation,NOUN,,2006,,
+finding,VERB,,2006,0.0,Neutral Verb
+life,NOUN,,2006,,
+personal,ADJ,,2006,,
+responsibility,NOUN,,2006,,
+life,NOUN,,2006,,
+fulfillment,NOUN,,2006,,
+Government,NOUN,,2006,,
+played,VERB,,2006,0.34,Positive Verb
+role,NOUN,,2006,,
+Wise,ADJ,,2006,,
+policies,NOUN,,2006,,
+welfare,NOUN,,2006,,
+reform,NOUN,,2006,,
+drug,NOUN,,2006,,
+education,NOUN,,2006,,
+support,NOUN,,2006,,
+abstinence,NOUN,,2006,,
+adoption,NOUN,,2006,,
+difference,NOUN,,2006,,
+character,NOUN,,2006,,
+country,NOUN,,2006,,
+tonight,NOUN,TIME,2006,,
+Democrat,PROPN,NORP,2006,,
+Republican,PROPN,NORP,2006,,
+right,NOUN,,2006,,
+proud,ADJ,,2006,,
+record,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Americans,PROPN,NORP,2006,,
+especially,ADV,,2006,,
+parents,NOUN,,2006,,
+deep,ADJ,,2006,,
+concerns,NOUN,,2006,,
+direction,NOUN,,2006,,
+culture,NOUN,,2006,,
+health,NOUN,,2006,,
+basic,ADJ,,2006,,
+institutions,NOUN,,2006,,
+concerned,ADJ,,2006,,
+unethical,ADJ,,2006,,
+conduct,NOUN,,2006,,
+public,ADJ,,2006,,
+officials,NOUN,,2006,,
+discouraged,VERB,,2006,-0.4019,Negative Verb
+activist,ADJ,,2006,,
+courts,NOUN,,2006,,
+try,VERB,,2006,0.0,Neutral Verb
+redefine,VERB,,2006,0.0,Neutral Verb
+marriage,NOUN,,2006,,
+worry,VERB,,2006,-0.4404,Negative Verb
+children,NOUN,,2006,,
+society,NOUN,,2006,,
+need,VERB,,2006,0.0,Neutral Verb
+direction,NOUN,,2006,,
+love,NOUN,,2006,,
+fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+displaced,VERB,,2006,0.0,Neutral Verb
+natural,ADJ,,2006,,
+disaster,NOUN,,2006,,
+suffering,VERB,,2006,-0.4767,Negative Verb
+caused,VERB,,2006,0.0,Neutral Verb
+treatable,ADJ,,2006,,
+diseases,NOUN,,2006,,
+look,VERB,,2006,0.0,Neutral Verb
+challenges,NOUN,,2006,,
+belief,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+decline,NOUN,,2006,,
+culture,NOUN,,2006,,
+doomed,VERB,,2006,-0.6369,Negative Verb
+unravel,VERB,,2006,0.0,Neutral Verb
+American,ADJ,NORP,2006,,
+people,NOUN,,2006,,
+know,VERB,,2006,0.0,Neutral Verb
+better,ADV,,2006,,
+proven,VERB,,2006,0.0,Neutral Verb
+pessimists,NOUN,,2006,,
+wrong,ADV,,2006,,
+Applause,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+depends,VERB,,2006,0.0,Neutral Verb
+courts,NOUN,,2006,,
+deliver,VERB,,2006,0.0,Neutral Verb
+equal,ADJ,,2006,,
+justice,NOUN,,2006,,
+law,NOUN,,2006,,
+Supreme,PROPN,ORG,2006,,
+Court,PROPN,ORG,2006,,
+superb,ADJ,,2006,,
+new,ADJ,,2006,,
+members,NOUN,,2006,,
+new,ADJ,,2006,,
+members,NOUN,,2006,,
+bench,NOUN,,2006,,
+Chief,PROPN,,2006,,
+Justice,PROPN,,2006,,
+John,PROPN,PERSON,2006,,
+Roberts,PROPN,PERSON,2006,,
+Justice,PROPN,,2006,,
+Sam,PROPN,PERSON,2006,,
+Alito,PROPN,PERSON,2006,,
+Applause,NOUN,,2006,,
+thank,VERB,,2006,0.3612,Positive Verb
+Senate,PROPN,ORG,2006,,
+confirming,VERB,,2006,0.0,Neutral Verb
+continue,VERB,,2006,0.0,Neutral Verb
+nominate,VERB,,2006,0.0,Neutral Verb
+men,NOUN,,2006,,
+women,NOUN,,2006,,
+understand,VERB,,2006,0.0,Neutral Verb
+judges,NOUN,,2006,,
+servants,NOUN,,2006,,
+law,NOUN,,2006,,
+legislate,VERB,,2006,0.0,Neutral Verb
+bench,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Today,NOUN,DATE,2006,,
+marks,VERB,,2006,0.0,Neutral Verb
+official,ADJ,,2006,,
+retirement,NOUN,,2006,,
+special,ADJ,,2006,,
+American,PROPN,NORP,2006,,
+24,NUM,DATE,2006,,
+years,NOUN,DATE,2006,,
+faithful,ADJ,,2006,,
+service,NOUN,,2006,,
+nation,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+grateful,ADJ,,2006,,
+Justice,PROPN,,2006,,
+Sandra,PROPN,PERSON,2006,,
+Day,PROPN,PERSON,2006,,
+O'Connor,PROPN,PERSON,2006,,
+Applause,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+institutions,NOUN,,2006,,
+science,NOUN,,2006,,
+medicine,NOUN,,2006,,
+cut,VERB,,2006,-0.2732,Negative Verb
+ethical,ADJ,,2006,,
+corners,NOUN,,2006,,
+recognize,VERB,,2006,0.0,Neutral Verb
+matchless,NOUN,,2006,,
+value,NOUN,,2006,,
+life,NOUN,,2006,,
+Tonight,NOUN,TIME,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+pass,VERB,,2006,0.0,Neutral Verb
+legislation,NOUN,,2006,,
+prohibit,VERB,,2006,0.0,Neutral Verb
+egregious,ADJ,,2006,,
+abuses,NOUN,,2006,,
+medical,ADJ,,2006,,
+research,NOUN,,2006,,
+human,ADJ,,2006,,
+cloning,NOUN,,2006,,
+forms,NOUN,,2006,,
+creating,VERB,,2006,0.296,Positive Verb
+implanting,VERB,,2006,0.0,Neutral Verb
+embryos,NOUN,,2006,,
+experiments,NOUN,,2006,,
+creating,VERB,,2006,0.296,Positive Verb
+human,ADJ,,2006,,
+animal,NOUN,,2006,,
+hybrids,NOUN,,2006,,
+buying,VERB,,2006,0.0,Neutral Verb
+selling,NOUN,,2006,,
+patenting,VERB,,2006,0.0,Neutral Verb
+human,ADJ,,2006,,
+embryos,NOUN,,2006,,
+Human,ADJ,,2006,,
+life,NOUN,,2006,,
+gift,NOUN,,2006,,
+Creator,NOUN,PERSON,2006,,
+gift,NOUN,,2006,,
+discarded,VERB,,2006,-0.34,Negative Verb
+devalued,VERB,,2006,0.0,Neutral Verb
+sale,NOUN,,2006,,
+Applause,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+expects,VERB,,2006,0.0,Neutral Verb
+elected,VERB,,2006,0.0,Neutral Verb
+officials,NOUN,,2006,,
+uphold,VERB,,2006,0.0,Neutral Verb
+public,ADJ,,2006,,
+trust,NOUN,,2006,,
+Applause,NOUN,,2006,,
+Honorable,ADJ,,2006,,
+people,NOUN,,2006,,
+parties,NOUN,,2006,,
+working,VERB,,2006,0.0,Neutral Verb
+reforms,NOUN,,2006,,
+strengthen,VERB,,2006,0.3182,Positive Verb
+ethical,ADJ,,2006,,
+standards,NOUN,,2006,,
+Washington,PROPN,GPE,2006,,
+support,VERB,,2006,0.4019,Positive Verb
+efforts,NOUN,,2006,,
+pledge,NOUN,,2006,,
+worthy,ADJ,,2006,,
+public,ADJ,,2006,,
+responsibility,NOUN,,2006,,
+pledge,NOUN,,2006,,
+forget,VERB,,2006,-0.2263,Negative Verb
+dismiss,VERB,,2006,0.0,Neutral Verb
+betray,NOUN,,2006,,
+Applause,NOUN,,2006,,
+renew,VERB,,2006,0.0,Neutral Verb
+promise,NOUN,,2006,,
+institutions,NOUN,,2006,,
+let,VERB,,2006,0.0,Neutral Verb
+character,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+compassion,NOUN,,2006,,
+care,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+gives,VERB,,2006,0.0,Neutral Verb
+special,ADJ,,2006,,
+attention,NOUN,,2006,,
+children,NOUN,,2006,,
+lack,VERB,,2006,-0.3182,Negative Verb
+direction,NOUN,,2006,,
+love,NOUN,,2006,,
+Helping,PROPN,LOC,2006,,
+America,PROPN,LOC,2006,,
+Youth,PROPN,,2006,,
+Initiative,PROPN,,2006,,
+encouraging,VERB,,2006,0.5267,Positive Verb
+caring,VERB,,2006,0.4939,Positive Verb
+adults,NOUN,,2006,,
+involved,VERB,,2006,0.0,Neutral Verb
+life,NOUN,,2006,,
+child,NOUN,,2006,,
+good,ADJ,,2006,,
+work,NOUN,,2006,,
+led,VERB,,2006,0.0,Neutral Verb
+Lady,PROPN,,2006,,
+Laura,PROPN,PERSON,2006,,
+Bush,PROPN,PERSON,2006,,
+Applause,NOUN,,2006,,
+year,NOUN,DATE,2006,,
+add,VERB,,2006,0.0,Neutral Verb
+resources,NOUN,,2006,,
+encourage,VERB,,2006,0.5106,Positive Verb
+young,ADJ,,2006,,
+people,NOUN,,2006,,
+stay,VERB,,2006,0.0,Neutral Verb
+school,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+youth,NOUN,,2006,,
+raise,VERB,,2006,0.0,Neutral Verb
+sights,NOUN,,2006,,
+achieve,VERB,,2006,0.0,Neutral Verb
+dreams,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+comes,VERB,,2006,0.0,Neutral Verb
+aid,NOUN,,2006,,
+fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+times,NOUN,,2006,,
+suffering,NOUN,,2006,,
+emergency,NOUN,,2006,,
+stays,VERB,,2006,0.0,Neutral Verb
+feet,NOUN,,2006,,
+far,ADV,,2006,,
+federal,ADJ,,2006,,
+government,NOUN,,2006,,
+committed,VERB,,2006,0.2732,Positive Verb
+$,SYM,MONEY,2006,,
+85,NUM,MONEY,2006,,
+billion,NUM,MONEY,2006,,
+people,NOUN,,2006,,
+Gulf,PROPN,LOC,2006,,
+Coast,PROPN,LOC,2006,,
+New,PROPN,GPE,2006,,
+Orleans,PROPN,GPE,2006,,
+removing,VERB,,2006,0.0,Neutral Verb
+debris,NOUN,,2006,,
+repairing,VERB,,2006,0.0,Neutral Verb
+highways,NOUN,,2006,,
+rebuilding,VERB,,2006,0.0,Neutral Verb
+stronger,ADJ,,2006,,
+levees,NOUN,,2006,,
+providing,VERB,,2006,0.0,Neutral Verb
+business,NOUN,,2006,,
+loans,NOUN,,2006,,
+housing,NOUN,,2006,,
+assistance,NOUN,,2006,,
+meet,VERB,,2006,0.0,Neutral Verb
+immediate,ADJ,,2006,,
+needs,NOUN,,2006,,
+address,VERB,,2006,0.0,Neutral Verb
+deeper,ADJ,,2006,,
+challenges,NOUN,,2006,,
+existed,VERB,,2006,0.0,Neutral Verb
+storm,NOUN,,2006,,
+arrived,VERB,,2006,0.0,Neutral Verb
+New,PROPN,GPE,2006,,
+Orleans,PROPN,GPE,2006,,
+places,NOUN,,2006,,
+fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+felt,AUX,,2006,,
+excluded,VERB,,2006,-0.34,Negative Verb
+promise,NOUN,,2006,,
+country,NOUN,,2006,,
+answer,NOUN,,2006,,
+temporary,ADJ,,2006,,
+relief,NOUN,,2006,,
+schools,NOUN,,2006,,
+teach,VERB,,2006,0.0,Neutral Verb
+child,NOUN,,2006,,
+job,NOUN,,2006,,
+skills,NOUN,,2006,,
+bring,VERB,,2006,0.0,Neutral Verb
+upward,ADV,,2006,,
+mobility,NOUN,,2006,,
+opportunities,NOUN,,2006,,
+home,NOUN,,2006,,
+start,VERB,,2006,0.0,Neutral Verb
+business,NOUN,,2006,,
+recover,VERB,,2006,0.0,Neutral Verb
+disaster,NOUN,,2006,,
+let,VERB,,2006,0.0,Neutral Verb
+work,VERB,,2006,0.0,Neutral Verb
+day,NOUN,DATE,2006,,
+Americans,PROPN,NORP,2006,,
+protected,VERB,,2006,0.4404,Positive Verb
+justice,NOUN,,2006,,
+equal,ADJ,,2006,,
+hope,NOUN,,2006,,
+rich,ADJ,,2006,,
+opportunity,NOUN,,2006,,
+Applause,NOUN,,2006,,
+hopeful,ADJ,,2006,,
+society,NOUN,,2006,,
+acts,VERB,,2006,0.0,Neutral Verb
+boldly,ADV,,2006,,
+fight,VERB,,2006,-0.3818,Negative Verb
+diseases,NOUN,,2006,,
+like,ADP,,2006,,
+HIV,PROPN,,2006,,
+AIDS,PROPN,,2006,,
+prevented,VERB,,2006,0.0258,Neutral Verb
+treated,VERB,,2006,0.0,Neutral Verb
+defeated,VERB,,2006,-0.4767,Negative Verb
+million,NUM,CARDINAL,2006,,
+Americans,PROPN,NORP,2006,,
+live,VERB,,2006,0.0,Neutral Verb
+HIV,PROPN,,2006,,
+half,NOUN,CARDINAL,2006,,
+AIDS,PROPN,,2006,,
+cases,NOUN,,2006,,
+occur,VERB,,2006,0.0,Neutral Verb
+African,PROPN,NORP,2006,,
+Americans,PROPN,NORP,2006,,
+ask,VERB,,2006,0.0,Neutral Verb
+Congress,PROPN,ORG,2006,,
+reform,VERB,,2006,0.0,Neutral Verb
+reauthorize,VERB,,2006,0.0,Neutral Verb
+Ryan,PROPN,,2006,,
+White,PROPN,,2006,,
+Act,PROPN,,2006,,
+provide,VERB,,2006,0.0,Neutral Verb
+new,ADJ,,2006,,
+funding,NOUN,,2006,,
+states,NOUN,,2006,,
+end,VERB,,2006,0.0,Neutral Verb
+waiting,NOUN,,2006,,
+lists,NOUN,,2006,,
+AIDS,PROPN,,2006,,
+medicines,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+Applause,NOUN,,2006,,
+lead,VERB,,2006,0.0,Neutral Verb
+nationwide,ADJ,,2006,,
+effort,NOUN,,2006,,
+working,VERB,,2006,0.0,Neutral Verb
+closely,ADV,,2006,,
+African,ADJ,NORP,2006,,
+American,ADJ,NORP,2006,,
+churches,NOUN,,2006,,
+faith,NOUN,,2006,,
+based,VERB,,2006,0.0,Neutral Verb
+groups,NOUN,,2006,,
+deliver,VERB,,2006,0.0,Neutral Verb
+rapid,ADJ,,2006,,
+HIV,PROPN,,2006,,
+tests,NOUN,,2006,,
+millions,NOUN,CARDINAL,2006,,
+end,VERB,,2006,0.0,Neutral Verb
+stigma,NOUN,,2006,,
+AIDS,PROPN,,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+closer,ADV,,2006,,
+day,NOUN,DATE,2006,,
+new,ADJ,,2006,,
+infections,NOUN,,2006,,
+America,PROPN,GPE,2006,,
+Applause,NOUN,,2006,,
+Fellow,ADJ,,2006,,
+citizens,NOUN,,2006,,
+called,VERB,,2006,0.0,Neutral Verb
+leadership,VERB,,2006,0.0,Neutral Verb
+period,NOUN,,2006,,
+consequence,NOUN,,2006,,
+entered,VERB,,2006,0.0,Neutral Verb
+great,ADJ,,2006,,
+ideological,ADJ,,2006,,
+conflict,NOUN,,2006,,
+invite,VERB,,2006,0.1531,Positive Verb
+great,ADJ,,2006,,
+changes,NOUN,,2006,,
+science,NOUN,,2006,,
+commerce,NOUN,,2006,,
+influence,VERB,,2006,0.0,Neutral Verb
+lives,NOUN,,2006,,
+history,NOUN,,2006,,
+turning,VERB,,2006,0.0,Neutral Verb
+wide,ADJ,,2006,,
+arc,NOUN,,2006,,
+unknown,ADJ,,2006,,
+shore,NOUN,,2006,,
+destination,NOUN,,2006,,
+history,NOUN,,2006,,
+determined,VERB,,2006,0.34,Positive Verb
+human,ADJ,,2006,,
+action,NOUN,,2006,,
+great,ADJ,,2006,,
+movement,NOUN,,2006,,
+history,NOUN,,2006,,
+comes,VERB,,2006,0.0,Neutral Verb
+point,NOUN,,2006,,
+choosing,VERB,,2006,0.0,Neutral Verb
+Lincoln,PROPN,ORG,2006,,
+accepted,VERB,,2006,0.2732,Positive Verb
+peace,NOUN,,2006,,
+cost,NOUN,,2006,,
+disunity,NOUN,,2006,,
+continued,ADJ,,2006,,
+slavery,NOUN,,2006,,
+Martin,PROPN,PERSON,2006,,
+Luther,PROPN,PERSON,2006,,
+King,PROPN,PERSON,2006,,
+stopped,VERB,,2006,-0.2263,Negative Verb
+Birmingham,PROPN,GPE,2006,,
+Selma,PROPN,GPE,2006,,
+achieved,VERB,,2006,0.0,Neutral Verb
+half,DET,CARDINAL,2006,,
+victory,NOUN,,2006,,
+segregation,NOUN,,2006,,
+United,PROPN,GPE,2006,,
+States,PROPN,GPE,2006,,
+accepted,VERB,,2006,0.2732,Positive Verb
+permanent,ADJ,,2006,,
+division,NOUN,,2006,,
+Europe,PROPN,LOC,2006,,
+complicit,ADJ,,2006,,
+oppression,NOUN,,2006,,
+Today,NOUN,DATE,2006,,
+having,AUX,,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+far,ADV,,2006,,
+historical,ADJ,,2006,,
+journey,NOUN,,2006,,
+decide,VERB,,2006,0.0,Neutral Verb
+turn,VERB,,2006,0.0,Neutral Verb
+finish,VERB,,2006,0.0,Neutral Verb
+history,NOUN,,2006,,
+written,VERB,,2006,0.0,Neutral Verb
+books,NOUN,,2006,,
+written,VERB,,2006,0.0,Neutral Verb
+courage,NOUN,,2006,,
+Like,ADP,,2006,,
+Americans,PROPN,NORP,2006,,
+courage,NOUN,,2006,,
+finish,VERB,,2006,0.0,Neutral Verb
+lead,VERB,,2006,0.0,Neutral Verb
+freedom,NOUN,,2006,,
+advance,NOUN,,2006,,
+compete,VERB,,2006,0.0,Neutral Verb
+excel,VERB,,2006,0.4588,Positive Verb
+global,ADJ,,2006,,
+economy,NOUN,,2006,,
+renew,VERB,,2006,0.0,Neutral Verb
+defining,VERB,,2006,0.0,Neutral Verb
+moral,ADJ,,2006,,
+commitments,NOUN,,2006,,
+land,NOUN,,2006,,
+forward,ADV,,2006,,
+optimistic,ADJ,,2006,,
+country,NOUN,,2006,,
+faithful,ADJ,,2006,,
+cause,NOUN,,2006,,
+confident,ADJ,,2006,,
+victories,NOUN,,2006,,
+come,VERB,,2006,0.0,Neutral Verb
+God,PROPN,,2006,,
+bless,VERB,,2006,0.4215,Positive Verb
+America,PROPN,GPE,2006,,
+Applause,NOUN,,2006,,
+PRESIDENT,PROPN,,2005,,
+GEORGE,PROPN,PERSON,2005,,
+W.,PROPN,PERSON,2005,,
+BUSH,PROPN,PERSON,2005,,
+ADDRESS,PROPN,,2005,,
+JOINT,ADJ,,2005,,
+SESSION,NOUN,,2005,,
+CONGRESS,PROPN,ORG,2005,,
+STATE,NOUN,ORG,2005,,
+UNION,PROPN,ORG,2005,,
+February,PROPN,ORG,2005,,
+2,NUM,ORG,2005,,
+2005,NUM,ORG,2005,,
+9:10,NUM,TIME,2005,,
+P.M.,PROPN,TIME,2005,,
+EST,NOUN,TIME,2005,,
+PRESIDENT,PROPN,,2005,,
+Mr.,PROPN,,2005,,
+Speaker,PROPN,PERSON,2005,,
+Vice,PROPN,,2005,,
+President,PROPN,,2005,,
+Cheney,PROPN,PERSON,2005,,
+members,NOUN,,2005,,
+Congress,PROPN,ORG,2005,,
+fellow,ADJ,,2005,,
+citizens,NOUN,,2005,,
+new,ADJ,,2005,,
+Congress,PROPN,ORG,2005,,
+gathers,NOUN,,2005,,
+elected,VERB,,2005,0.0,Neutral Verb
+branches,NOUN,,2005,,
+government,NOUN,,2005,,
+share,VERB,,2005,0.296,Positive Verb
+great,ADJ,,2005,,
+privilege,NOUN,,2005,,
+placed,VERB,,2005,0.0,Neutral Verb
+office,NOUN,,2005,,
+votes,NOUN,,2005,,
+people,NOUN,,2005,,
+serve,VERB,,2005,0.0,Neutral Verb
+tonight,NOUN,TIME,2005,,
+privilege,NOUN,,2005,,
+share,VERB,,2005,0.296,Positive Verb
+newly,ADV,,2005,,
+elected,VERB,,2005,0.0,Neutral Verb
+leaders,NOUN,,2005,,
+Afghanistan,PROPN,GPE,2005,,
+Palestinian,PROPN,GPE,2005,,
+Territories,PROPN,GPE,2005,,
+Ukraine,PROPN,GPE,2005,,
+free,ADJ,,2005,,
+sovereign,ADJ,,2005,,
+Iraq,PROPN,GPE,2005,,
+Applause,NOUN,,2005,,
+weeks,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+stood,VERB,,2005,0.0,Neutral Verb
+steps,NOUN,,2005,,
+Capitol,PROPN,FAC,2005,,
+renewed,VERB,,2005,0.0,Neutral Verb
+commitment,NOUN,,2005,,
+nation,NOUN,,2005,,
+guiding,VERB,,2005,0.0,Neutral Verb
+ideal,NOUN,,2005,,
+liberty,NOUN,,2005,,
+evening,NOUN,TIME,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+forth,ADP,,2005,,
+policies,NOUN,,2005,,
+advance,VERB,,2005,0.0,Neutral Verb
+ideal,NOUN,,2005,,
+home,NOUN,,2005,,
+world,NOUN,,2005,,
+Tonight,NOUN,TIME,2005,,
+healthy,ADJ,,2005,,
+growing,VERB,,2005,0.1779,Positive Verb
+economy,NOUN,,2005,,
+Americans,PROPN,NORP,2005,,
+going,VERB,,2005,0.0,Neutral Verb
+work,NOUN,,2005,,
+nation,NOUN,,2005,,
+active,ADJ,,2005,,
+force,NOUN,,2005,,
+good,ADJ,,2005,,
+world,NOUN,,2005,,
+state,NOUN,,2005,,
+union,NOUN,,2005,,
+confident,ADJ,,2005,,
+strong,ADJ,,2005,,
+Applause,NOUN,,2005,,
+generation,NOUN,,2005,,
+blessed,VERB,,2005,0.5994,Positive Verb
+expansion,NOUN,,2005,,
+opportunity,NOUN,,2005,,
+advances,NOUN,,2005,,
+medicine,NOUN,,2005,,
+security,NOUN,,2005,,
+purchased,VERB,,2005,0.0,Neutral Verb
+parents,NOUN,,2005,,
+sacrifice,NOUN,,2005,,
+little,ADJ,,2005,,
+gray,ADJ,,2005,,
+mirror,NOUN,,2005,,
+lot,NOUN,,2005,,
+gray,ADJ,,2005,,
+laughter,NOUN,,2005,,
+watch,VERB,,2005,0.0,Neutral Verb
+children,NOUN,,2005,,
+moving,VERB,,2005,0.0,Neutral Verb
+adulthood,NOUN,,2005,,
+ask,VERB,,2005,0.0,Neutral Verb
+question,NOUN,,2005,,
+state,NOUN,,2005,,
+union,NOUN,,2005,,
+Members,NOUN,,2005,,
+Congress,PROPN,ORG,2005,,
+choices,NOUN,,2005,,
+answer,VERB,,2005,0.0,Neutral Verb
+question,NOUN,,2005,,
+months,NOUN,DATE,2005,,
+issue,NOUN,,2005,,
+issue,NOUN,,2005,,
+let,VERB,,2005,0.0,Neutral Verb
+Americans,PROPN,NORP,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+better,ADJ,,2005,,
+world,NOUN,,2005,,
+children,NOUN,,2005,,
+grandchildren,NOUN,,2005,,
+Applause,NOUN,,2005,,
+good,ADJ,,2005,,
+stewards,NOUN,,2005,,
+economy,NOUN,,2005,,
+renew,VERB,,2005,0.0,Neutral Verb
+great,ADJ,,2005,,
+institutions,NOUN,,2005,,
+millions,NOUN,CARDINAL,2005,,
+fellow,ADJ,,2005,,
+citizens,NOUN,,2005,,
+rely,VERB,,2005,0.0,Neutral Verb
+America,PROPN,GPE,2005,,
+economy,NOUN,,2005,,
+fastest,ADJ,,2005,,
+growing,NOUN,,2005,,
+major,ADJ,,2005,,
+industrialized,ADJ,,2005,,
+nation,NOUN,,2005,,
+past,ADJ,DATE,2005,,
+years,NOUN,DATE,2005,,
+provided,VERB,,2005,0.0,Neutral Verb
+tax,NOUN,,2005,,
+relief,NOUN,,2005,,
+person,NOUN,,2005,,
+pays,VERB,,2005,0.0,Neutral Verb
+income,NOUN,,2005,,
+taxes,NOUN,,2005,,
+overcome,VERB,,2005,0.0,Neutral Verb
+recession,NOUN,,2005,,
+opened,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+markets,NOUN,,2005,,
+abroad,ADV,,2005,,
+prosecuted,VERB,,2005,-0.3818,Negative Verb
+corporate,ADJ,,2005,,
+criminals,NOUN,,2005,,
+raised,VERB,,2005,0.0,Neutral Verb
+homeownership,NOUN,,2005,,
+highest,ADJ,,2005,,
+level,NOUN,,2005,,
+history,NOUN,,2005,,
+year,NOUN,DATE,2005,,
+United,PROPN,GPE,2005,,
+States,PROPN,GPE,2005,,
+added,VERB,,2005,0.0,Neutral Verb
+2.3,NUM,CARDINAL,2005,,
+million,NUM,CARDINAL,2005,,
+new,ADJ,,2005,,
+jobs,NOUN,,2005,,
+Applause,NOUN,,2005,,
+action,NOUN,,2005,,
+needed,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+delivered,VERB,,2005,0.0,Neutral Verb
+nation,NOUN,,2005,,
+grateful,ADJ,,2005,,
+add,VERB,,2005,0.0,Neutral Verb
+achievements,NOUN,,2005,,
+making,VERB,,2005,0.0,Neutral Verb
+economy,NOUN,,2005,,
+flexible,ADJ,,2005,,
+innovative,ADJ,,2005,,
+competitive,ADJ,,2005,,
+America,PROPN,GPE,2005,,
+economic,ADJ,,2005,,
+leader,NOUN,,2005,,
+world,NOUN,,2005,,
+Applause,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+prosperity,NOUN,,2005,,
+requires,VERB,,2005,0.0,Neutral Verb
+restraining,VERB,,2005,0.0,Neutral Verb
+spending,NOUN,,2005,,
+appetite,NOUN,,2005,,
+federal,ADJ,,2005,,
+government,NOUN,,2005,,
+welcome,VERB,,2005,0.4588,Positive Verb
+bipartisan,ADJ,,2005,,
+enthusiasm,NOUN,,2005,,
+spending,VERB,,2005,0.0,Neutral Verb
+discipline,NOUN,,2005,,
+send,VERB,,2005,0.0,Neutral Verb
+budget,NOUN,,2005,,
+holds,VERB,,2005,0.0,Neutral Verb
+growth,NOUN,,2005,,
+discretionary,ADJ,,2005,,
+spending,NOUN,,2005,,
+inflation,NOUN,,2005,,
+makes,VERB,,2005,0.0,Neutral Verb
+tax,NOUN,,2005,,
+relief,NOUN,,2005,,
+permanent,ADJ,,2005,,
+stays,VERB,,2005,0.0,Neutral Verb
+track,NOUN,,2005,,
+cut,VERB,,2005,-0.2732,Negative Verb
+deficit,NOUN,,2005,,
+half,NOUN,CARDINAL,2005,,
+2009,NUM,DATE,2005,,
+Applause,NOUN,,2005,,
+budget,NOUN,,2005,,
+substantially,ADV,,2005,,
+reduces,VERB,,2005,0.0,Neutral Verb
+eliminates,VERB,,2005,0.0,Neutral Verb
+150,NUM,CARDINAL,2005,,
+government,NOUN,,2005,,
+programs,NOUN,,2005,,
+getting,VERB,,2005,0.0,Neutral Verb
+results,NOUN,,2005,,
+duplicate,VERB,,2005,0.0,Neutral Verb
+current,ADJ,,2005,,
+efforts,NOUN,,2005,,
+fulfill,VERB,,2005,0.4404,Positive Verb
+essential,ADJ,,2005,,
+priorities,NOUN,,2005,,
+principle,NOUN,,2005,,
+clear,ADJ,,2005,,
+Taxpayer,PROPN,,2005,,
+dollars,NOUN,,2005,,
+spent,VERB,,2005,0.0,Neutral Verb
+wisely,ADV,,2005,,
+Applause,NOUN,,2005,,
+economy,NOUN,,2005,,
+stronger,ADJ,,2005,,
+dynamic,ADJ,,2005,,
+prepare,VERB,,2005,0.0,Neutral Verb
+rising,VERB,,2005,0.0,Neutral Verb
+generation,NOUN,,2005,,
+fill,VERB,,2005,0.0,Neutral Verb
+jobs,NOUN,,2005,,
+21st,ADJ,DATE,2005,,
+century,NOUN,DATE,2005,,
+Child,NOUN,LAW,2005,,
+Left,VERB,LAW,2005,0.0,Neutral Verb
+Act,PROPN,LAW,2005,,
+standards,NOUN,,2005,,
+higher,ADJ,,2005,,
+test,NOUN,,2005,,
+scores,NOUN,,2005,,
+rise,NOUN,,2005,,
+closing,VERB,,2005,0.0,Neutral Verb
+achievement,NOUN,,2005,,
+gap,NOUN,,2005,,
+minority,NOUN,,2005,,
+students,NOUN,,2005,,
+demand,VERB,,2005,-0.128,Negative Verb
+better,ADJ,,2005,,
+results,NOUN,,2005,,
+high,ADJ,,2005,,
+schools,NOUN,,2005,,
+high,ADJ,,2005,,
+school,NOUN,,2005,,
+diploma,NOUN,,2005,,
+ticket,NOUN,,2005,,
+success,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+additional,ADJ,CARDINAL,2005,,
+"200,000",NUM,CARDINAL,2005,,
+workers,NOUN,,2005,,
+training,NOUN,,2005,,
+better,ADJ,,2005,,
+career,NOUN,,2005,,
+reforming,VERB,,2005,0.0,Neutral Verb
+job,NOUN,,2005,,
+training,NOUN,,2005,,
+system,NOUN,,2005,,
+strengthening,VERB,,2005,0.4939,Positive Verb
+America,PROPN,GPE,2005,,
+community,NOUN,,2005,,
+colleges,NOUN,,2005,,
+easier,ADJ,,2005,,
+Americans,PROPN,NORP,2005,,
+afford,VERB,,2005,0.0,Neutral Verb
+college,NOUN,,2005,,
+education,NOUN,,2005,,
+increasing,VERB,,2005,0.0,Neutral Verb
+size,NOUN,,2005,,
+Pell,PROPN,PERSON,2005,,
+Grants,PROPN,PERSON,2005,,
+Applause,NOUN,,2005,,
+economy,NOUN,,2005,,
+stronger,ADJ,,2005,,
+competitive,ADJ,,2005,,
+America,PROPN,GPE,2005,,
+reward,VERB,,2005,0.5719,Positive Verb
+punish,VERB,,2005,-0.5267,Negative Verb
+efforts,NOUN,,2005,,
+dreams,NOUN,,2005,,
+entrepreneurs,NOUN,,2005,,
+Small,ADJ,,2005,,
+business,NOUN,,2005,,
+path,NOUN,,2005,,
+advancement,NOUN,,2005,,
+especially,ADV,,2005,,
+women,NOUN,,2005,,
+minorities,NOUN,,2005,,
+free,VERB,,2005,0.5106,Positive Verb
+small,ADJ,,2005,,
+businesses,NOUN,,2005,,
+needless,ADJ,,2005,,
+regulation,NOUN,,2005,,
+protect,VERB,,2005,0.3818,Positive Verb
+honest,ADJ,,2005,,
+job,NOUN,,2005,,
+creators,NOUN,,2005,,
+junk,NOUN,,2005,,
+lawsuits,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Justice,NOUN,ORG,2005,,
+distorted,VERB,,2005,-0.4019,Negative Verb
+economy,NOUN,,2005,,
+held,VERB,,2005,0.0,Neutral Verb
+irresponsible,ADJ,,2005,,
+class,NOUN,,2005,,
+actions,NOUN,,2005,,
+frivolous,ADJ,,2005,,
+asbestos,NOUN,,2005,,
+claims,NOUN,,2005,,
+urge,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+pass,VERB,,2005,0.0,Neutral Verb
+legal,ADJ,,2005,,
+reforms,NOUN,,2005,,
+year,NOUN,DATE,2005,,
+Applause,NOUN,,2005,,
+economy,NOUN,,2005,,
+stronger,ADJ,,2005,,
+productive,ADJ,,2005,,
+health,NOUN,,2005,,
+care,NOUN,,2005,,
+affordable,ADJ,,2005,,
+families,NOUN,,2005,,
+greater,ADJ,,2005,,
+access,NOUN,,2005,,
+good,ADJ,,2005,,
+coverage,NOUN,,2005,,
+applause,NOUN,,2005,,
+control,NOUN,,2005,,
+health,NOUN,,2005,,
+decisions,NOUN,,2005,,
+Applause,NOUN,,2005,,
+ask,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+forward,ADV,,2005,,
+comprehensive,ADJ,,2005,,
+health,NOUN,,2005,,
+care,NOUN,,2005,,
+agenda,NOUN,,2005,,
+tax,NOUN,,2005,,
+credits,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+low,ADJ,,2005,,
+income,NOUN,,2005,,
+workers,NOUN,,2005,,
+buy,VERB,,2005,0.0,Neutral Verb
+insurance,NOUN,,2005,,
+community,NOUN,,2005,,
+health,NOUN,,2005,,
+center,NOUN,,2005,,
+poor,ADJ,,2005,,
+country,NOUN,,2005,,
+improved,VERB,,2005,0.4767,Positive Verb
+information,NOUN,,2005,,
+technology,NOUN,,2005,,
+prevent,VERB,,2005,0.0258,Neutral Verb
+medical,ADJ,,2005,,
+error,NOUN,,2005,,
+needless,ADJ,,2005,,
+costs,NOUN,,2005,,
+association,NOUN,,2005,,
+health,NOUN,,2005,,
+plans,NOUN,,2005,,
+small,ADJ,,2005,,
+businesses,NOUN,,2005,,
+employees,NOUN,,2005,,
+applause,NOUN,,2005,,
+expanded,VERB,,2005,0.0,Neutral Verb
+health,NOUN,,2005,,
+savings,NOUN,,2005,,
+accounts,NOUN,,2005,,
+applause,NOUN,,2005,,
+medical,ADJ,,2005,,
+liability,NOUN,,2005,,
+reform,NOUN,,2005,,
+reduce,VERB,,2005,0.0,Neutral Verb
+health,NOUN,,2005,,
+care,NOUN,,2005,,
+costs,NOUN,,2005,,
+sure,ADJ,,2005,,
+patients,NOUN,,2005,,
+doctors,NOUN,,2005,,
+care,VERB,,2005,0.4939,Positive Verb
+need,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+economy,NOUN,,2005,,
+growing,VERB,,2005,0.1779,Positive Verb
+need,VERB,,2005,0.0,Neutral Verb
+reliable,ADJ,,2005,,
+supplies,NOUN,,2005,,
+affordable,ADJ,,2005,,
+environmentally,ADV,,2005,,
+responsible,ADJ,,2005,,
+energy,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Nearly,ADV,DATE,2005,,
+years,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+submitted,VERB,,2005,0.0,Neutral Verb
+comprehensive,ADJ,,2005,,
+energy,NOUN,,2005,,
+strategy,NOUN,,2005,,
+encourages,VERB,,2005,0.4404,Positive Verb
+conservation,NOUN,,2005,,
+alternative,ADJ,,2005,,
+sources,NOUN,,2005,,
+modernized,ADJ,,2005,,
+electricity,NOUN,,2005,,
+grid,NOUN,,2005,,
+production,NOUN,,2005,,
+home,NOUN,,2005,,
+including,VERB,,2005,0.0,Neutral Verb
+safe,ADJ,,2005,,
+clean,ADJ,,2005,,
+nuclear,ADJ,,2005,,
+energy,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Clear,PROPN,,2005,,
+Skies,PROPN,,2005,,
+legislation,NOUN,,2005,,
+cut,VERB,,2005,-0.2732,Negative Verb
+power,NOUN,,2005,,
+plant,NOUN,,2005,,
+pollution,NOUN,,2005,,
+improve,VERB,,2005,0.4404,Positive Verb
+health,NOUN,,2005,,
+citizens,NOUN,,2005,,
+Applause,NOUN,,2005,,
+budget,NOUN,,2005,,
+provides,VERB,,2005,0.0,Neutral Verb
+strong,ADJ,,2005,,
+funding,NOUN,,2005,,
+leading,VERB,,2005,0.0,Neutral Verb
+edge,NOUN,,2005,,
+technology,NOUN,,2005,,
+hydrogen,NOUN,,2005,,
+fueled,VERB,,2005,0.0,Neutral Verb
+cars,NOUN,,2005,,
+clean,ADJ,,2005,,
+coal,NOUN,,2005,,
+renewable,VERB,,2005,0.0,Neutral Verb
+sources,NOUN,,2005,,
+ethanol,NOUN,,2005,,
+Applause,NOUN,,2005,,
+years,NOUN,DATE,2005,,
+debate,NOUN,,2005,,
+urge,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+pass,VERB,,2005,0.0,Neutral Verb
+legislation,NOUN,,2005,,
+makes,VERB,,2005,0.0,Neutral Verb
+America,PROPN,GPE,2005,,
+secure,ADJ,,2005,,
+dependent,ADJ,,2005,,
+foreign,ADJ,,2005,,
+energy,NOUN,,2005,,
+Applause,NOUN,,2005,,
+proposals,NOUN,,2005,,
+essential,ADJ,,2005,,
+expand,VERB,,2005,0.3182,Positive Verb
+economy,NOUN,,2005,,
+add,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+jobs,NOUN,,2005,,
+beginning,NOUN,,2005,,
+duty,NOUN,,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+prosperity,NOUN,,2005,,
+future,ADJ,,2005,,
+generations,NOUN,,2005,,
+update,VERB,,2005,0.0,Neutral Verb
+institutions,NOUN,,2005,,
+created,VERB,,2005,0.25,Positive Verb
+meet,VERB,,2005,0.0,Neutral Verb
+needs,NOUN,,2005,,
+earlier,ADJ,,2005,,
+time,NOUN,,2005,,
+Year,NOUN,DATE,2005,,
+year,NOUN,DATE,2005,,
+Americans,PROPN,NORP,2005,,
+burdened,VERB,,2005,-0.4019,Negative Verb
+archaic,ADJ,,2005,,
+incoherent,ADJ,,2005,,
+federal,ADJ,,2005,,
+tax,NOUN,,2005,,
+code,NOUN,,2005,,
+appointed,VERB,,2005,0.0,Neutral Verb
+bipartisan,ADJ,,2005,,
+panel,NOUN,,2005,,
+examine,VERB,,2005,0.0,Neutral Verb
+tax,NOUN,,2005,,
+code,NOUN,,2005,,
+recommendations,NOUN,,2005,,
+delivered,VERB,,2005,0.0,Neutral Verb
+work,VERB,,2005,0.0,Neutral Verb
+nation,NOUN,,2005,,
+tax,NOUN,,2005,,
+code,NOUN,,2005,,
+pro,ADJ,,2005,,
+growth,ADJ,,2005,,
+easy,ADJ,,2005,,
+understand,VERB,,2005,0.0,Neutral Verb
+fair,ADJ,,2005,,
+Applause,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+immigration,NOUN,,2005,,
+system,NOUN,,2005,,
+outdated,ADJ,,2005,,
+unsuited,ADJ,,2005,,
+needs,NOUN,,2005,,
+economy,NOUN,,2005,,
+values,NOUN,,2005,,
+country,NOUN,,2005,,
+content,ADJ,,2005,,
+laws,NOUN,,2005,,
+punish,VERB,,2005,-0.5267,Negative Verb
+hardworking,VERB,,2005,0.0,Neutral Verb
+people,NOUN,,2005,,
+want,VERB,,2005,0.0772,Positive Verb
+provide,VERB,,2005,0.0,Neutral Verb
+families,NOUN,,2005,,
+deny,VERB,,2005,-0.34,Negative Verb
+businesses,NOUN,,2005,,
+willing,ADJ,,2005,,
+workers,NOUN,,2005,,
+invite,VERB,,2005,0.1531,Positive Verb
+chaos,NOUN,,2005,,
+border,NOUN,,2005,,
+time,NOUN,,2005,,
+immigration,NOUN,,2005,,
+policy,NOUN,,2005,,
+permits,VERB,,2005,0.0,Neutral Verb
+temporary,ADJ,,2005,,
+guest,NOUN,,2005,,
+workers,NOUN,,2005,,
+fill,VERB,,2005,0.0,Neutral Verb
+jobs,NOUN,,2005,,
+Americans,PROPN,NORP,2005,,
+rejects,NOUN,,2005,,
+amnesty,VERB,,2005,0.0,Neutral Verb
+tells,VERB,,2005,0.0,Neutral Verb
+entering,VERB,,2005,0.0,Neutral Verb
+leaving,VERB,,2005,0.0,Neutral Verb
+country,NOUN,,2005,,
+closes,VERB,,2005,0.0,Neutral Verb
+border,NOUN,,2005,,
+drug,NOUN,,2005,,
+dealers,NOUN,,2005,,
+terrorists,NOUN,,2005,,
+Applause,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+important,ADJ,,2005,,
+institutions,NOUN,,2005,,
+symbol,NOUN,,2005,,
+trust,NOUN,,2005,,
+generations,NOUN,,2005,,
+need,NOUN,,2005,,
+wise,ADJ,,2005,,
+effective,ADJ,,2005,,
+reform,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+great,ADJ,,2005,,
+moral,ADJ,,2005,,
+success,NOUN,,2005,,
+20th,ADJ,DATE,2005,,
+century,NOUN,DATE,2005,,
+honor,VERB,,2005,0.4939,Positive Verb
+great,ADJ,,2005,,
+purposes,NOUN,,2005,,
+new,ADJ,DATE,2005,,
+century,NOUN,DATE,2005,,
+Applause,NOUN,,2005,,
+system,NOUN,,2005,,
+current,ADJ,,2005,,
+path,NOUN,,2005,,
+headed,VERB,,2005,0.0,Neutral Verb
+bankruptcy,NOUN,,2005,,
+join,VERB,,2005,0.296,Positive Verb
+strengthen,VERB,,2005,0.3182,Positive Verb
+save,VERB,,2005,0.4939,Positive Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+Applause,NOUN,,2005,,
+Today,NOUN,DATE,2005,,
+45,NUM,CARDINAL,2005,,
+million,NUM,CARDINAL,2005,,
+Americans,PROPN,NORP,2005,,
+receive,VERB,,2005,0.0,Neutral Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+benefits,NOUN,,2005,,
+millions,NOUN,CARDINAL,2005,,
+nearing,VERB,,2005,0.0,Neutral Verb
+retirement,NOUN,,2005,,
+system,NOUN,,2005,,
+sound,ADJ,,2005,,
+fiscally,ADV,,2005,,
+strong,ADJ,,2005,,
+message,NOUN,,2005,,
+American,PROPN,NORP,2005,,
+55,NUM,DATE,2005,,
+older,ADJ,,2005,,
+let,VERB,,2005,0.0,Neutral Verb
+mislead,VERB,,2005,0.0,Neutral Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+system,NOUN,,2005,,
+change,VERB,,2005,0.0,Neutral Verb
+way,NOUN,,2005,,
+Applause,NOUN,,2005,,
+younger,ADJ,,2005,,
+workers,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+system,NOUN,,2005,,
+problems,NOUN,,2005,,
+grow,VERB,,2005,0.0,Neutral Verb
+worse,ADJ,,2005,,
+time,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+created,VERB,,2005,0.25,Positive Verb
+decades,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+different,ADJ,,2005,,
+era,NOUN,,2005,,
+days,NOUN,DATE,2005,,
+people,NOUN,,2005,,
+live,VERB,,2005,0.0,Neutral Verb
+long,ADV,,2005,,
+Benefits,NOUN,,2005,,
+lower,ADJ,,2005,,
+today,NOUN,DATE,2005,,
+half,ADJ,DATE,2005,,
+century,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+sixteen,NUM,CARDINAL,2005,,
+workers,NOUN,,2005,,
+paid,VERB,,2005,0.0,Neutral Verb
+system,NOUN,,2005,,
+person,NOUN,,2005,,
+drawing,VERB,,2005,0.0,Neutral Verb
+benefits,NOUN,,2005,,
+society,NOUN,,2005,,
+changed,VERB,,2005,0.0,Neutral Verb
+ways,NOUN,,2005,,
+founders,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+foreseen,VERB,,2005,0.0,Neutral Verb
+today,NOUN,DATE,2005,,
+world,NOUN,,2005,,
+people,NOUN,,2005,,
+living,VERB,,2005,0.0,Neutral Verb
+longer,ADV,,2005,,
+drawing,VERB,,2005,0.0,Neutral Verb
+benefits,NOUN,,2005,,
+longer,ADV,,2005,,
+benefits,NOUN,,2005,,
+scheduled,VERB,,2005,0.0,Neutral Verb
+rise,VERB,,2005,0.0,Neutral Verb
+dramatically,ADV,,2005,,
+decades,NOUN,DATE,2005,,
+instead,ADV,,2005,,
+sixteen,NUM,CARDINAL,2005,,
+workers,NOUN,,2005,,
+paying,VERB,,2005,0.0,Neutral Verb
+beneficiary,NOUN,,2005,,
+right,ADV,,2005,,
+workers,NOUN,,2005,,
+decades,NOUN,DATE,2005,,
+number,NOUN,,2005,,
+fall,VERB,,2005,0.0,Neutral Verb
+workers,NOUN,,2005,,
+beneficiary,NOUN,,2005,,
+passing,VERB,,2005,0.0,Neutral Verb
+year,NOUN,,2005,,
+fewer,ADJ,,2005,,
+workers,NOUN,,2005,,
+paying,VERB,,2005,0.0,Neutral Verb
+higher,ADJ,,2005,,
+benefits,NOUN,,2005,,
+larger,ADJ,,2005,,
+number,NOUN,,2005,,
+retirees,NOUN,,2005,,
+result,NOUN,,2005,,
+Thirteen,NUM,DATE,2005,,
+years,NOUN,DATE,2005,,
+2018,NUM,DATE,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+paying,VERB,,2005,0.0,Neutral Verb
+takes,VERB,,2005,0.0,Neutral Verb
+year,NOUN,DATE,2005,,
+afterward,ADV,,2005,,
+bring,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+shortfall,NOUN,,2005,,
+bigger,ADJ,,2005,,
+year,NOUN,DATE,2005,,
+example,NOUN,,2005,,
+year,NOUN,DATE,2005,,
+2027,NUM,DATE,2005,,
+government,NOUN,,2005,,
+come,VERB,,2005,0.0,Neutral Verb
+extra,ADJ,,2005,,
+$,SYM,MONEY,2005,,
+200,NUM,MONEY,2005,,
+billion,NUM,MONEY,2005,,
+system,NOUN,,2005,,
+afloat,ADV,,2005,,
+2033,NUM,DATE,2005,,
+annual,ADJ,DATE,2005,,
+shortfall,NOUN,,2005,,
+$,SYM,MONEY,2005,,
+300,NUM,MONEY,2005,,
+billion,NUM,MONEY,2005,,
+year,NOUN,DATE,2005,,
+2042,NUM,DATE,2005,,
+entire,ADJ,,2005,,
+system,NOUN,,2005,,
+exhausted,ADJ,,2005,,
+bankrupt,ADJ,,2005,,
+steps,NOUN,,2005,,
+taken,VERB,,2005,0.0,Neutral Verb
+avert,VERB,,2005,-0.1779,Negative Verb
+outcome,NOUN,,2005,,
+solutions,NOUN,,2005,,
+dramatically,ADV,,2005,,
+higher,ADJ,,2005,,
+taxes,NOUN,,2005,,
+massive,ADJ,,2005,,
+new,ADJ,,2005,,
+borrowing,NOUN,,2005,,
+sudden,ADJ,,2005,,
+severe,ADJ,,2005,,
+cuts,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+benefits,NOUN,,2005,,
+government,NOUN,,2005,,
+programs,NOUN,,2005,,
+recognize,VERB,,2005,0.0,Neutral Verb
+2018,NUM,DATE,2005,,
+2042,NUM,DATE,2005,,
+long,ADJ,,2005,,
+way,NOUN,,2005,,
+dates,NOUN,,2005,,
+distant,ADJ,,2005,,
+parent,NOUN,,2005,,
+tell,VERB,,2005,0.0,Neutral Verb
+year,NOUN,DATE,2005,,
+old,ADJ,DATE,2005,,
+concerned,ADJ,,2005,,
+pay,VERB,,2005,-0.1027,Negative Verb
+college,NOUN,,2005,,
+tuition,NOUN,,2005,,
+13,NUM,DATE,2005,,
+years,NOUN,DATE,2005,,
+road,NOUN,,2005,,
+got,VERB,,2005,0.0,Neutral Verb
+children,NOUN,,2005,,
+20s,NOUN,DATE,2005,,
+idea,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+collapsing,VERB,,2005,-0.296,Negative Verb
+retire,VERB,,2005,0.0,Neutral Verb
+like,ADP,,2005,,
+small,ADJ,,2005,,
+matter,NOUN,,2005,,
+small,ADJ,,2005,,
+matter,NOUN,,2005,,
+United,PROPN,ORG,2005,,
+States,PROPN,ORG,2005,,
+Congress,PROPN,ORG,2005,,
+Applause,NOUN,,2005,,
+share,VERB,,2005,0.296,Positive Verb
+responsibility,NOUN,,2005,,
+pass,VERB,,2005,0.0,Neutral Verb
+reforms,NOUN,,2005,,
+solve,VERB,,2005,0.2023,Positive Verb
+financial,ADJ,,2005,,
+problems,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+Fixing,VERB,ORG,2005,0.0,Neutral Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+permanently,ADV,,2005,,
+require,VERB,,2005,0.0,Neutral Verb
+open,ADJ,,2005,,
+candid,ADJ,,2005,,
+review,NOUN,,2005,,
+options,NOUN,,2005,,
+suggested,VERB,,2005,0.0,Neutral Verb
+limiting,VERB,,2005,0.0,Neutral Verb
+benefits,NOUN,,2005,,
+wealthy,ADJ,,2005,,
+retirees,NOUN,,2005,,
+Congressman,PROPN,,2005,,
+Tim,PROPN,PERSON,2005,,
+Penny,PROPN,PERSON,2005,,
+raised,VERB,,2005,0.0,Neutral Verb
+possibility,NOUN,,2005,,
+indexing,NOUN,,2005,,
+benefits,NOUN,,2005,,
+prices,NOUN,,2005,,
+wages,NOUN,,2005,,
+1990s,NOUN,DATE,2005,,
+predecessor,NOUN,,2005,,
+President,PROPN,,2005,,
+Clinton,PROPN,PERSON,2005,,
+spoke,VERB,,2005,0.0,Neutral Verb
+increasing,VERB,,2005,0.0,Neutral Verb
+retirement,NOUN,,2005,,
+age,NOUN,,2005,,
+Senator,PROPN,,2005,,
+John,PROPN,PERSON,2005,,
+Breaux,PROPN,PERSON,2005,,
+suggested,VERB,,2005,0.0,Neutral Verb
+discouraging,VERB,,2005,-0.4404,Negative Verb
+early,ADJ,,2005,,
+collection,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+benefits,NOUN,,2005,,
+late,ADJ,,2005,,
+Senator,PROPN,,2005,,
+Daniel,PROPN,PERSON,2005,,
+Patrick,PROPN,PERSON,2005,,
+Moynihan,PROPN,PERSON,2005,,
+recommended,VERB,,2005,0.2023,Positive Verb
+changing,VERB,,2005,0.0,Neutral Verb
+way,NOUN,,2005,,
+benefits,NOUN,,2005,,
+calculated,VERB,,2005,0.0,Neutral Verb
+ideas,NOUN,,2005,,
+table,NOUN,,2005,,
+know,VERB,,2005,0.0,Neutral Verb
+reforms,NOUN,,2005,,
+easy,ADJ,,2005,,
+ahead,ADV,,2005,,
+courage,NOUN,,2005,,
+honesty,NOUN,,2005,,
+children,NOUN,,2005,,
+retirement,NOUN,,2005,,
+security,NOUN,,2005,,
+important,ADJ,,2005,,
+partisan,ADJ,,2005,,
+politics,NOUN,,2005,,
+Applause,NOUN,,2005,,
+work,VERB,,2005,0.0,Neutral Verb
+members,NOUN,,2005,,
+Congress,PROPN,ORG,2005,,
+find,VERB,,2005,0.0,Neutral Verb
+effective,ADJ,,2005,,
+combination,NOUN,,2005,,
+reforms,NOUN,,2005,,
+listen,VERB,,2005,0.0,Neutral Verb
+good,ADJ,,2005,,
+idea,NOUN,,2005,,
+offer,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+guided,VERB,,2005,0.0,Neutral Verb
+basic,ADJ,,2005,,
+principles,NOUN,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+permanently,ADV,,2005,,
+sound,ADJ,,2005,,
+leave,VERB,,2005,-0.0516,Negative Verb
+task,NOUN,,2005,,
+day,NOUN,DATE,2005,,
+jeopardize,VERB,,2005,0.0,Neutral Verb
+economic,ADJ,,2005,,
+strength,NOUN,,2005,,
+increasing,VERB,,2005,0.0,Neutral Verb
+payroll,NOUN,,2005,,
+taxes,NOUN,,2005,,
+ensure,VERB,,2005,0.3818,Positive Verb
+lower,ADJ,,2005,,
+income,NOUN,,2005,,
+Americans,PROPN,NORP,2005,,
+help,NOUN,,2005,,
+need,VERB,,2005,0.0,Neutral Verb
+dignity,NOUN,,2005,,
+peace,NOUN,,2005,,
+mind,NOUN,,2005,,
+retirement,NOUN,,2005,,
+guarantee,VERB,,2005,0.25,Positive Verb
+change,NOUN,,2005,,
+retired,VERB,,2005,0.0,Neutral Verb
+nearing,VERB,,2005,0.0,Neutral Verb
+retirement,NOUN,,2005,,
+care,NOUN,,2005,,
+changes,NOUN,,2005,,
+system,NOUN,,2005,,
+gradual,ADJ,,2005,,
+younger,ADJ,,2005,,
+workers,NOUN,,2005,,
+years,NOUN,DATE,2005,,
+prepare,VERB,,2005,0.0,Neutral Verb
+plan,VERB,,2005,0.0,Neutral Verb
+future,NOUN,,2005,,
+fix,VERB,,2005,0.0,Neutral Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+responsibility,NOUN,,2005,,
+system,NOUN,,2005,,
+better,ADJ,,2005,,
+deal,NOUN,,2005,,
+younger,ADJ,,2005,,
+workers,NOUN,,2005,,
+best,ADJ,,2005,,
+way,NOUN,,2005,,
+reach,VERB,,2005,0.0258,Neutral Verb
+goal,NOUN,,2005,,
+voluntary,ADJ,,2005,,
+personal,ADJ,,2005,,
+retirement,NOUN,,2005,,
+accounts,NOUN,,2005,,
+Applause,NOUN,,2005,,
+idea,NOUN,,2005,,
+works,VERB,,2005,0.0,Neutral Verb
+Right,ADV,,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+portion,NOUN,,2005,,
+money,NOUN,,2005,,
+earn,VERB,,2005,0.0,Neutral Verb
+taken,VERB,,2005,0.0,Neutral Verb
+paycheck,NOUN,,2005,,
+pay,VERB,,2005,-0.1027,Negative Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+benefits,NOUN,,2005,,
+today,NOUN,DATE,2005,,
+retirees,NOUN,,2005,,
+younger,ADJ,,2005,,
+worker,NOUN,,2005,,
+believe,VERB,,2005,0.0,Neutral Verb
+able,ADJ,,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+aside,ADV,,2005,,
+money,NOUN,,2005,,
+retirement,NOUN,,2005,,
+account,NOUN,,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+nest,NOUN,,2005,,
+egg,NOUN,,2005,,
+future,NOUN,,2005,,
+personal,ADJ,,2005,,
+accounts,NOUN,,2005,,
+better,ADJ,,2005,,
+deal,NOUN,,2005,,
+money,NOUN,,2005,,
+grow,VERB,,2005,0.0,Neutral Verb
+time,NOUN,,2005,,
+greater,ADJ,,2005,,
+rate,NOUN,,2005,,
+current,ADJ,,2005,,
+system,NOUN,,2005,,
+deliver,VERB,,2005,0.0,Neutral Verb
+account,NOUN,,2005,,
+provide,VERB,,2005,0.0,Neutral Verb
+money,NOUN,,2005,,
+retirement,NOUN,,2005,,
+check,NOUN,,2005,,
+receive,VERB,,2005,0.0,Neutral Verb
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+addition,NOUN,,2005,,
+able,ADJ,,2005,,
+pass,VERB,,2005,0.0,Neutral Verb
+money,NOUN,,2005,,
+accumulates,VERB,,2005,0.0,Neutral Verb
+personal,ADJ,,2005,,
+account,NOUN,,2005,,
+wish,VERB,,2005,0.4019,Positive Verb
+children,NOUN,,2005,,
+grandchildren,NOUN,,2005,,
+best,ADV,,2005,,
+money,NOUN,,2005,,
+account,NOUN,,2005,,
+government,NOUN,,2005,,
+away,ADV,,2005,,
+Applause,NOUN,,2005,,
+goal,NOUN,,2005,,
+greater,ADJ,,2005,,
+security,NOUN,,2005,,
+retirement,NOUN,,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+careful,ADJ,,2005,,
+guidelines,NOUN,,2005,,
+personal,ADJ,,2005,,
+accounts,NOUN,,2005,,
+sure,ADJ,,2005,,
+money,NOUN,,2005,,
+conservative,ADJ,,2005,,
+mix,NOUN,,2005,,
+bonds,NOUN,,2005,,
+stock,NOUN,,2005,,
+funds,NOUN,,2005,,
+sure,ADJ,,2005,,
+earnings,NOUN,,2005,,
+eaten,VERB,,2005,0.0,Neutral Verb
+hidden,VERB,,2005,0.0,Neutral Verb
+Wall,PROPN,,2005,,
+Street,PROPN,,2005,,
+fees,NOUN,,2005,,
+sure,ADJ,,2005,,
+good,ADJ,,2005,,
+options,NOUN,,2005,,
+protect,VERB,,2005,0.3818,Positive Verb
+investments,NOUN,,2005,,
+sudden,ADJ,,2005,,
+market,NOUN,,2005,,
+swings,NOUN,,2005,,
+eve,NOUN,,2005,,
+retirement,NOUN,,2005,,
+sure,ADJ,,2005,,
+personal,ADJ,,2005,,
+account,NOUN,,2005,,
+emptied,VERB,,2005,-0.1779,Negative Verb
+paid,VERB,,2005,0.0,Neutral Verb
+time,NOUN,,2005,,
+addition,NOUN,,2005,,
+traditional,ADJ,,2005,,
+Social,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+benefits,NOUN,,2005,,
+sure,ADJ,,2005,,
+plan,NOUN,,2005,,
+fiscally,ADV,,2005,,
+responsible,ADJ,,2005,,
+starting,VERB,,2005,0.0,Neutral Verb
+personal,ADJ,,2005,,
+retirement,NOUN,,2005,,
+accounts,NOUN,,2005,,
+gradually,ADV,,2005,,
+raising,VERB,,2005,0.0,Neutral Verb
+yearly,ADJ,,2005,,
+limits,NOUN,,2005,,
+contributions,NOUN,,2005,,
+time,NOUN,,2005,,
+eventually,ADV,,2005,,
+permitting,VERB,,2005,0.0,Neutral Verb
+workers,NOUN,,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+aside,ADV,,2005,,
+percentage,NOUN,,2005,,
+points,NOUN,,2005,,
+payroll,NOUN,,2005,,
+taxes,NOUN,,2005,,
+accounts,NOUN,,2005,,
+Personal,ADJ,,2005,,
+retirement,NOUN,,2005,,
+accounts,NOUN,,2005,,
+familiar,ADJ,,2005,,
+federal,ADJ,,2005,,
+employees,NOUN,,2005,,
+similar,ADJ,,2005,,
+called,VERB,,2005,0.0,Neutral Verb
+Thrift,PROPN,ORG,2005,,
+Savings,PROPN,ORG,2005,,
+Plan,PROPN,ORG,2005,,
+lets,VERB,,2005,0.0,Neutral Verb
+workers,NOUN,,2005,,
+deposit,VERB,,2005,0.0,Neutral Verb
+portion,NOUN,,2005,,
+paychecks,NOUN,,2005,,
+different,ADJ,,2005,,
+broadly,ADV,,2005,,
+based,VERB,,2005,0.0,Neutral Verb
+investment,NOUN,,2005,,
+funds,NOUN,,2005,,
+time,NOUN,,2005,,
+extend,VERB,,2005,0.1779,Positive Verb
+security,NOUN,,2005,,
+choice,NOUN,,2005,,
+ownership,NOUN,,2005,,
+young,ADJ,,2005,,
+Americans,PROPN,NORP,2005,,
+Applause,NOUN,,2005,,
+second,ADJ,ORDINAL,2005,,
+great,ADJ,,2005,,
+responsibility,NOUN,,2005,,
+children,NOUN,,2005,,
+grandchildren,NOUN,,2005,,
+honor,VERB,,2005,0.4939,Positive Verb
+pass,VERB,,2005,0.0,Neutral Verb
+values,NOUN,,2005,,
+sustain,VERB,,2005,0.0,Neutral Verb
+free,ADJ,,2005,,
+society,NOUN,,2005,,
+generation,NOUN,,2005,,
+long,ADJ,,2005,,
+journey,NOUN,,2005,,
+come,VERB,,2005,0.0,Neutral Verb
+home,ADV,,2005,,
+family,NOUN,,2005,,
+faith,NOUN,,2005,,
+determined,ADJ,,2005,,
+bring,VERB,,2005,0.0,Neutral Verb
+responsible,ADJ,,2005,,
+moral,ADJ,,2005,,
+children,NOUN,,2005,,
+Government,NOUN,,2005,,
+source,NOUN,,2005,,
+values,NOUN,,2005,,
+government,NOUN,,2005,,
+undermine,VERB,,2005,-0.296,Negative Verb
+marriage,NOUN,,2005,,
+sacred,ADJ,,2005,,
+institution,NOUN,,2005,,
+foundation,NOUN,,2005,,
+society,NOUN,,2005,,
+defined,VERB,,2005,0.0,Neutral Verb
+activist,ADJ,,2005,,
+judges,NOUN,,2005,,
+good,NOUN,,2005,,
+families,NOUN,,2005,,
+children,NOUN,,2005,,
+society,NOUN,,2005,,
+support,VERB,,2005,0.4019,Positive Verb
+constitutional,ADJ,,2005,,
+amendment,NOUN,,2005,,
+protect,VERB,,2005,0.3818,Positive Verb
+institution,NOUN,,2005,,
+marriage,NOUN,,2005,,
+Applause,NOUN,,2005,,
+society,NOUN,,2005,,
+measured,VERB,,2005,0.0,Neutral Verb
+treats,VERB,,2005,0.0,Neutral Verb
+weak,ADJ,,2005,,
+vulnerable,ADJ,,2005,,
+strive,VERB,,2005,0.0,Neutral Verb
+build,VERB,,2005,0.0,Neutral Verb
+culture,NOUN,,2005,,
+life,NOUN,,2005,,
+Medical,ADJ,,2005,,
+research,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+reach,VERB,,2005,0.0258,Neutral Verb
+goal,NOUN,,2005,,
+developing,VERB,,2005,0.0,Neutral Verb
+treatments,NOUN,,2005,,
+cures,NOUN,,2005,,
+save,VERB,,2005,0.4939,Positive Verb
+lives,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+people,NOUN,,2005,,
+overcome,VERB,,2005,0.0,Neutral Verb
+disabilities,NOUN,,2005,,
+thank,VERB,,2005,0.3612,Positive Verb
+Congress,PROPN,ORG,2005,,
+doubling,VERB,,2005,0.0,Neutral Verb
+funding,NOUN,,2005,,
+National,PROPN,ORG,2005,,
+Institutes,PROPN,ORG,2005,,
+Health,PROPN,ORG,2005,,
+Applause,NOUN,,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+culture,NOUN,,2005,,
+life,NOUN,,2005,,
+ensure,VERB,,2005,0.3818,Positive Verb
+scientific,ADJ,,2005,,
+advances,NOUN,,2005,,
+serve,VERB,,2005,0.0,Neutral Verb
+human,ADJ,,2005,,
+dignity,NOUN,,2005,,
+advantage,NOUN,,2005,,
+lives,NOUN,,2005,,
+benefit,NOUN,,2005,,
+able,ADJ,,2005,,
+agree,VERB,,2005,0.3612,Positive Verb
+applause,NOUN,,2005,,
+able,ADJ,,2005,,
+agree,VERB,,2005,0.3612,Positive Verb
+clear,ADJ,,2005,,
+standards,NOUN,,2005,,
+work,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+ensure,VERB,,2005,0.3818,Positive Verb
+human,ADJ,,2005,,
+embryos,NOUN,,2005,,
+created,VERB,,2005,0.25,Positive Verb
+experimentation,NOUN,,2005,,
+grown,VERB,,2005,0.0,Neutral Verb
+body,NOUN,,2005,,
+parts,NOUN,,2005,,
+human,ADJ,,2005,,
+life,NOUN,,2005,,
+bought,VERB,,2005,0.0,Neutral Verb
+sold,VERB,,2005,0.0,Neutral Verb
+commodity,NOUN,,2005,,
+Applause,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+lead,VERB,,2005,0.0,Neutral Verb
+world,NOUN,,2005,,
+medical,ADJ,,2005,,
+research,NOUN,,2005,,
+ambitious,ADJ,,2005,,
+aggressive,ADJ,,2005,,
+ethical,ADJ,,2005,,
+courts,NOUN,,2005,,
+deliver,VERB,,2005,0.0,Neutral Verb
+impartial,ADJ,,2005,,
+justice,NOUN,,2005,,
+judges,NOUN,,2005,,
+duty,NOUN,,2005,,
+faithfully,ADV,,2005,,
+interpret,VERB,,2005,0.0,Neutral Verb
+law,NOUN,,2005,,
+legislate,VERB,,2005,0.0,Neutral Verb
+bench,NOUN,,2005,,
+Applause,NOUN,,2005,,
+President,PROPN,,2005,,
+constitutional,ADJ,,2005,,
+responsibility,NOUN,,2005,,
+nominate,VERB,,2005,0.0,Neutral Verb
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+understand,VERB,,2005,0.0,Neutral Verb
+role,NOUN,,2005,,
+courts,NOUN,,2005,,
+democracy,NOUN,,2005,,
+qualified,ADJ,,2005,,
+serve,VERB,,2005,0.0,Neutral Verb
+bench,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Constitution,PROPN,LAW,2005,,
+gives,VERB,,2005,0.0,Neutral Verb
+Senate,PROPN,ORG,2005,,
+responsibility,NOUN,,2005,,
+judicial,ADJ,,2005,,
+nominee,NOUN,,2005,,
+deserves,VERB,,2005,0.0,Neutral Verb
+vote,NOUN,,2005,,
+Applause,NOUN,,2005,,
+deepest,ADJ,,2005,,
+values,NOUN,,2005,,
+country,NOUN,,2005,,
+compassion,NOUN,,2005,,
+turn,VERB,,2005,0.0,Neutral Verb
+away,ADV,,2005,,
+citizen,NOUN,,2005,,
+feels,VERB,,2005,0.0,Neutral Verb
+isolated,ADJ,,2005,,
+opportunities,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+government,NOUN,,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+support,VERB,,2005,0.4019,Positive Verb
+faith,NOUN,,2005,,
+based,VERB,,2005,0.0,Neutral Verb
+community,NOUN,,2005,,
+groups,NOUN,,2005,,
+bring,VERB,,2005,0.0,Neutral Verb
+hope,NOUN,,2005,,
+harsh,ADJ,,2005,,
+places,NOUN,,2005,,
+need,VERB,,2005,0.0,Neutral Verb
+focus,VERB,,2005,0.0,Neutral Verb
+giving,VERB,,2005,0.34,Positive Verb
+young,ADJ,,2005,,
+people,NOUN,,2005,,
+especially,ADV,,2005,,
+young,ADJ,,2005,,
+men,NOUN,,2005,,
+cities,NOUN,,2005,,
+better,ADJ,,2005,,
+options,NOUN,,2005,,
+apathy,ADJ,,2005,,
+gangs,NOUN,,2005,,
+jail,NOUN,,2005,,
+Tonight,NOUN,TIME,2005,,
+propose,VERB,,2005,0.0,Neutral Verb
+year,NOUN,DATE,2005,,
+initiative,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+organizations,NOUN,,2005,,
+young,ADJ,,2005,,
+people,NOUN,,2005,,
+gangs,NOUN,,2005,,
+young,ADJ,,2005,,
+men,NOUN,,2005,,
+ideal,NOUN,,2005,,
+manhood,NOUN,,2005,,
+respects,VERB,,2005,0.3182,Positive Verb
+women,NOUN,,2005,,
+rejects,VERB,,2005,-0.4939,Negative Verb
+violence,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Taking,VERB,,2005,0.0,Neutral Verb
+gang,NOUN,,2005,,
+life,NOUN,,2005,,
+broader,ADJ,,2005,,
+outreach,NOUN,,2005,,
+risk,NOUN,,2005,,
+youth,NOUN,,2005,,
+involves,VERB,,2005,0.0,Neutral Verb
+parents,NOUN,,2005,,
+pastors,NOUN,,2005,,
+coaches,NOUN,,2005,,
+community,NOUN,,2005,,
+leaders,NOUN,,2005,,
+programs,NOUN,,2005,,
+ranging,VERB,,2005,0.0,Neutral Verb
+literacy,NOUN,,2005,,
+sports,NOUN,,2005,,
+proud,ADJ,,2005,,
+leader,NOUN,,2005,,
+nationwide,ADJ,,2005,,
+effort,NOUN,,2005,,
+Lady,PROPN,,2005,,
+Laura,PROPN,PERSON,2005,,
+Bush,PROPN,PERSON,2005,,
+Applause,NOUN,,2005,,
+HIV,PROPN,,2005,,
+AIDS,PROPN,,2005,,
+brings,VERB,,2005,0.0,Neutral Verb
+suffering,NOUN,,2005,,
+fear,VERB,,2005,-0.4939,Negative Verb
+lives,NOUN,,2005,,
+ask,VERB,,2005,0.0,Neutral Verb
+reauthorize,VERB,,2005,0.0,Neutral Verb
+Ryan,PROPN,,2005,,
+White,PROPN,,2005,,
+Act,PROPN,,2005,,
+encourage,VERB,,2005,0.5106,Positive Verb
+prevention,NOUN,,2005,,
+provide,VERB,,2005,0.0,Neutral Verb
+care,NOUN,,2005,,
+treatment,NOUN,,2005,,
+victims,NOUN,,2005,,
+disease,NOUN,,2005,,
+Applause,NOUN,,2005,,
+update,VERB,,2005,0.0,Neutral Verb
+important,ADJ,,2005,,
+law,NOUN,,2005,,
+focus,VERB,,2005,0.0,Neutral Verb
+efforts,NOUN,,2005,,
+fellow,ADJ,,2005,,
+citizens,NOUN,,2005,,
+highest,ADJ,,2005,,
+rates,NOUN,,2005,,
+new,ADJ,,2005,,
+cases,NOUN,,2005,,
+African,ADJ,NORP,2005,,
+American,ADJ,NORP,2005,,
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+Applause,NOUN,,2005,,
+main,ADJ,,2005,,
+sources,NOUN,,2005,,
+national,ADJ,,2005,,
+unity,NOUN,,2005,,
+belief,NOUN,,2005,,
+equal,ADJ,,2005,,
+justice,NOUN,,2005,,
+need,VERB,,2005,0.0,Neutral Verb
+sure,ADJ,,2005,,
+Americans,PROPN,NORP,2005,,
+races,NOUN,,2005,,
+backgrounds,NOUN,,2005,,
+confidence,NOUN,,2005,,
+system,NOUN,,2005,,
+provides,VERB,,2005,0.0,Neutral Verb
+justice,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+doubly,ADV,,2005,,
+sure,ADJ,,2005,,
+person,NOUN,,2005,,
+held,VERB,,2005,0.0,Neutral Verb
+account,VERB,,2005,0.0,Neutral Verb
+crime,NOUN,,2005,,
+commit,VERB,,2005,0.296,Positive Verb
+dramatically,ADV,,2005,,
+expanding,VERB,,2005,0.0,Neutral Verb
+use,NOUN,,2005,,
+DNA,NOUN,,2005,,
+evidence,NOUN,,2005,,
+prevent,VERB,,2005,0.0258,Neutral Verb
+wrongful,ADJ,,2005,,
+conviction,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Soon,ADV,,2005,,
+send,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+proposal,NOUN,,2005,,
+fund,VERB,,2005,0.0,Neutral Verb
+special,ADJ,,2005,,
+training,NOUN,,2005,,
+defense,NOUN,,2005,,
+counsel,NOUN,,2005,,
+capital,NOUN,,2005,,
+cases,NOUN,,2005,,
+people,NOUN,,2005,,
+trial,NOUN,,2005,,
+lives,NOUN,,2005,,
+competent,ADJ,,2005,,
+lawyers,NOUN,,2005,,
+Applause,NOUN,,2005,,
+responsibility,NOUN,,2005,,
+future,ADJ,,2005,,
+generations,NOUN,,2005,,
+leave,VERB,,2005,-0.0516,Negative Verb
+America,PROPN,GPE,2005,,
+safe,ADJ,,2005,,
+danger,NOUN,,2005,,
+protected,VERB,,2005,0.4404,Positive Verb
+peace,NOUN,,2005,,
+pass,VERB,,2005,0.0,Neutral Verb
+children,NOUN,,2005,,
+freedoms,NOUN,,2005,,
+enjoy,VERB,,2005,0.4939,Positive Verb
+chief,ADJ,,2005,,
+freedom,NOUN,,2005,,
+fear,NOUN,,2005,,
+half,NOUN,DATE,2005,,
+years,NOUN,DATE,2005,,
+September,PROPN,DATE,2005,,
+11th,NOUN,DATE,2005,,
+2001,NUM,DATE,2005,,
+taken,VERB,,2005,0.0,Neutral Verb
+unprecedented,ADJ,,2005,,
+actions,NOUN,,2005,,
+protect,VERB,,2005,0.3818,Positive Verb
+Americans,PROPN,NORP,2005,,
+created,VERB,,2005,0.25,Positive Verb
+new,ADJ,,2005,,
+department,NOUN,,2005,,
+government,NOUN,,2005,,
+defend,VERB,,2005,0.0,Neutral Verb
+homeland,NOUN,,2005,,
+focused,VERB,,2005,0.3818,Positive Verb
+FBI,PROPN,ORG,2005,,
+preventing,VERB,,2005,-0.0258,Neutral Verb
+terrorism,NOUN,,2005,,
+begun,VERB,,2005,0.0,Neutral Verb
+reform,VERB,,2005,0.0,Neutral Verb
+intelligence,NOUN,,2005,,
+agencies,NOUN,,2005,,
+broken,VERB,,2005,-0.4767,Negative Verb
+terror,NOUN,,2005,,
+cells,NOUN,,2005,,
+country,NOUN,,2005,,
+expanded,VERB,,2005,0.0,Neutral Verb
+research,NOUN,,2005,,
+defenses,NOUN,,2005,,
+biological,ADJ,,2005,,
+chemical,NOUN,,2005,,
+attack,NOUN,,2005,,
+improved,VERB,,2005,0.4767,Positive Verb
+border,NOUN,,2005,,
+security,NOUN,,2005,,
+trained,VERB,,2005,0.0,Neutral Verb
+half,ADJ,,2005,,
+million,NUM,,2005,,
+responders,NOUN,,2005,,
+Police,NOUN,,2005,,
+firefighters,NOUN,,2005,,
+air,NOUN,,2005,,
+marshals,NOUN,,2005,,
+researchers,NOUN,,2005,,
+working,VERB,,2005,0.0,Neutral Verb
+day,NOUN,,2005,,
+homeland,NOUN,,2005,,
+safer,ADJ,,2005,,
+thank,VERB,,2005,0.3612,Positive Verb
+Applause,NOUN,,2005,,
+nation,NOUN,,2005,,
+working,VERB,,2005,0.0,Neutral Verb
+allies,NOUN,,2005,,
+friends,NOUN,,2005,,
+confronted,VERB,,2005,-0.2023,Negative Verb
+enemy,NOUN,,2005,,
+abroad,ADV,,2005,,
+measures,NOUN,,2005,,
+determined,VERB,,2005,0.34,Positive Verb
+successful,ADJ,,2005,,
+continuing,VERB,,2005,0.0,Neutral Verb
+al,PROPN,ORG,2005,,
+Qaeda,PROPN,ORG,2005,,
+terror,NOUN,,2005,,
+network,NOUN,,2005,,
+attacked,VERB,,2005,-0.4588,Negative Verb
+country,NOUN,,2005,,
+leaders,NOUN,,2005,,
+commanders,NOUN,,2005,,
+removed,VERB,,2005,0.0,Neutral Verb
+governments,NOUN,,2005,,
+sponsor,NOUN,,2005,,
+harbor,VERB,,2005,0.0,Neutral Verb
+terrorists,NOUN,,2005,,
+number,NOUN,,2005,,
+declined,VERB,,2005,0.0,Neutral Verb
+regimes,NOUN,,2005,,
+seeking,VERB,,2005,0.0,Neutral Verb
+weapons,NOUN,,2005,,
+mass,ADJ,,2005,,
+destruction,NOUN,,2005,,
+longer,ADV,,2005,,
+attention,NOUN,,2005,,
+consequence,NOUN,,2005,,
+country,NOUN,,2005,,
+target,NOUN,,2005,,
+terrorists,NOUN,,2005,,
+want,VERB,,2005,0.0772,Positive Verb
+kill,VERB,,2005,-0.6908,Negative Verb
+intimidate,VERB,,2005,-0.2023,Negative Verb
+stay,VERB,,2005,0.0,Neutral Verb
+offensive,NOUN,,2005,,
+fight,NOUN,,2005,,
+won,VERB,,2005,0.5719,Positive Verb
+Applause,NOUN,,2005,,
+Pursuing,VERB,,2005,0.0,Neutral Verb
+enemies,NOUN,,2005,,
+vital,ADJ,,2005,,
+commitment,NOUN,,2005,,
+war,NOUN,,2005,,
+terror,NOUN,,2005,,
+thank,VERB,,2005,0.3612,Positive Verb
+Congress,PROPN,ORG,2005,,
+providing,VERB,,2005,0.0,Neutral Verb
+servicemen,NOUN,,2005,,
+women,NOUN,,2005,,
+resources,NOUN,,2005,,
+needed,VERB,,2005,0.0,Neutral Verb
+time,NOUN,,2005,,
+war,NOUN,,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+support,VERB,,2005,0.4019,Positive Verb
+military,NOUN,,2005,,
+tools,NOUN,,2005,,
+victory,NOUN,,2005,,
+Applause,NOUN,,2005,,
+nations,NOUN,,2005,,
+globe,NOUN,,2005,,
+stood,VERB,,2005,0.0,Neutral Verb
+Afghanistan,PROPN,GPE,2005,,
+international,ADJ,,2005,,
+force,NOUN,,2005,,
+helping,VERB,,2005,0.296,Positive Verb
+provide,VERB,,2005,0.0,Neutral Verb
+security,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+28,NUM,CARDINAL,2005,,
+countries,NOUN,,2005,,
+troops,NOUN,,2005,,
+ground,NOUN,,2005,,
+United,PROPN,ORG,2005,,
+Nations,PROPN,ORG,2005,,
+European,PROPN,ORG,2005,,
+Union,PROPN,ORG,2005,,
+provided,VERB,,2005,0.0,Neutral Verb
+technical,ADJ,,2005,,
+assistance,NOUN,,2005,,
+elections,NOUN,,2005,,
+NATO,PROPN,ORG,2005,,
+leading,VERB,,2005,0.0,Neutral Verb
+mission,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+train,VERB,,2005,0.0,Neutral Verb
+Iraqi,ADJ,NORP,2005,,
+officers,NOUN,,2005,,
+cooperating,VERB,,2005,0.0,Neutral Verb
+60,NUM,CARDINAL,2005,,
+governments,NOUN,,2005,,
+Proliferation,PROPN,ORG,2005,,
+Security,PROPN,ORG,2005,,
+Initiative,PROPN,ORG,2005,,
+detect,VERB,,2005,0.0,Neutral Verb
+stop,VERB,,2005,-0.296,Negative Verb
+transit,NOUN,,2005,,
+dangerous,ADJ,,2005,,
+materials,NOUN,,2005,,
+working,VERB,,2005,0.0,Neutral Verb
+closely,ADV,,2005,,
+governments,NOUN,,2005,,
+Asia,PROPN,LOC,2005,,
+convince,VERB,,2005,0.25,Positive Verb
+North,PROPN,GPE,2005,,
+Korea,PROPN,GPE,2005,,
+abandon,VERB,,2005,-0.4404,Negative Verb
+nuclear,ADJ,,2005,,
+ambitions,NOUN,,2005,,
+Pakistan,PROPN,GPE,2005,,
+Saudi,PROPN,GPE,2005,,
+Arabia,PROPN,GPE,2005,,
+countries,NOUN,,2005,,
+captured,VERB,,2005,0.0,Neutral Verb
+detained,VERB,,2005,-0.4019,Negative Verb
+al,PROPN,ORG,2005,,
+Qaeda,PROPN,ORG,2005,,
+terrorists,NOUN,,2005,,
+years,NOUN,DATE,2005,,
+administration,NOUN,,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+build,VERB,,2005,0.0,Neutral Verb
+coalitions,NOUN,,2005,,
+defeat,VERB,,2005,-0.4588,Negative Verb
+dangers,NOUN,,2005,,
+time,NOUN,,2005,,
+Applause,NOUN,,2005,,
+long,ADJ,,2005,,
+term,NOUN,,2005,,
+peace,NOUN,,2005,,
+seek,VERB,,2005,0.0,Neutral Verb
+achieved,VERB,,2005,0.0,Neutral Verb
+eliminating,VERB,,2005,0.0,Neutral Verb
+conditions,NOUN,,2005,,
+feed,VERB,,2005,0.0,Neutral Verb
+radicalism,NOUN,,2005,,
+ideologies,NOUN,,2005,,
+murder,NOUN,,2005,,
+regions,NOUN,,2005,,
+world,NOUN,,2005,,
+remain,VERB,,2005,0.0,Neutral Verb
+despair,NOUN,,2005,,
+grow,VERB,,2005,0.0,Neutral Verb
+hatred,NOUN,,2005,,
+recruiting,NOUN,,2005,,
+grounds,NOUN,,2005,,
+terror,NOUN,,2005,,
+terror,NOUN,,2005,,
+stalk,VERB,,2005,0.0,Neutral Verb
+America,PROPN,GPE,2005,,
+free,ADJ,,2005,,
+nations,NOUN,,2005,,
+decades,NOUN,DATE,2005,,
+force,NOUN,,2005,,
+powerful,ADJ,,2005,,
+stop,VERB,,2005,-0.296,Negative Verb
+rise,NOUN,,2005,,
+tyranny,NOUN,,2005,,
+terror,NOUN,,2005,,
+replace,VERB,,2005,0.0,Neutral Verb
+hatred,NOUN,,2005,,
+hope,NOUN,,2005,,
+force,NOUN,,2005,,
+human,ADJ,,2005,,
+freedom,NOUN,,2005,,
+Applause,NOUN,,2005,,
+enemies,NOUN,,2005,,
+know,VERB,,2005,0.0,Neutral Verb
+terrorist,NOUN,,2005,,
+Zarqawi,PROPN,PERSON,2005,,
+recently,ADV,,2005,,
+declared,VERB,,2005,0.0,Neutral Verb
+war,NOUN,,2005,,
+called,VERB,,2005,0.0,Neutral Verb
+evil,ADJ,,2005,,
+principle,NOUN,,2005,,
+democracy,NOUN,,2005,,
+declared,VERB,,2005,0.0,Neutral Verb
+intention,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+stand,VERB,,2005,0.0,Neutral Verb
+allies,NOUN,,2005,,
+freedom,NOUN,,2005,,
+support,VERB,,2005,0.4019,Positive Verb
+democratic,ADJ,,2005,,
+movements,NOUN,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+ultimate,ADJ,,2005,,
+goal,NOUN,,2005,,
+ending,VERB,,2005,0.0,Neutral Verb
+tyranny,NOUN,,2005,,
+world,NOUN,,2005,,
+Applause,NOUN,,2005,,
+United,PROPN,GPE,2005,,
+States,PROPN,GPE,2005,,
+right,NOUN,,2005,,
+desire,NOUN,,2005,,
+intention,NOUN,,2005,,
+impose,VERB,,2005,-0.296,Negative Verb
+form,NOUN,,2005,,
+government,NOUN,,2005,,
+main,ADJ,,2005,,
+differences,NOUN,,2005,,
+enemies,NOUN,,2005,,
+seek,VERB,,2005,0.0,Neutral Verb
+impose,VERB,,2005,-0.296,Negative Verb
+expand,VERB,,2005,0.3182,Positive Verb
+empire,NOUN,,2005,,
+oppression,NOUN,,2005,,
+tiny,ADJ,,2005,,
+group,NOUN,,2005,,
+brutal,ADJ,,2005,,
+self,NOUN,,2005,,
+appointed,VERB,,2005,0.0,Neutral Verb
+rulers,NOUN,,2005,,
+control,VERB,,2005,0.0,Neutral Verb
+aspect,NOUN,,2005,,
+life,NOUN,,2005,,
+aim,NOUN,,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+preserve,VERB,,2005,0.0,Neutral Verb
+community,NOUN,,2005,,
+free,ADJ,,2005,,
+independent,ADJ,,2005,,
+nations,NOUN,,2005,,
+governments,NOUN,,2005,,
+answer,VERB,,2005,0.0,Neutral Verb
+citizens,NOUN,,2005,,
+reflect,VERB,,2005,0.0,Neutral Verb
+cultures,NOUN,,2005,,
+democracies,NOUN,,2005,,
+respect,VERB,,2005,0.4767,Positive Verb
+people,NOUN,,2005,,
+neighbors,NOUN,,2005,,
+advance,NOUN,,2005,,
+freedom,NOUN,,2005,,
+lead,VERB,,2005,0.0,Neutral Verb
+peace,NOUN,,2005,,
+Applause,NOUN,,2005,,
+advance,NOUN,,2005,,
+great,ADJ,,2005,,
+momentum,NOUN,,2005,,
+time,NOUN,,2005,,
+shown,VERB,,2005,0.0,Neutral Verb
+women,NOUN,,2005,,
+voting,VERB,,2005,0.0,Neutral Verb
+Afghanistan,PROPN,GPE,2005,,
+Palestinians,PROPN,NORP,2005,,
+choosing,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+direction,NOUN,,2005,,
+people,NOUN,,2005,,
+Ukraine,PROPN,GPE,2005,,
+asserting,VERB,,2005,0.0,Neutral Verb
+democratic,ADJ,,2005,,
+rights,NOUN,,2005,,
+electing,VERB,,2005,0.0,Neutral Verb
+president,NOUN,,2005,,
+witnessing,VERB,,2005,0.0,Neutral Verb
+landmark,ADJ,,2005,,
+events,NOUN,,2005,,
+history,NOUN,,2005,,
+liberty,NOUN,,2005,,
+coming,VERB,DATE,2005,0.0,Neutral Verb
+years,NOUN,DATE,2005,,
+add,VERB,,2005,0.0,Neutral Verb
+story,NOUN,,2005,,
+Applause,NOUN,,2005,,
+beginnings,NOUN,,2005,,
+reform,NOUN,,2005,,
+democracy,NOUN,,2005,,
+Palestinian,ADJ,NORP,2005,,
+territories,NOUN,,2005,,
+showing,VERB,,2005,0.0,Neutral Verb
+power,NOUN,,2005,,
+freedom,NOUN,,2005,,
+break,VERB,,2005,0.0,Neutral Verb
+old,ADJ,,2005,,
+patterns,NOUN,,2005,,
+violence,NOUN,,2005,,
+failure,NOUN,,2005,,
+Tomorrow,NOUN,DATE,2005,,
+morning,NOUN,TIME,2005,,
+Secretary,PROPN,,2005,,
+State,PROPN,ORG,2005,,
+Rice,PROPN,PERSON,2005,,
+departs,VERB,,2005,0.0,Neutral Verb
+trip,NOUN,,2005,,
+Israel,PROPN,GPE,2005,,
+West,PROPN,GPE,2005,,
+Bank,PROPN,GPE,2005,,
+meetings,NOUN,,2005,,
+Prime,PROPN,,2005,,
+Minister,PROPN,,2005,,
+Sharon,PROPN,PERSON,2005,,
+President,PROPN,,2005,,
+Abbas,PROPN,PERSON,2005,,
+discuss,VERB,,2005,0.0,Neutral Verb
+friends,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+Palestinian,ADJ,NORP,2005,,
+people,NOUN,,2005,,
+end,VERB,,2005,0.0,Neutral Verb
+terror,NOUN,,2005,,
+build,VERB,,2005,0.0,Neutral Verb
+institutions,NOUN,,2005,,
+peaceful,ADJ,,2005,,
+independent,ADJ,,2005,,
+democratic,ADJ,,2005,,
+state,NOUN,,2005,,
+promote,VERB,,2005,0.3818,Positive Verb
+democracy,NOUN,,2005,,
+ask,VERB,,2005,0.0,Neutral Verb
+Congress,PROPN,ORG,2005,,
+$,SYM,MONEY,2005,,
+350,NUM,MONEY,2005,,
+million,NUM,MONEY,2005,,
+support,VERB,,2005,0.4019,Positive Verb
+Palestinian,ADJ,NORP,2005,,
+political,ADJ,,2005,,
+economic,ADJ,,2005,,
+security,NOUN,,2005,,
+reforms,NOUN,,2005,,
+goal,NOUN,,2005,,
+democratic,ADJ,NORP,2005,,
+states,NOUN,,2005,,
+Israel,PROPN,GPE,2005,,
+Palestine,PROPN,GPE,2005,,
+living,VERB,,2005,0.0,Neutral Verb
+peace,NOUN,,2005,,
+reach,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+achieve,VERB,,2005,0.0,Neutral Verb
+goal,NOUN,,2005,,
+Applause,NOUN,,2005,,
+promote,VERB,,2005,0.3818,Positive Verb
+peace,NOUN,,2005,,
+stability,NOUN,,2005,,
+broader,ADJ,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+United,PROPN,GPE,2005,,
+States,PROPN,GPE,2005,,
+work,VERB,,2005,0.0,Neutral Verb
+friends,NOUN,,2005,,
+region,NOUN,,2005,,
+fight,VERB,,2005,-0.3818,Negative Verb
+common,ADJ,,2005,,
+threat,NOUN,,2005,,
+terror,NOUN,,2005,,
+encourage,VERB,,2005,0.5106,Positive Verb
+higher,ADJ,,2005,,
+standard,NOUN,,2005,,
+freedom,NOUN,,2005,,
+Hopeful,ADJ,,2005,,
+reform,NOUN,,2005,,
+taking,VERB,,2005,0.0,Neutral Verb
+hold,NOUN,,2005,,
+arc,NOUN,,2005,,
+Morocco,PROPN,GPE,2005,,
+Jordan,PROPN,GPE,2005,,
+Bahrain,PROPN,GPE,2005,,
+government,NOUN,,2005,,
+Saudi,PROPN,GPE,2005,,
+Arabia,PROPN,GPE,2005,,
+demonstrate,VERB,,2005,0.0,Neutral Verb
+leadership,NOUN,,2005,,
+region,NOUN,,2005,,
+expanding,VERB,,2005,0.0,Neutral Verb
+role,NOUN,,2005,,
+people,NOUN,,2005,,
+determining,VERB,,2005,0.0,Neutral Verb
+future,NOUN,,2005,,
+great,ADJ,,2005,,
+proud,ADJ,,2005,,
+nation,NOUN,,2005,,
+Egypt,PROPN,GPE,2005,,
+showed,VERB,,2005,0.0,Neutral Verb
+way,NOUN,,2005,,
+peace,NOUN,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+way,NOUN,,2005,,
+democracy,NOUN,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+Applause,NOUN,,2005,,
+promote,VERB,,2005,0.3818,Positive Verb
+peace,NOUN,,2005,,
+broader,ADJ,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+confront,VERB,,2005,-0.1779,Negative Verb
+regimes,NOUN,,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+harbor,VERB,,2005,0.0,Neutral Verb
+terrorists,NOUN,,2005,,
+pursue,VERB,,2005,0.0,Neutral Verb
+weapons,NOUN,,2005,,
+mass,ADJ,,2005,,
+murder,NOUN,,2005,,
+Syria,PROPN,GPE,2005,,
+allows,VERB,,2005,0.0,Neutral Verb
+territory,NOUN,,2005,,
+parts,NOUN,,2005,,
+Lebanon,PROPN,GPE,2005,,
+terrorists,NOUN,,2005,,
+seek,VERB,,2005,0.0,Neutral Verb
+destroy,VERB,,2005,-0.5423,Negative Verb
+chance,NOUN,,2005,,
+peace,NOUN,,2005,,
+region,NOUN,,2005,,
+passed,VERB,,2005,0.0,Neutral Verb
+applying,VERB,,2005,0.0,Neutral Verb
+Syrian,PROPN,LAW,2005,,
+Accountability,PROPN,LAW,2005,,
+Act,PROPN,LAW,2005,,
+expect,VERB,,2005,0.0,Neutral Verb
+Syrian,ADJ,NORP,2005,,
+government,NOUN,,2005,,
+end,VERB,,2005,0.0,Neutral Verb
+support,NOUN,,2005,,
+terror,NOUN,,2005,,
+open,VERB,,2005,0.0,Neutral Verb
+door,NOUN,,2005,,
+freedom,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Today,NOUN,DATE,2005,,
+Iran,PROPN,GPE,2005,,
+remains,VERB,,2005,0.0,Neutral Verb
+world,NOUN,,2005,,
+primary,ADJ,,2005,,
+state,NOUN,,2005,,
+sponsor,NOUN,,2005,,
+terror,NOUN,,2005,,
+pursuing,VERB,,2005,0.0,Neutral Verb
+nuclear,ADJ,,2005,,
+weapons,NOUN,,2005,,
+depriving,VERB,,2005,-0.4588,Negative Verb
+people,NOUN,,2005,,
+freedom,NOUN,,2005,,
+seek,VERB,,2005,0.0,Neutral Verb
+deserve,VERB,,2005,0.0,Neutral Verb
+working,VERB,,2005,0.0,Neutral Verb
+European,ADJ,NORP,2005,,
+allies,NOUN,,2005,,
+clear,ADJ,,2005,,
+Iranian,ADJ,NORP,2005,,
+regime,NOUN,,2005,,
+uranium,NOUN,,2005,,
+enrichment,NOUN,,2005,,
+program,NOUN,,2005,,
+plutonium,NOUN,,2005,,
+reprocessing,VERB,,2005,0.0,Neutral Verb
+end,VERB,,2005,0.0,Neutral Verb
+support,NOUN,,2005,,
+terror,NOUN,,2005,,
+Iranian,ADJ,NORP,2005,,
+people,NOUN,,2005,,
+tonight,NOUN,TIME,2005,,
+stand,VERB,,2005,0.0,Neutral Verb
+liberty,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+stands,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+generational,ADJ,,2005,,
+commitment,NOUN,,2005,,
+advance,NOUN,,2005,,
+freedom,NOUN,,2005,,
+especially,ADV,,2005,,
+Middle,PROPN,LOC,2005,,
+East,PROPN,LOC,2005,,
+tested,VERB,,2005,0.0,Neutral Verb
+honored,VERB,,2005,0.5859,Positive Verb
+Iraq,PROPN,GPE,2005,,
+country,NOUN,,2005,,
+vital,ADJ,,2005,,
+war,NOUN,,2005,,
+terror,NOUN,,2005,,
+terrorists,NOUN,,2005,,
+chosen,VERB,,2005,0.0,Neutral Verb
+stand,NOUN,,2005,,
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+uniform,NOUN,,2005,,
+fighting,VERB,,2005,-0.3612,Negative Verb
+terrorists,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+face,VERB,,2005,0.0,Neutral Verb
+home,NOUN,,2005,,
+Applause,NOUN,,2005,,
+victory,NOUN,,2005,,
+freedom,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+strengthen,VERB,,2005,0.3182,Positive Verb
+new,ADJ,,2005,,
+ally,NOUN,,2005,,
+war,NOUN,,2005,,
+terror,NOUN,,2005,,
+inspire,VERB,,2005,0.5719,Positive Verb
+democratic,ADJ,NORP,2005,,
+reformers,NOUN,,2005,,
+Damascus,PROPN,GPE,2005,,
+Tehran,PROPN,GPE,2005,,
+bring,VERB,,2005,0.0,Neutral Verb
+hope,NOUN,,2005,,
+progress,NOUN,,2005,,
+troubled,ADJ,,2005,,
+region,NOUN,,2005,,
+lift,VERB,,2005,0.0,Neutral Verb
+terrible,ADJ,,2005,,
+threat,NOUN,,2005,,
+lives,NOUN,,2005,,
+children,NOUN,,2005,,
+grandchildren,NOUN,,2005,,
+succeed,VERB,,2005,0.4939,Positive Verb
+Iraqi,ADJ,NORP,2005,,
+people,NOUN,,2005,,
+value,VERB,,2005,0.34,Positive Verb
+liberty,NOUN,,2005,,
+showed,VERB,,2005,0.0,Neutral Verb
+world,NOUN,,2005,,
+Sunday,PROPN,DATE,2005,,
+Applause,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+great,ADJ,,2005,,
+risk,NOUN,,2005,,
+millions,NOUN,CARDINAL,2005,,
+citizens,NOUN,,2005,,
+went,VERB,,2005,0.0,Neutral Verb
+polls,NOUN,,2005,,
+elected,VERB,,2005,0.0,Neutral Verb
+275,NUM,CARDINAL,2005,,
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+represent,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+Transitional,PROPN,ORG,2005,,
+National,PROPN,ORG,2005,,
+Assembly,PROPN,ORG,2005,,
+young,ADJ,,2005,,
+woman,NOUN,,2005,,
+Baghdad,PROPN,GPE,2005,,
+told,VERB,,2005,0.0,Neutral Verb
+waking,VERB,,2005,0.0,Neutral Verb
+sound,NOUN,,2005,,
+mortar,NOUN,,2005,,
+fire,NOUN,,2005,,
+election,NOUN,DATE,2005,,
+day,NOUN,DATE,2005,,
+wondering,VERB,,2005,0.0,Neutral Verb
+dangerous,ADJ,,2005,,
+vote,VERB,,2005,0.0,Neutral Verb
+said,VERB,,2005,0.0,Neutral Verb
+Hearing,VERB,,2005,0.0,Neutral Verb
+explosions,NOUN,,2005,,
+occurred,VERB,,2005,0.0,Neutral Verb
+insurgents,NOUN,,2005,,
+weak,ADJ,,2005,,
+afraid,ADJ,,2005,,
+democracy,NOUN,,2005,,
+losing,VERB,,2005,-0.3818,Negative Verb
+got,VERB,,2005,0.0,Neutral Verb
+husband,NOUN,,2005,,
+got,VERB,,2005,0.0,Neutral Verb
+parents,NOUN,,2005,,
+came,VERB,,2005,0.0,Neutral Verb
+voted,VERB,,2005,0.0,Neutral Verb
+Americans,PROPN,NORP,2005,,
+recognize,VERB,,2005,0.0,Neutral Verb
+spirit,NOUN,,2005,,
+liberty,NOUN,,2005,,
+share,VERB,,2005,0.296,Positive Verb
+nation,NOUN,,2005,,
+casting,VERB,,2005,0.0,Neutral Verb
+vote,NOUN,,2005,,
+act,NOUN,,2005,,
+civic,ADJ,,2005,,
+responsibility,NOUN,,2005,,
+millions,NOUN,CARDINAL,2005,,
+Iraqis,PROPN,NORP,2005,,
+act,NOUN,,2005,,
+personal,ADJ,,2005,,
+courage,NOUN,,2005,,
+earned,VERB,,2005,0.0,Neutral Verb
+respect,NOUN,,2005,,
+Applause,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+leading,VERB,,2005,0.0,Neutral Verb
+democracy,NOUN,,2005,,
+human,ADJ,,2005,,
+rights,NOUN,,2005,,
+advocates,NOUN,,2005,,
+Safia,PROPN,PERSON,2005,,
+Taleb,PROPN,PERSON,2005,,
+al,PROPN,PERSON,2005,,
+Suhail,PROPN,PERSON,2005,,
+says,VERB,,2005,0.0,Neutral Verb
+country,NOUN,,2005,,
+occupied,VERB,,2005,0.0,Neutral Verb
+35,NUM,DATE,2005,,
+years,NOUN,DATE,2005,,
+Saddam,PROPN,PERSON,2005,,
+Hussein,PROPN,PERSON,2005,,
+real,ADJ,,2005,,
+occupation,NOUN,,2005,,
+Thank,VERB,,2005,0.3612,Positive Verb
+American,ADJ,NORP,2005,,
+people,NOUN,,2005,,
+paid,VERB,,2005,0.0,Neutral Verb
+cost,NOUN,,2005,,
+soldiers,NOUN,,2005,,
+years,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+Safia,PROPN,PERSON,2005,,
+father,NOUN,,2005,,
+assassinated,VERB,,2005,0.0,Neutral Verb
+Saddam,PROPN,PERSON,2005,,
+intelligence,NOUN,,2005,,
+service,NOUN,,2005,,
+days,NOUN,DATE,2005,,
+ago,ADV,DATE,2005,,
+Baghdad,PROPN,GPE,2005,,
+Safia,PROPN,PERSON,2005,,
+finally,ADV,,2005,,
+able,ADJ,,2005,,
+vote,VERB,,2005,0.0,Neutral Verb
+leaders,NOUN,,2005,,
+country,NOUN,,2005,,
+honored,VERB,,2005,0.5859,Positive Verb
+tonight,NOUN,TIME,2005,,
+Applause,NOUN,,2005,,
+terrorists,NOUN,,2005,,
+insurgents,NOUN,,2005,,
+violently,ADV,,2005,,
+opposed,VERB,,2005,0.0,Neutral Verb
+democracy,NOUN,,2005,,
+continue,VERB,,2005,0.0,Neutral Verb
+attack,VERB,,2005,-0.4767,Negative Verb
+terrorists,NOUN,,2005,,
+powerful,ADJ,,2005,,
+myth,NOUN,,2005,,
+destroyed,VERB,,2005,-0.4939,Negative Verb
+world,NOUN,,2005,,
+seeing,VERB,,2005,0.0,Neutral Verb
+car,NOUN,,2005,,
+bombers,NOUN,,2005,,
+assassins,NOUN,,2005,,
+fighting,VERB,,2005,-0.3612,Negative Verb
+coalition,NOUN,,2005,,
+forces,NOUN,,2005,,
+trying,VERB,,2005,0.0,Neutral Verb
+destroy,VERB,,2005,-0.5423,Negative Verb
+hopes,NOUN,,2005,,
+Iraqis,PROPN,NORP,2005,,
+expressed,VERB,,2005,0.0,Neutral Verb
+free,ADJ,,2005,,
+elections,NOUN,,2005,,
+world,NOUN,,2005,,
+knows,VERB,,2005,0.0,Neutral Verb
+small,ADJ,,2005,,
+group,NOUN,,2005,,
+extremists,NOUN,,2005,,
+overturn,VERB,,2005,0.0,Neutral Verb
+Iraqi,ADJ,NORP,2005,,
+people,NOUN,,2005,,
+Applause,NOUN,,2005,,
+succeed,VERB,,2005,0.4939,Positive Verb
+Iraq,PROPN,GPE,2005,,
+Iraqis,PROPN,NORP,2005,,
+determined,ADJ,,2005,,
+fight,VERB,,2005,-0.3818,Negative Verb
+freedom,NOUN,,2005,,
+write,VERB,,2005,0.0,Neutral Verb
+history,NOUN,,2005,,
+Prime,PROPN,,2005,,
+Minister,PROPN,,2005,,
+Allawi,PROPN,PERSON,2005,,
+said,VERB,,2005,0.0,Neutral Verb
+speech,NOUN,,2005,,
+Congress,PROPN,ORG,2005,,
+September,PROPN,DATE,2005,,
+Ordinary,ADJ,,2005,,
+Iraqis,PROPN,NORP,2005,,
+anxious,ADJ,,2005,,
+shoulder,VERB,,2005,0.0,Neutral Verb
+security,NOUN,,2005,,
+burdens,NOUN,,2005,,
+country,NOUN,,2005,,
+quickly,ADV,,2005,,
+possible,ADJ,,2005,,
+natural,ADJ,,2005,,
+desire,NOUN,,2005,,
+independent,ADJ,,2005,,
+nation,NOUN,,2005,,
+stated,VERB,,2005,0.0,Neutral Verb
+mission,NOUN,,2005,,
+coalition,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+new,ADJ,,2005,,
+political,ADJ,,2005,,
+situation,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+opens,VERB,,2005,0.0,Neutral Verb
+new,ADJ,,2005,,
+phase,NOUN,,2005,,
+work,NOUN,,2005,,
+country,NOUN,,2005,,
+recommendation,NOUN,,2005,,
+commanders,NOUN,,2005,,
+ground,NOUN,,2005,,
+consultation,NOUN,,2005,,
+Iraqi,ADJ,NORP,2005,,
+government,NOUN,,2005,,
+increasingly,ADV,,2005,,
+focus,VERB,,2005,0.0,Neutral Verb
+efforts,NOUN,,2005,,
+helping,VERB,,2005,0.296,Positive Verb
+prepare,VERB,,2005,0.0,Neutral Verb
+capable,ADJ,,2005,,
+Iraqi,ADJ,NORP,2005,,
+security,NOUN,,2005,,
+forces,NOUN,,2005,,
+forces,NOUN,,2005,,
+skilled,ADJ,,2005,,
+officers,NOUN,,2005,,
+effective,ADJ,,2005,,
+command,NOUN,,2005,,
+structure,NOUN,,2005,,
+forces,NOUN,,2005,,
+self,NOUN,,2005,,
+reliant,ADJ,,2005,,
+greater,ADJ,,2005,,
+security,NOUN,,2005,,
+responsibilities,NOUN,,2005,,
+America,PROPN,GPE,2005,,
+coalition,NOUN,,2005,,
+partners,NOUN,,2005,,
+increasingly,ADV,,2005,,
+supporting,VERB,,2005,0.4404,Positive Verb
+role,NOUN,,2005,,
+end,NOUN,,2005,,
+Iraqis,PROPN,NORP,2005,,
+able,ADJ,,2005,,
+defend,VERB,,2005,0.0,Neutral Verb
+country,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+proud,ADJ,,2005,,
+new,ADJ,,2005,,
+nation,NOUN,,2005,,
+secure,VERB,,2005,0.34,Positive Verb
+liberty,NOUN,,2005,,
+Recently,ADV,,2005,,
+Iraqi,ADJ,NORP,2005,,
+interpreter,NOUN,,2005,,
+said,VERB,,2005,0.0,Neutral Verb
+reporter,NOUN,,2005,,
+Tell,VERB,WORK_OF_ART,2005,0.0,Neutral Verb
+America,PROPN,WORK_OF_ART,2005,,
+abandon,VERB,,2005,-0.4404,Negative Verb
+Iraqis,PROPN,NORP,2005,,
+certain,ADJ,,2005,,
+military,ADJ,,2005,,
+strategy,NOUN,,2005,,
+adapting,VERB,,2005,0.0,Neutral Verb
+circumstances,NOUN,,2005,,
+commitment,NOUN,,2005,,
+remains,VERB,,2005,0.0,Neutral Verb
+firm,ADJ,,2005,,
+unchanging,ADJ,,2005,,
+standing,VERB,,2005,0.0,Neutral Verb
+freedom,NOUN,,2005,,
+Iraqi,ADJ,NORP,2005,,
+friends,NOUN,,2005,,
+freedom,NOUN,,2005,,
+Iraq,PROPN,GPE,2005,,
+America,PROPN,GPE,2005,,
+safer,ADJ,,2005,,
+generations,NOUN,,2005,,
+come,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+set,VERB,,2005,0.0,Neutral Verb
+artificial,ADJ,,2005,,
+timetable,NOUN,,2005,,
+leaving,VERB,,2005,0.0,Neutral Verb
+Iraq,PROPN,GPE,2005,,
+embolden,VERB,,2005,0.0,Neutral Verb
+terrorists,NOUN,,2005,,
+believe,VERB,,2005,0.0,Neutral Verb
+wait,VERB,,2005,0.0,Neutral Verb
+Iraq,PROPN,GPE,2005,,
+achieve,VERB,,2005,0.0,Neutral Verb
+result,NOUN,,2005,,
+country,NOUN,,2005,,
+democratic,ADJ,,2005,,
+representative,NOUN,,2005,,
+people,NOUN,,2005,,
+peace,NOUN,,2005,,
+neighbors,NOUN,,2005,,
+able,ADJ,,2005,,
+defend,VERB,,2005,0.0,Neutral Verb
+result,NOUN,,2005,,
+achieved,VERB,,2005,0.0,Neutral Verb
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+serving,VERB,,2005,0.0,Neutral Verb
+Iraq,PROPN,GPE,2005,,
+return,VERB,,2005,0.0,Neutral Verb
+home,ADV,,2005,,
+honor,NOUN,,2005,,
+earned,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+Right,ADV,,2005,,
+Americans,PROPN,NORP,2005,,
+uniform,NOUN,,2005,,
+serving,VERB,,2005,0.0,Neutral Verb
+posts,NOUN,,2005,,
+world,NOUN,,2005,,
+taking,VERB,,2005,0.0,Neutral Verb
+great,ADJ,,2005,,
+risks,NOUN,,2005,,
+orders,NOUN,,2005,,
+given,VERB,,2005,0.0,Neutral Verb
+training,NOUN,,2005,,
+equipment,NOUN,,2005,,
+given,VERB,,2005,0.0,Neutral Verb
+example,NOUN,,2005,,
+idealism,NOUN,,2005,,
+character,NOUN,,2005,,
+makes,VERB,,2005,0.0,Neutral Verb
+American,ADJ,NORP,2005,,
+proud,ADJ,,2005,,
+Applause,NOUN,,2005,,
+volunteers,NOUN,,2005,,
+military,NOUN,,2005,,
+unrelenting,ADJ,,2005,,
+battle,NOUN,,2005,,
+unwavering,VERB,,2005,0.0,Neutral Verb
+loyalty,NOUN,,2005,,
+unmatched,ADJ,,2005,,
+honor,NOUN,,2005,,
+decency,NOUN,,2005,,
+day,NOUN,,2005,,
+making,VERB,,2005,0.0,Neutral Verb
+nation,NOUN,,2005,,
+secure,ADJ,,2005,,
+servicemen,NOUN,,2005,,
+women,NOUN,,2005,,
+survived,VERB,,2005,0.5106,Positive Verb
+terrible,ADJ,,2005,,
+injuries,NOUN,,2005,,
+grateful,ADJ,,2005,,
+country,NOUN,,2005,,
+help,VERB,,2005,0.4019,Positive Verb
+recover,VERB,,2005,0.0,Neutral Verb
+Applause,NOUN,,2005,,
+said,VERB,,2005,0.0,Neutral Verb
+farewell,INTJ,,2005,,
+good,ADJ,,2005,,
+men,NOUN,,2005,,
+women,NOUN,,2005,,
+died,VERB,,2005,-0.5574,Negative Verb
+freedom,NOUN,,2005,,
+memory,NOUN,,2005,,
+nation,NOUN,,2005,,
+honor,VERB,,2005,0.4939,Positive Verb
+forever,ADV,,2005,,
+honor,VERB,,2005,0.4939,Positive Verb
+Marine,PROPN,ORG,2005,,
+Corps,PROPN,ORG,2005,,
+Sergeant,PROPN,ORG,2005,,
+Byron,PROPN,ORG,2005,,
+Norwood,PROPN,ORG,2005,,
+Pflugerville,PROPN,GPE,2005,,
+Texas,PROPN,GPE,2005,,
+killed,VERB,,2005,-0.6705,Negative Verb
+assault,NOUN,,2005,,
+Fallujah,PROPN,GPE,2005,,
+mom,NOUN,,2005,,
+Janet,PROPN,PERSON,2005,,
+sent,VERB,,2005,0.0,Neutral Verb
+letter,NOUN,,2005,,
+told,VERB,,2005,0.0,Neutral Verb
+Byron,PROPN,,2005,,
+loved,VERB,,2005,0.5994,Positive Verb
+Marine,PROPN,NORP,2005,,
+proud,ADJ,,2005,,
+line,NOUN,,2005,,
+terror,NOUN,,2005,,
+wrote,VERB,,2005,0.0,Neutral Verb
+Byron,PROPN,,2005,,
+home,ADV,,2005,,
+time,NOUN,,2005,,
+said,VERB,,2005,0.0,Neutral Verb
+wanted,VERB,,2005,0.0,Neutral Verb
+protect,VERB,,2005,0.3818,Positive Verb
+like,SCONJ,,2005,,
+born,VERB,,2005,0.0,Neutral Verb
+hugged,VERB,,2005,0.4019,Positive Verb
+said,VERB,,2005,0.0,Neutral Verb
+job,NOUN,,2005,,
+Mom,PROPN,PERSON,2005,,
+turn,NOUN,,2005,,
+protect,VERB,,2005,0.3818,Positive Verb
+Ladies,NOUN,,2005,,
+gentlemen,NOUN,,2005,,
+grateful,ADJ,,2005,,
+hearts,NOUN,,2005,,
+honor,VERB,,2005,0.4939,Positive Verb
+freedom,NOUN,,2005,,
+defenders,NOUN,,2005,,
+military,ADJ,,2005,,
+families,NOUN,,2005,,
+represented,VERB,,2005,0.0,Neutral Verb
+evening,NOUN,TIME,2005,,
+Sergeant,PROPN,ORG,2005,,
+Norwood,PROPN,ORG,2005,,
+mom,NOUN,,2005,,
+dad,NOUN,,2005,,
+Janet,PROPN,PERSON,2005,,
+Bill,PROPN,PERSON,2005,,
+Norwood,PROPN,PERSON,2005,,
+Applause,NOUN,,2005,,
+years,NOUN,DATE,2005,,
+Americans,PROPN,NORP,2005,,
+seen,VERB,,2005,0.0,Neutral Verb
+unfolding,NOUN,,2005,,
+large,ADJ,,2005,,
+events,NOUN,,2005,,
+known,VERB,,2005,0.0,Neutral Verb
+times,NOUN,,2005,,
+sorrow,NOUN,,2005,,
+hours,NOUN,TIME,2005,,
+uncertainty,NOUN,,2005,,
+days,NOUN,,2005,,
+victory,NOUN,,2005,,
+history,NOUN,,2005,,
+disagreed,VERB,,2005,-0.3182,Negative Verb
+seen,VERB,,2005,0.0,Neutral Verb
+threads,NOUN,,2005,,
+purpose,NOUN,,2005,,
+unite,VERB,,2005,0.0,Neutral Verb
+attack,NOUN,,2005,,
+freedom,NOUN,,2005,,
+world,NOUN,,2005,,
+reaffirmed,VERB,,2005,0.0,Neutral Verb
+confidence,NOUN,,2005,,
+freedom,NOUN,,2005,,
+power,NOUN,,2005,,
+change,VERB,,2005,0.0,Neutral Verb
+world,NOUN,,2005,,
+great,ADJ,,2005,,
+venture,NOUN,,2005,,
+extend,VERB,,2005,0.1779,Positive Verb
+promise,NOUN,,2005,,
+freedom,NOUN,,2005,,
+country,NOUN,,2005,,
+renew,VERB,,2005,0.0,Neutral Verb
+values,NOUN,,2005,,
+sustain,VERB,,2005,0.0,Neutral Verb
+liberty,NOUN,,2005,,
+spread,VERB,,2005,0.0,Neutral Verb
+peace,NOUN,,2005,,
+freedom,NOUN,,2005,,
+brings,VERB,,2005,0.0,Neutral Verb
+Franklin,PROPN,PERSON,2005,,
+Roosevelt,PROPN,PERSON,2005,,
+reminded,VERB,,2005,0.0,Neutral Verb
+Americans,PROPN,NORP,2005,,
+age,NOUN,,2005,,
+dream,NOUN,,2005,,
+dying,VERB,,2005,0.0,Neutral Verb
+coming,VERB,,2005,0.0,Neutral Verb
+birth,NOUN,,2005,,
+live,VERB,,2005,0.0,Neutral Verb
+country,NOUN,,2005,,
+biggest,ADJ,,2005,,
+dreams,NOUN,,2005,,
+born,VERB,,2005,0.0,Neutral Verb
+abolition,NOUN,,2005,,
+slavery,NOUN,,2005,,
+dream,NOUN,,2005,,
+fulfilled,VERB,,2005,0.4215,Positive Verb
+liberation,NOUN,,2005,,
+Europe,PROPN,LOC,2005,,
+fascism,NOUN,,2005,,
+dream,NOUN,,2005,,
+achieved,VERB,,2005,0.0,Neutral Verb
+fall,NOUN,,2005,,
+imperial,ADJ,,2005,,
+communism,NOUN,,2005,,
+dream,NOUN,,2005,,
+day,NOUN,DATE,2005,,
+accomplished,VERB,,2005,0.4404,Positive Verb
+generation,NOUN,,2005,,
+dreams,NOUN,,2005,,
+forward,ADV,,2005,,
+confidence,NOUN,,2005,,
+road,NOUN,,2005,,
+Providence,PROPN,GPE,2005,,
+uneven,ADJ,,2005,,
+unpredictable,ADJ,,2005,,
+know,VERB,,2005,0.0,Neutral Verb
+leads,VERB,,2005,0.0,Neutral Verb
+leads,VERB,,2005,0.0,Neutral Verb
+freedom,NOUN,,2005,,
+Thank,VERB,,2005,0.3612,Positive Verb
+God,PROPN,,2005,,
+bless,VERB,,2005,0.4215,Positive Verb
+America,PROPN,GPE,2005,,
+Applause,NOUN,,2005,,
+END,PROPN,,2005,,
+10:03,NUM,TIME,2005,,
+P.M.,PROPN,TIME,2005,,
+EST,NOUN,TIME,2005,,
